@@ -1,0 +1,2389 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fdf6ec">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="description" content="紫微合盘全解 · EscoffierZhou × LindaSong —— 本命 + 九大限 + 业力合盘">
+<meta property="og:title" content="紫微合盘全解 · EscoffierZhou × LindaSong">
+<meta property="og:description" content="本命 + 九大限 + 业力合盘 · 白话 / 专业 双读">
+<meta property="og:type" content="article">
+<title>紫微合盘全解 · EscoffierZhou × LindaSong</title>
+<style>
+@page { size: A4; margin: 12mm 10mm; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+:root { --fs: 1; }
+body { font-family: "Microsoft YaHei","PingFang SC","SimSun",sans-serif; color:#2b2b2b;
+       font-size: calc(10pt * var(--fs)); line-height:1.72; margin:0; padding:0; background:#fff; }
+h1,h2,h3,h4,h5 { font-family: "Microsoft YaHei","SimHei",sans-serif; }
+
+/* 封面 */
+.cover { height: 258mm; display:flex; flex-direction:column; justify-content:center;
+         align-items:center; text-align:center; page-break-after: always; }
+.cover .brand { letter-spacing:.5em; font-size:1.1em; color:#9c7b53; margin-bottom:22mm; }
+.cover h1 { font-size:3.4em; margin:0 0 6mm; color:#3d2b1f; letter-spacing:.08em; font-weight:700; }
+.cover .sub2 { font-size:1.4em; color:#6b5340; margin-bottom:20mm; letter-spacing:.14em; }
+.cover .pair { font-size:1.25em; color:#4a3928; line-height:2.1; }
+.cover .pair b { font-size:1.12em; }
+.cover .rule { width:52mm; height:2px; background:#b99b73; margin:14mm 0; }
+.cover .foot { font-size:.95em; color:#8a7a68; line-height:2; }
+
+/* 目录 */
+.toc { page-break-after: always; }
+.toc h2 { font-size:1.9em; color:#3d2b1f; border-bottom:2px solid #b99b73;
+          padding-bottom:3mm; margin:0 0 8mm; letter-spacing:.12em; }
+.toc ol { list-style:none; padding:0; margin:0; }
+.toc li { padding:2.6mm 0; border-bottom:1px dotted #d8cbb8; font-size:1.05em; }
+.toc li .k { color:#9c7b53; font-size:.85em; letter-spacing:.12em; margin-right:4mm; }
+.toc li .t { font-weight:700; color:#3d2b1f; margin-right:4mm; }
+.toc li .s { color:#6b5340; font-size:.9em; }
+
+/* 章节 */
+.chapter { page-break-before: always; }
+.chhead { border-bottom:2px solid #b99b73; padding-bottom:3mm; margin-bottom:5mm; }
+.chhead .k { font-size:.85em; color:#9c7b53; letter-spacing:.22em; }
+.chhead h2 { font-size:2em; color:#3d2b1f; margin:1mm 0 2mm; letter-spacing:.06em; }
+.chhead .s { font-size:1.05em; color:#6b5340; }
+
+.grid2 { display:grid; grid-template-columns: 1fr 1fr; gap:0; }
+.col { padding:0 4mm; }
+.col:first-child { border-right:1px solid #e6ddcd; padding-left:0; }
+.col:last-child { padding-right:0; }
+.colhead { background:#f4efe4; padding:2.5mm 3mm; margin-bottom:3mm; border-radius:2px; }
+.colhead .who { font-size:1.2em; font-weight:700; color:#3d2b1f; }
+.colhead .mt { font-size:.8em; color:#7a6852; margin-top:1mm; line-height:1.5; }
+
+.fig { margin:0 0 3mm; }
+.fig img { width:100%; display:block; border:1px solid #d8cbb8; cursor:zoom-in; }
+.fig .cap { font-size:.75em; color:#8a7a68; margin-top:1mm; text-align:center; }
+
+.dstrip { font-size:.78em; line-height:1.6; background:#fbf8f1; border-left:3px solid #b99b73;
+          padding:2mm 2.5mm; margin-bottom:3mm; color:#4a3928; }
+.dstrip b { color:#7a5533; }
+
+/* ---------------- 大白话版 ---------------- */
+.plain { margin:0 0 3mm; }
+.plain h5 { font-size:1.06em; color:#8a4a1a; margin:4.5mm 0 1.8mm; padding-left:2.2mm;
+            border-left:3px solid #c9743a; letter-spacing:.02em; }
+.plain p { margin:0 0 2.3mm; line-height:1.85; font-size:1.02em; text-align:justify; }
+.plain ul { margin:0 0 2.6mm; padding-left:5mm; }
+.plain li { margin-bottom:1.5mm; line-height:1.8; text-align:justify; }
+.plain b { color:#5a3d24; }
+.plain .poneline { background:#fdf6ec; border-left:4px solid #c9743a; border-radius:2px;
+                   padding:2.2mm 3mm; font-size:1.04em; line-height:1.8; margin:0 0 3mm; }
+.plain .pkey { background:#fff3cf; padding:1.6mm 2.4mm; border-radius:2px; line-height:1.8; }
+.plain .padvice { border:1px dashed #c9a878; background:#fbf8f1; border-radius:3px;
+                  padding:2.4mm 3mm; line-height:1.82; }
+
+/* ---------------- 专业原版 ---------------- */
+.pro { display:none; }
+body[data-plain="0"] .plain { display:none; }
+body[data-plain="0"] .pro { display:block; }
+
+.pro h4 { font-size:1em; color:#7a4a2a; margin:4mm 0 1.5mm; padding-left:2.2mm;
+          border-left:3px solid #c9a878; }
+.pro p { margin:0 0 2mm; text-align:justify; }
+.pro ul { margin:0 0 2mm; padding-left:5mm; }
+.pro li { margin-bottom:1.2mm; }
+.pro b { color:#5a3d24; }
+
+table.mini { width:100%; border-collapse:collapse; font-size:.76em; margin:1.5mm 0 3mm; }
+table.mini th { background:#efe7d8; color:#5a3d24; padding:1.2mm 1.5mm; text-align:left;
+                border:0.5px solid #ddd0ba; font-weight:700; }
+table.mini td { padding:1mm 1.5mm; border:0.5px solid #e8dfd0; vertical-align:top; line-height:1.5; }
+table.mini tr:nth-child(even) td { background:#fcfaf6; }
+table.twelve td.p { white-space:nowrap; color:#7a5533; font-weight:700; }
+table.twelve td.g { white-space:nowrap; }
+table.twelve td.n { white-space:nowrap; color:#8a7a68; }
+.hua { color:#b5453a; font-size:.9em; }
+.empty { color:#a89a86; font-style:italic; }
+
+/* 合论块 */
+.jointblock { grid-column: 1 / -1; background:#faf7f0; border-left:4px solid #c9743a;
+              padding:4mm 5mm; margin-top:4mm; page-break-inside: avoid; }
+.jointblock .jt { font-size:1.1em; font-weight:700; color:#8a4a1a; margin-bottom:2mm; }
+.jointblock p { margin:0 0 2mm; text-align:justify; }
+.jointblock ul { margin:0 0 2mm; padding-left:5mm; }
+.jointblock li { margin-bottom:1.2mm; }
+
+.formula { background:#f6f3ec; border-left:3px solid #b99b73; padding:2.5mm 3.5mm;
+           margin:2mm 0 3mm; font-size:.86em; line-height:1.8; page-break-inside:avoid; }
+
+/* 业力章 */
+.bigsec { page-break-before: always; }
+.lead { font-size:1.05em; color:#5a3d24; }
+h3.sect { font-size:1.3em; color:#3d2b1f; margin:7mm 0 3mm; padding-bottom:1.5mm;
+          border-bottom:1px solid #d8cbb8; letter-spacing:.04em; }
+.bigsec p { text-align:justify; margin:0 0 2.5mm; }
+.bigsec ul { padding-left:6mm; margin:0 0 3mm; }
+.bigsec li { margin-bottom:1.5mm; }
+.bigsec table.mini { font-size:.82em; }
+.note-box { background:#fdf9f0; border:1px solid #e0d3bc; padding:3mm 4mm;
+            font-size:.9em; line-height:1.75; margin:4mm 0; border-radius:2px; }
+.note-box2 { background:#fdf3ee; border-left:4px solid #c9743a; padding:3mm 4mm;
+             font-size:.9em; line-height:1.75; margin:3mm 0; }
+.kicker2 { font-size:1.1em; color:#7a4a2a; margin:6mm 0 2mm; }
+.end-note { margin-top:9mm; padding-top:6mm; border-top:2px solid #b99b73; text-align:center; }
+.end-note p { text-align:center; margin:0 0 2.5mm; }
+.end-note .sign { margin-top:8mm; font-size:.95em; color:#9c7b53; letter-spacing:.16em; }
+h2.chap { font-size:2.2em; color:#3d2b1f; margin:0 0 2mm; text-align:center; letter-spacing:.2em; }
+.chapsub { text-align:center; color:#6b5340; font-size:1.05em; margin:0 0 8mm; }
+
+/* ---------------- 左上角 Toggle 面板 ---------------- */
+.toggle { position:fixed; left:12px; top:12px; z-index:999; font-size:12px; line-height:1.2;
+          font-family:"Microsoft YaHei","PingFang SC",sans-serif; color:#3d2b1f;
+          background:rgba(255,255,255,.82); -webkit-backdrop-filter:blur(10px);
+          backdrop-filter:blur(10px); border:1px solid rgba(185,155,115,.55);
+          border-radius:10px; padding:7px 9px; box-shadow:0 3px 14px rgba(90,61,36,.18);
+          display:flex; flex-direction:column; gap:5px; user-select:none; }
+.toggle .tg { display:flex; align-items:center; gap:4px; }
+.toggle .tgl { width:26px; color:#8a7a68; font-size:11px; letter-spacing:.05em; }
+.toggle button { font:inherit; font-size:11.5px; color:#5a3d24; background:rgba(255,255,255,.9);
+                 border:1px solid #ddd0ba; border-radius:6px; padding:3px 7px; cursor:pointer;
+                 transition:background .12s, color .12s, border-color .12s; }
+.toggle button:hover { background:#f6efe2; }
+.toggle button.on { background:#8a4a1a; border-color:#8a4a1a; color:#fff; font-weight:700; }
+.toggle #fsval { cursor:default; min-width:42px; text-align:center; color:#8a7a68;
+                 background:rgba(255,255,255,.55); border-style:dashed; }
+.toggle #tgfold { align-self:flex-start; font-size:11px; letter-spacing:.06em; }
+.toggle.folded .tg { display:none; }
+.toggle.folded #tgfold { background:#8a4a1a; border-color:#8a4a1a; color:#fff; }
+body[data-view="a"] .colB { display:none; }
+body[data-view="b"] .colA { display:none; }
+body[data-view="a"] .grid2, body[data-view="b"] .grid2 { grid-template-columns:1fr; }
+body[data-view="a"] .colA, body[data-view="b"] .colB {
+  border-right:none; padding-left:0; padding-right:0; }
+
+/* 屏幕阅读时给左右留一点边距（打印由 @page margin 负责，这里不能重复加） */
+@media screen {
+  body { padding:0 18px 24px; }
+  .toggle { margin:0; }
+}
+
+@media print {
+  .toggle { display:none !important; }
+  .fig img { cursor:default; }
+}
+
+/* ==================== 移动端 / 响应式 ==================== */
+.mbar, .mfoot, .mfab { display: none; }
+.mb-only { display: none; }
+
+@media (max-width: 900px) {
+  .pc-only { display: none !important; }
+  .mb-only { display: inline !important; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-size: calc(15.5px * var(--fs));
+    line-height: 1.88;
+    padding: 0 14px 88px;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+  }
+  /* ---------- 封面 ---------- */
+  .cover { height: auto; padding: 62px 0 34px; page-break-after: auto; }
+  .cover h1 { font-size: 2.05em; letter-spacing: .06em; }
+  .cover .sub2 { font-size: .95em; }
+  .cover .pair { font-size: .9em; line-height: 2.05; }
+  .cover .foot { font-size: .8em; line-height: 1.95; }
+  .cover .brand { font-size: .78em; letter-spacing: .22em; }
+  /* ---------- 目录 ---------- */
+  .toc { page-break-after: auto; padding-bottom: 24px; }
+  .toc h2 { font-size: 1.5em; }
+  .toc ol { padding-left: 0; list-style: none; }
+  .toc li {
+    display: block; padding: 11px 2px; border-bottom: 1px dashed #e8ddc9;
+    cursor: pointer;
+  }
+  .toc li:active { background: #fdf6ec; }
+  .toc li .k { display: inline-block; min-width: 76px; font-size: .76em; }
+  .toc li .t { font-weight: 700; font-size: 1.02em; }
+  .toc li .s { display: block; font-size: .84em; color: #7d6c56; margin-top: 4px; line-height: 1.7; }
+  /* ---------- 章节 ---------- */
+  .chapter { page-break-before: auto; margin-bottom: 40px; scroll-margin-top: 104px; }
+  .bigsec { scroll-margin-top: 104px; }
+  .chhead { padding: 16px 0 10px; }
+  .chhead h2 { font-size: 1.48em; line-height: 1.35; }
+  .chhead .k { font-size: .72em; }
+  /* ---------- 双栏 -> 单栏 ---------- */
+  .grid2 { display: block !important; }
+  .col { padding: 0 !important; border-right: 0 !important; }
+  .col.colB {
+    margin-top: 30px; padding-top: 22px !important;
+    border-top: 2px dashed #dccbb0;
+  }
+  .colhead { font-size: 1.06em; }
+  .colhead .who { font-size: .92em; }
+  /* ---------- 盘图：一屏一个 ---------- */
+  .fig { margin: 12px 0 16px; }
+  .fig img {
+    width: 100%; height: auto;   /* width/height 属性已预留比例，无 CLS */
+    max-height: 82vh; object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 3px 16px rgba(90, 61, 36, .16);
+    background: #fff;
+  }
+  .fig .cap { font-size: .8em; margin-top: 6px; }
+  /* ---------- 表格横向滚动 ---------- */
+  table {
+    display: block; overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    font-size: .84em; white-space: nowrap;
+  }
+  table th, table td { padding: 6px 9px; }
+  /* ---------- 合论块 ---------- */
+  .jointblock {
+    margin-top: 30px; padding: 18px 15px;
+    border-radius: 12px;
+  }
+  .jointblock .jt { font-size: 1.05em; }
+  .note-box, .note-box2 { padding: 13px 14px; font-size: .92em; border-radius: 10px; }
+  .plain p, .plain li { text-align: left; }
+  .plain .poneline { padding: 11px 13px; font-size: 1em; }
+  /* ---------- 顶部吸顶章节条 ---------- */
+  .mbar {
+    display: block;
+    position: fixed; left: 0; right: 0; top: 0; z-index: 997;
+    background: rgba(253, 250, 244, .95);
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    border-bottom: 1px solid #e8ddc9;
+    padding-top: env(safe-area-inset-top);
+  }
+  .mprog { height: 3px; background: #efe6d6; }
+  .mprog i {
+    display: block; height: 100%; width: 0;
+    background: linear-gradient(90deg, #c9743a, #e6b077);
+    transition: width .12s linear;
+  }
+  .mrow { display: flex; align-items: center; gap: 8px; padding: 7px 12px; }
+  .mchs {
+    display: flex; gap: 6px; overflow-x: auto; flex: 1;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch;
+    /* 右侧淡出，提示可横向滚动 */
+    -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 22px), transparent 100%);
+    mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 22px), transparent 100%);
+  }
+  .mchs::-webkit-scrollbar { display: none; }
+  .mchs button {
+    flex: 0 0 auto; padding: 5px 12px; border-radius: 999px;
+    border: 1px solid #e2d6c0; background: #fff;
+    font-size: 13px; color: #6d5b45; font-family: inherit;
+    cursor: pointer; transition: all .15s;
+  }
+  .mchs button.on {
+    background: #c9743a; color: #fff; border-color: #c9743a;
+    box-shadow: 0 2px 8px rgba(201, 116, 58, .32);
+  }
+  .mgear {
+    flex: 0 0 auto; width: 34px; height: 34px; border-radius: 50%;
+    border: 1px solid #e2d6c0; background: #fff; color: #6d5b45;
+    font-size: 16px; line-height: 1; cursor: pointer;
+  }
+  /* ---------- 底部上一章/下一章 ---------- */
+  .mfoot {
+    display: flex;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 998;
+    background: rgba(253, 250, 244, .96);
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    border-top: 1px solid #e8ddc9;
+    padding: 9px 12px;
+    padding-bottom: calc(9px + env(safe-area-inset-bottom));
+    align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .mfoot button {
+    flex: 0 0 auto; padding: 8px 15px; border-radius: 9px;
+    border: 1px solid #e2d6c0; background: #fff;
+    font-size: 14px; color: #6d5b45; font-family: inherit; cursor: pointer;
+  }
+  .mfoot button:disabled { opacity: .35; }
+  .mfoot button:active:not(:disabled) { background: #fdf0e0; }
+  .mfoot #mlab {
+    flex: 1; text-align: center; font-size: 13px;
+    color: #8a7660; white-space: nowrap; overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  /* ---------- 原 Toggle 面板：手机上改为 ⚙ 弹出 ---------- */
+  .toggle {
+    display: none !important;
+    position: fixed !important;
+    left: 10px !important; right: 10px !important;
+    top: 92px !important; bottom: auto !important;
+    z-index: 1002 !important;
+    font-size: 13px !important;
+    box-shadow: 0 8px 32px rgba(90, 61, 36, .28) !important;
+  }
+  .toggle.mopen { display: flex !important; }
+  .toggle .tg button { padding: 5px 10px; font-size: 12.5px; }
+  /* ---------- 灯箱 ---------- */
+  #lb { padding: 8px; }
+  #lb img { max-height: 96vh; object-fit: contain; }
+  /* ---------- 回到顶部 ---------- */
+  .mfab {
+    display: block;
+    position: fixed; right: 14px; bottom: 78px; z-index: 996;
+    width: 42px; height: 42px; border-radius: 50%;
+    border: 1px solid #e2d6c0; background: rgba(255, 255, 255, .95);
+    color: #c9743a; font-size: 19px; line-height: 1;
+    box-shadow: 0 3px 14px rgba(90, 61, 36, .2);
+    cursor: pointer; opacity: 0; pointer-events: none;
+    transition: opacity .2s;
+  }
+  .mfab.show { opacity: 1; pointer-events: auto; }
+}
+
+/* 打印时隐藏所有移动端 UI */
+@media print {
+  .mbar, .mfoot, .mfab, .toggle { display: none !important; }
+}
+
+</style></head>
+<body data-plain="1" data-view="both">
+<div class="mbar" id="mbar"><div class="mprog"><i id="mprogi"></i></div><div class="mrow"><div class="mchs" id="mchs"><button data-t="ch0">本命</button><button data-t="ch1">1限</button><button data-t="ch2">2限</button><button data-t="ch3">3限</button><button data-t="ch4">4限</button><button data-t="ch5">5限</button><button data-t="ch6">6限</button><button data-t="ch7">7限</button><button data-t="ch8">8限</button><button data-t="chj">业力</button></div><button class="mgear" id="mgear" aria-label="显示设置">⚙</button></div></div><div class="mfoot"><button id="mprev">‹ 上一章</button><span id="mlab">封面</span><button id="mnext">下一章 ›</button></div><button class="mfab" id="mfab" aria-label="回到顶部">↑</button>
+
+
+<div class="toggle" id="toggle">
+  <button id="tgfold" title="收起 / 展开面板">≡ 面板</button>
+  <div class="tg"><span class="tgl">视图</span>
+    <button data-view="both" class="on">双栏</button>
+    <button data-view="a">只看甲</button>
+    <button data-view="b">只看乙</button></div>
+  <div class="tg"><span class="tgl">语言</span>
+    <button data-plain="1" class="on">大白话</button>
+    <button data-plain="0">专业原版</button></div>
+  <div class="tg"><span class="tgl">字号</span>
+    <button id="fsdown">A-</button>
+    <button id="fsval" disabled>100%</button>
+    <button id="fsup">A+</button></div>
+</div>
+
+<div class="cover">
+<div class="brand">NEKOYA · 紫 微 斗 数</div>
+<h1>紫微合盘全解</h1>
+<div class="sub2">本命 + 九大限 · 白话 / 专业 双读</div>
+<div class="rule"></div>
+<div class="pair">
+<b>EscoffierZhou</b>　2004-05-23 04:17　成都 · 寅时 · 阳男 火六局<br>
+<b>LindaSong</b>　2007-03-15 05:13　临沂 · 卯时 · 阴女 金四局
+</div>
+<div class="rule"></div>
+<div class="foot">
+<span class="pc-only">每章左栏为甲（EscoffierZhou）、右栏为乙（LindaSong），底部单栏为两人合论</span><span class="mb-only">每章先甲后乙（上下排列），底部为两人合论</span><br>
+<span class="pc-only">左上角面板可切换：</span><span class="mb-only">顶部 ⚙ 可切换：</span><b>双栏 / 只看甲 / 只看乙</b>　·　<b>大白话 / 专业原版</b>　·　<b>字号 A- A+</b><br>
+卷末《业力合盘》为整段单栏总结 —— 用于说明两人的业力关系<br>
+基准年 2026 · 现为情侣
+</div>
+</div>
+<div class="toc"><h2>目 录</h2><ol>
+<li><span class="k">CHAPTER 0</span><span class="t">本命盘</span><span class="s">先天底色 —— 未经大限扰动的「原厂设置」</span></li>
+<li><span class="k">CHAPTER 1</span><span class="t">第 1 大限</span><span class="s">甲 16–25 岁 ／ 乙 14–23 岁　·　「少年气盛，各寻出处」</span></li>
+<li><span class="k">CHAPTER 2</span><span class="t">第 2 大限</span><span class="s">甲 26–35 岁 ／ 乙 24–33 岁　·　「一个在往外闯，一个在往里安」</span></li>
+<li><span class="k">CHAPTER 3</span><span class="t">第 3 大限</span><span class="s">甲 36–45 岁 ／ 乙 34–43 岁　·　「一个置产成家，一个要耐住性子」</span></li>
+<li><span class="k">CHAPTER 4</span><span class="t">第 4 大限</span><span class="s">甲 46–55 岁 ／ 乙 44–53 岁　·　「他的巅峰期，她的名声期」</span></li>
+<li><span class="k">CHAPTER 5</span><span class="t">第 5 大限</span><span class="s">甲 56–65 岁 ／ 乙 54–63 岁　·　「两个人都走回交友宫」</span></li>
+<li><span class="k">CHAPTER 6</span><span class="t">第 6 大限</span><span class="s">甲 66–75 岁 ／ 乙 64–73 岁　·　「一个出门即运，一个走走停停」</span></li>
+<li><span class="k">CHAPTER 7</span><span class="t">第 7 大限</span><span class="s">甲 76–85 岁 ／ 乙 74–83 岁　·　「他的关卡，她的安稳」</span></li>
+<li><span class="k">CHAPTER 8</span><span class="t">第 8 大限</span><span class="s">甲 86–95 岁 ／ 乙 84–93 岁　·　「归于平淡」</span></li>
+<li><span class="k">JOINT</span><span class="t">业力合盘</span><span class="s">两张盘放在一起会看到什么 —— 结构与摩擦点 · 时间轴 · 2026 · 总断</span></li>
+</ol>
+<div class="note-box" style="margin-top:10mm"><b>如何阅读本书：</b>每一章对应网站上的一个页面。左栏（甲）与右栏（乙）各含四部分：<b>①该限命盘截图</b>（可点击放大）　<b>②大白话解读</b>（默认显示）　<b>③专业原版逐宫解读 + 大限命宫与四化落点（自动解析，供核对）</b>　<b>④十二宫速查表</b>。页面底部单栏为 <b>两人该限的合论</b>。<br><br><b>关于两种写法：</b>「大白话」是把同一张盘用日常语言讲一遍，「专业原版」保留星曜、庙陷、四化等原始术语 —— 两份解读依据的是同一张盘，只是说法不同。左上角面板的选择会记在浏览器里，下次打开自动恢复。<br><br><b>关于盘图：</b>本书内嵌盘图经自动检测中缝切分为单人盘。若需更高清的原盘，请查看同目录 <b>PDF输出/</b> 下的九份 350dpi 全页 PDF。</div>
+</div>
+<div class="chapter" id="ch0">
+<div class="chhead"><div class="k">CHAPTER 0</div><h2>本命盘</h2><div class="s">先天底色 —— 未经大限扰动的「原厂设置」</div></div>
+<div class="grid2">
+<div class="col colA">
+<div class="colhead"><div class="who">EscoffierZhou</div><div class="mt">2004-05-23 04:17 成都 · 寅时 · 阳男 火六局 · 命主文曲 / 身主天梁 · 命宫卯 / 身宫未</div></div>
+<div class="fig"><img src="img/A_00.webp" width="1786" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">本命盘 · 甲（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>你是那种「看着很稳、心里却藏着一把刀」的人 —— 扛得住事，但不肯示弱。</p>
+
+<h5>你是个什么样的人</h5>
+<p>你的命宫坐在 <b>天府</b>（在卯）。天府在斗数里是「库房、钱柜、大管家」——坐在命宫，意思是<b>你天生有种「这事我得管起来」的责任感</b>：稳、靠得住、不喜欢乱来。别人眼里你是「能把事托给你」的那一种人。</p>
+<p>但同一格还有两颗不太乖的星：<b>擎羊（落陷）</b>和<b>大耗</b>。擎羊是一把刀，落陷就是<b>刀口朝自己</b>——所以你表面温和有礼，一旦被人看轻、被踩到那条线，会突然硬到底；而硬完之后，最难受的也是你自己。大耗则是「耗」：你不擅长攒闲气，也不太擅长攒闲钱，容易在某个点上一次性爆掉或一次性花掉。</p>
+
+<h5>你最强的一块：贵人 + 位置</h5>
+<p>看你的官禄宫（辛未）：<b>天相 + 左辅 + 右弼 + 天钺</b>，而且你的<b>身宫也在这里</b>（身宫＝你这辈子实际会把重心放在哪）。天相是「印」，左辅右弼是「左右手」，天钺是「贵人」。这几个凑在一起说明一件事：</p>
+<p class="pkey">你最适合的位置，不是一个人单干的独行侠，而是「关键的中枢 / 二把手 / 真正操盘的那个人」。</p>
+<p>你越是在一个组织、一个团队里当那个「上面看得见、下面离不了」的角色，你越顺。孤军奋战你也能干，但你会干得又累又不被承认。</p>
+
+<h5>你的行动模式：想很久 → 突然干</h5>
+<p>迁移宫（癸酉）是 <b>武曲（化科）+ 七杀 + 地空 + 天空</b>。武曲是财星也是「硬骨头」，化科＝<b>你的专业能力会被外面的人认可，出门有面子</b>；七杀＝骨子里想闯；地空天空＝心里那块「空落落」的、想得比做得多。所以你不是冲动型，你是<b>憋很久，然后一击</b>的那种。</p>
+
+<h5>你的感情模式（这一条最要紧）</h5>
+<p>夫妻宫（丁丑）：<b>紫微（庙）+ 破军（旺）化权 + 天魁 + 陀罗 + 地劫</b>。</p>
+<ul>
+<li><b>紫微在夫妻＝</b>你天生被「有主见、有气场、拿得住场」的人吸引。太软、太需要你照顾的类型，你反而提不起劲。</li>
+<li><b>破军化权＝</b>你在感情里必须要有主动权；而且你的关系注定会经历一次「推翻重建」——不是分手，是<b>关系形态被彻底改写一次</b>（比如从朋友变情侣、从异地变同住、从恋爱变婚姻）。</li>
+<li><b>陀罗 + 地劫＝</b>你处理感情问题的方式是「熬」，不是「解决」。这一条是你要改的：你越熬，对方越觉得你不在乎。</li>
+</ul>
+
+<h5>钱</h5>
+<p>财帛宫（乙亥）是 <b>空宫</b>。空宫不是没钱，是「没有固定形态」——<b>你不适合靠死工资一点点攒</b>，你的钱要靠本事、靠专业、靠项目变现。空宫的好处是弹性大，你能换赛道；坏处是没有底，你需要自己给自己造一个「底线账户」。</p>
+
+<h5>身体（一生最需要照看的一格）</h5>
+<p>疾厄宫（甲戌）：<b>太阳（落陷）化忌</b>。太阳是日光，也是「心力、眼睛、心」。化忌＋落陷＝<b>你的能量不是不够，是耗得快</b>。具体表现：容易累、睡不实、用眼过度、心里装事不往外说。它同时连着「父亲」这条线——父亲的身体与关系，会是你心里一直的重量。</p>
+
+<h5>你这一生的功课</h5>
+<p class="pkey">把「我扛得住」，改成「我需要帮忙」。</p>
+<p>你的盘赢在「稳」和「贵」——有格局、有贵人、有专业；输在「不肯示弱」。你所有的累，几乎都是从那一句「我没事」开始的。</p>
+</div>
+<div class="pro"><div class="dstrip">本命盘 · 十二宫均为原始宫位，无大限介入</div>
+<h4>命宫：府相朝垣，稳里带冲</h4>
+<p>命宫 <b>丁卯</b> 坐 <b>天府（得）</b>，同宫 <b>擎羊（陷）</b>、八座、天寿（陷）、大耗。三方四正：官禄 <b>天相（得）＋左辅 右弼 天钺</b>、迁移 <b>武曲（利）★科 ＋ 七杀（旺）＋ 地空 天空</b>、财帛乙亥空宫。</p>
+<p>天府＋天相在三方相会，是标准的 <b>「府相朝垣」</b>——库星与印星同现，主有格局、能掌资源、宜守成。但两处细节让他不是纯稳的人：① 命宫同坐 <b>擎羊（陷）＋大耗</b>，性子有股不服输的锐劲，来火快、对自己苛；② 迁移宫 <b>武曲七杀夹地空天空</b>，外面温和、内心一直想闯。合起来是 <b>「稳中带冲」</b>：不轻易冒险，一旦被看轻就突然硬到底。</p>
+<p><b>身宫落官禄（辛未）</b>：天相＋左辅＋右弼＋天钺＋红鸾＋天官。这是极好的「辅佐—被提拔」结构，适合做团队中枢、二把手，容易被上级看见。红鸾在官禄＝缘分常从工作场合来；寡宿同宫＝也容易忙到一个人。</p>
+<h4>十二宫要点</h4>
+<table class="mini"><tr><th>宫位</th><th>干支</th><th>主星与关键</th></tr>
+<tr><td>命宫</td><td>丁卯</td><td>天府(得) 擎羊(陷) 天寿(陷) 大耗 —— 库星守命，锐劲藏锋</td></tr>
+<tr><td>兄弟</td><td>丙寅</td><td>禄存(庙) 天马(旺) 凤阁 年解 天虚 —— 手足/伙伴带财带动</td></tr>
+<tr><td>夫妻</td><td>丁丑</td><td>紫微(庙) 破军(旺)<b>★权</b> 天魁 陀罗(庙) 地劫(陷) —— 必有一次推翻重建</td></tr>
+<tr><td>子女</td><td>丙子</td><td>天机(庙) 铃星(陷) 天刑(平) —— 机变多、也主不安定</td></tr>
+<tr><td>财帛</td><td>乙亥</td><td><b>空宫</b> 三台 恩光 天才 天巫 孤辰 —— 财无定式，靠本事变现</td></tr>
+<tr><td>疾厄</td><td>甲戌</td><td>太阳(不)<b>★忌</b> 解神 天哭 —— 心力、睡眠、心血管需留意</td></tr>
+<tr><td>迁移</td><td>癸酉</td><td>武曲(利)<b>★科</b> 七杀(旺) 地空 天空 —— 出门即场，外强内闯</td></tr>
+<tr><td>交友</td><td>壬申</td><td>天同(旺) 天梁(陷) 文昌(得) 截空 阴煞 —— 福荫之友，也有空落</td></tr>
+<tr><td>官禄</td><td>辛未</td><td>天相(得) 左辅 右弼 天钺 <b>（身宫）</b> —— 辅弼钺齐会，贵人极厚</td></tr>
+<tr><td>田宅</td><td>庚午</td><td>巨门(旺) 文曲(陷) 旬空 —— 家宅重口舌与文书</td></tr>
+<tr><td>福德</td><td>己巳</td><td>廉贞(陷)<b>★禄</b> 贪狼(陷) 天德 —— 会玩、有品味、桃花旺</td></tr>
+<tr><td>父母</td><td>戊辰</td><td>太阴(陷) 火星(陷) 华盖 蜚廉 —— 与母系/长辈有压抑感</td></tr></table>
+<h4>生年四化（甲干）—— 一生的四条主线</h4>
+<ul>
+<li><b>廉贞化禄 → 福德宫（己巳）</b>：享受力强，兴趣、社交、审美的能量最旺，一生懂得「活得有意思」。</li>
+<li><b>破军化权 → 夫妻宫（丁丑）</b>：感情里必有一次推翻重建，且他天然要主导权。</li>
+<li><b>武曲化科 → 迁移宫（癸酉）</b>：出门有面子、专业被看见，靠一技之长立身。</li>
+<li><b>太阳化忌 → 疾厄宫（甲戌）</b>：一生最需守住的软肋——心力消耗、睡眠、眼睛与心血管；也连到父亲这条线。</li>
+</ul>
+<h4>一句话底色</h4>
+<p>有守成之器、有贵人之路、有出门之勇；<b>但情绪与体力是唯一的短板</b>。他的命格赢在「稳与贵」，输在「不肯示弱」。这一生真正的功课，是把「我扛得住」改口成「我需要帮忙」。</p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">子女</td><td class="g">丙子</td><td class="n">子女</td><td>天机(庙) 龙池(旺) 铃星(陷) 天刑(平)</td></tr><tr><td class="p">夫妻</td><td class="g">丁丑</td><td class="n">夫妻</td><td>紫微(庙) 破军(旺)<span class="hua">[生年权]</span> 天魁(旺) 天喜(陷) 月德 地劫(陷) 陀罗(庙)</td></tr><tr><td class="p">兄弟</td><td class="g">丙寅</td><td class="n">兄弟</td><td>禄存(庙) 天马(旺) 凤阁(庙) 年解(庙) 天月 天虚(旺)</td></tr><tr><td class="p">命宫</td><td class="g">丁卯</td><td class="n">命宫</td><td>天府(得) 八座(平) 天寿(陷) 擎羊(陷) 大耗(不)</td></tr><tr><td class="p">父母</td><td class="g">戊辰</td><td class="n">父母</td><td>太阴(陷) 封诰 华盖(庙) 火星(陷) 蜚廉</td></tr><tr><td class="p">福德</td><td class="g">己巳</td><td class="n">福德</td><td>廉贞(陷)<span class="hua">[生年禄]</span> 贪狼(陷) 天德(旺)</td></tr><tr><td class="p">田宅</td><td class="g">庚午</td><td class="n">田宅</td><td>巨门(旺) 文曲(陷) 旬空(庙)</td></tr><tr><td class="p">官禄</td><td class="g">辛未</td><td class="n">官禄</td><td>天相(得) 左辅(庙) 右弼(庙) 天钺(旺) 红鸾(陷) 天官(庙) 寡宿(不) 副旬(陷)</td></tr><tr><td class="p">交友</td><td class="g">壬申</td><td class="n">交友</td><td>天同(旺) 天梁(陷) 文昌(得) 台辅 截空(庙) 阴煞 天伤(平)</td></tr><tr><td class="p">迁移</td><td class="g">癸酉</td><td class="n">迁移</td><td>武曲(利)<span class="hua">[生年科]</span> 七杀(旺) 天贵(庙) 天福(庙) 地空(庙) 天空(旺) 副截(庙)</td></tr><tr><td class="p">疾厄</td><td class="g">甲戌</td><td class="n">疾厄</td><td>太阳(不)<span class="hua">[生年忌]</span> 解神(庙) 天哭(平) 天使(陷)</td></tr><tr><td class="p">财帛</td><td class="g">乙亥</td><td class="n">财帛</td><td>三台(平) 恩光(不) 天才(庙) 天巫 孤辰(陷)</td></tr></table></div>
+</div>
+<div class="col colB">
+<div class="colhead"><div class="who">LindaSong</div><div class="mt">2007-03-15 05:13 临沂 · 卯时 · 阴女 金四局 · 命主巨门 / 身主天机 · 命宫亥 / 身宫巳</div></div>
+<div class="fig"><img src="img/B_00.webp" width="1875" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">本命盘 · 乙（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>你是那种「把别人的事当自己的事、自己的事自己咽」的人 —— 心软、有原则、也累。</p>
+
+<h5>你是个什么样的人</h5>
+<p>你的命宫坐在 <b>天梁</b>（在亥，落陷）。天梁是「荫星、老人星、药星」——<b>有原则、讲义气、爱护着人、也爱讲道理（有时候像在说教）</b>。落陷的意思是：<b>你想护住的人，常常护不住；你很早就在靠自己</b>。这不是你不够好，是这颗星给你的题目本来就是「先学着自己站住」。</p>
+<p>同宫有 <b>天魁（旺）</b>——你命里有「长辈缘」，尤其是年长的男性长辈或前辈，会在关键时候拉你一把。你回想一下，你的运气里一直有「某个大人」的影子。</p>
+
+<h5>你最关键的一格：官禄宫空宫</h5>
+<p>你的官禄宫（癸卯）是<b>空宫</b>。这一条非常重要：</p>
+<p class="pkey">你的事业方向不是「天生注定」的，是没有剧本的。</p>
+<p>所以你会一直在想「我这辈子到底该干什么」，并且常常觉得别人都比自己清楚。这不是你的问题，是你的盘本来就没写答案。解法有两个：<b>①</b> 自己去试，试出来的就是答案；<b>②</b> 借对宫——你的夫妻宫（天机 + 巨门），也就是<b>你在感情稳定、或遇到对的人／对的合作者之后，反而更容易定下方向</b>。这不叫依附，这叫你的结构。</p>
+
+<h5>你的解法是「先走出去」</h5>
+<p>你的<b>身宫落在迁移宫</b>（乙巳）：<b>天同（化权）+ 天马</b>。身宫＝你这辈子实际会走的路，落在迁移＝<b>你要往外走</b>。天同是福星，化权＝<b>越往外、越见世面，你越有福气、越有底气</b>。天马＝动。</p>
+<p>但同一格还有 <b>陀罗（陷）</b>：陀罗就是「拖、转圈」。所以你的真实节奏是——<b>想了很久很久，然后突然出发。</b> 你不是「想清楚再出门」，你是「出门了才想清楚」。</p>
+
+<h5>你的感情模式</h5>
+<p>夫妻宫（己酉）：<b>天机（旺）化科 + 巨门（庙）化忌 + 天钺 + 天刑</b>。</p>
+<ul>
+<li><b>天机化科＝</b>你特别欣赏「聪明、有才气、脑子快」的人。你会因为一个人「有意思」而心动，而不只是因为他对你好。</li>
+<li><b>巨门化忌＝</b>沟通是你感情里的第一道坎。巨门是「口」，化忌＝<b>话说出来容易走样；你也会反复咀嚼对方的一句话，自己越嚼越难受</b>。很多委屈其实是「他没那样说，但你是那样听的」。</li>
+<li><b>天刑＝</b>你对关系有标准、有一点洁癖，触碰底线的事你很难装没事。</li>
+</ul>
+
+<h5>你的心：容易紧</h5>
+<p>福德宫（癸丑）是空宫，只有 <b>铃星</b>。福德宫看的是「你心里舒不舒服」。空宫＋铃星＝<b>你心里常有一根弦松不下来，晚上容易想事、容易焦虑</b>。你需要的不是「别想了」，而是<b>有一个真实的出口</b>（说出来、写下来、走出去）。</p>
+
+<h5>钱</h5>
+<p>财帛宫（丁未）是 <b>太阳 + 太阴 + 太阴化禄 + 擎羊</b>。日月同宫＝你对钱有「两套标准」：<b>想攒，又想花</b>。太阴化禄＝你有细水长流的财源；擎羊＝敢花、有冲劲。<b>你的钱不是赚不到，是容易被一次情绪消费带走一大块。</b></p>
+
+<h5>身体（你最好的一格）</h5>
+<p>疾厄宫（丙午）：<b>武曲 + 天府 + 禄存</b> —— 三颗吉星聚在这里。这一格是全盘底子最好的：<b>身体有本钱、也有资源</b>。但请记得：底子好不等于可以乱用，你最怕的是熬夜硬撑。</p>
+
+<h5>你这一生的功课</h5>
+<p class="pkey">把「忍」，改成「说轻一点，但要说出来」。</p>
+<p>你的委屈百分之九十不是别人给的，是「你没说，然后期待他懂」造成的。你天生愿意照顾人，但照顾不等于沉默。</p>
+</div>
+<div class="pro"><div class="dstrip">本命盘 · 十二宫均为原始宫位，无大限介入</div>
+<h4>命宫：天梁坐命，荫星落陷</h4>
+<p>命宫 <b>辛亥</b> 坐 <b>天梁（陷）</b>，同宫 <b>天魁（旺）</b>、凤阁（旺）、天福（庙）、年解。三方四正：财帛 <b>太阳（得）＋太阴（不）★禄</b>、迁移 <b>天同（庙）★权 ＋ 天马</b>、<b>官禄癸卯空宫</b>。</p>
+<p>天梁是 <b>「荫星」</b>——有原则、讲义气、爱照顾人、也爱说教；落陷＝想护人却常护不住，早年多靠自己；天魁同宫＝长辈／男性长辈的助力一直在。<b>官禄宫空宫</b> 是这张盘的关键：事业方向不是天生定好的，要靠自己摸索，或 <b>借对宫（夫妻宫 天机巨门）</b>——也就是容易在伴侣／合作者的影响下决定事业走向。</p>
+<p><b>身宫落迁移（乙巳）</b>：天同（庙）★权＋天马＋三台＋封诰＋天巫＋陀罗（陷）。天同化权＝越往外走、越见世面越有福气，也越想自己说了算；陀罗陷＝行动常拖，习惯「想很久才动」。<b>她的人生解法是「先走出去」，不是先想清楚再出门。</b></p>
+<h4>十二宫要点</h4>
+<table class="mini"><tr><th>宫位</th><th>干支</th><th>主星与关键</th></tr>
+<tr><td>命宫</td><td>辛亥</td><td>天梁(陷) 天魁(旺) 凤阁 天福 年解 —— 有原则、爱照顾人、荫而不厚</td></tr>
+<tr><td>兄弟</td><td>庚戌</td><td>紫微(得) 天相(得) 右弼(庙) 天喜(陷) 寡宿(陷) —— 手足格局高、心里偏孤</td></tr>
+<tr><td>夫妻</td><td>己酉</td><td>天机(旺)<b>★科</b> 巨门(庙)<b>★忌</b> 天钺 天刑 —— <b>科忌同宫，沟通是第一课题</b></td></tr>
+<tr><td>子女</td><td>戊申</td><td>贪狼(平) 地空(庙) 解神 天德 —— 欲望与灵性并存，由来去快</td></tr>
+<tr><td>财帛</td><td>丁未</td><td>太阳(得) 太阴(不)<b>★禄</b> 昌曲 恩光 天贵 擎羊(庙) —— 日月并明，赚得动也花得动</td></tr>
+<tr><td>疾厄</td><td>丙午</td><td>武曲(旺) 天府(旺) 禄存(庙) —— <b>三吉聚，身体底子全盘最好</b></td></tr>
+<tr><td>迁移</td><td>乙巳</td><td>天同(庙)<b>★权</b> 天马 陀罗(陷) <b>（身宫）</b> —— 往外走越有福</td></tr>
+<tr><td>交友</td><td>甲辰</td><td>破军(旺) 左辅(庙) 红鸾(庙) 天寿(庙) 大耗 —— 朋友多变动，人缘极旺</td></tr>
+<tr><td>官禄</td><td>癸卯</td><td><b>空宫</b> 龙池 截空 —— 事业无剧本，须自填或借夫妻宫</td></tr>
+<tr><td>田宅</td><td>壬寅</td><td>廉贞(庙) 地劫(平) 孤辰(平) 阴煞 —— 家宅讲究，也有孤寂与变数</td></tr>
+<tr><td>福德</td><td>癸丑</td><td><b>空宫</b> 铃星(得) —— 内心常有一根弦紧着，夜里多思</td></tr>
+<tr><td>父母</td><td>壬子</td><td>七杀(旺) 火星(陷) 天空(陷) —— 与原生家庭是「急、冲、空」</td></tr></table>
+<h4>生年四化（丁干）—— 一生的四条主线</h4>
+<ul>
+<li><b>太阴化禄 → 财帛宫（丁未）</b>：对钱有安全感需求，勤俭也能积，情绪性消费是软肋。</li>
+<li><b>天同化权 → 迁移宫（乙巳·身宫）</b>：越动越有福，也越想自己说了算 —— 她的人生必须靠「走」打开。</li>
+<li><b>天机化科 → 夫妻宫（己酉）</b>：特别欣赏有才气的伴侣，容易被聪明人吸引。</li>
+<li><b>巨门化忌 → 夫妻宫（己酉）</b>：<b>婚姻/亲密关系的最大课题是「说话」</b>——一句话说重就结怨，也容易反复咀嚼对方的话。</li>
+</ul>
+<h4>一句话底色</h4>
+<p>天梁的「重」＋天同的「软」＋太阴化禄的「要安全感」，她的内核是 <b>「我照顾你，但请不要让我猜」</b>。这张盘最大的资源是疾厄宫三吉聚（身体好、能扛）与财帛日月并明；最大的关隘是 <b>官禄空宫（方向感）</b> 与 <b>夫妻科忌同宫（表达）</b>。</p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">父母</td><td class="g">壬子</td><td class="n">父母</td><td>七杀(旺) 火星(陷) 天空(陷)</td></tr><tr><td class="p">福德</td><td class="g">癸丑</td><td class="n">福德</td><td>铃星(得) 蜚廉</td></tr><tr><td class="p">田宅</td><td class="g">壬寅</td><td class="n">田宅</td><td>廉贞(庙) 天官(平) 地劫(平) 孤辰(平) 阴煞 副截(陷)</td></tr><tr><td class="p">官禄</td><td class="g">癸卯</td><td class="n">官禄</td><td>龙池(庙) 截空(平)</td></tr><tr><td class="p">交友</td><td class="g">甲辰</td><td class="n">交友</td><td>破军(旺) 左辅(庙) 红鸾(庙) 天寿(庙) 月德 天伤(平) 大耗(平)</td></tr><tr><td class="p">迁移</td><td class="g">乙巳</td><td class="n">迁移</td><td>天同(庙)<span class="hua">[生年权]</span> 天马(平) 三台(平) 封诰 天巫 陀罗(陷) 天虚(旺)</td></tr><tr><td class="p">疾厄</td><td class="g">丙午</td><td class="n">疾厄</td><td>武曲(旺) 天府(旺) 禄存(庙) 天使(平) 副旬(庙)</td></tr><tr><td class="p">财帛</td><td class="g">丁未</td><td class="n">财帛</td><td>太阳(得) 太阴(不)<span class="hua">[生年禄]</span> 文昌(利) 文曲(旺) 恩光(旺) 天贵(旺) 华盖(陷) 擎羊(庙) 旬空(陷) 天哭(平)</td></tr><tr><td class="p">子女</td><td class="g">戊申</td><td class="n">子女</td><td>贪狼(平) 解神(不) 天德(平) 地空(庙)</td></tr><tr><td class="p">夫妻</td><td class="g">己酉</td><td class="n">夫妻</td><td>天机(旺)<span class="hua">[生年科]</span> 巨门(庙)<span class="hua">[生年忌]</span> 天钺(庙) 八座(庙) 台辅 天刑(庙)</td></tr><tr><td class="p">兄弟</td><td class="g">庚戌</td><td class="n">兄弟</td><td>紫微(得) 天相(得) 右弼(庙) 天喜(陷) 天才(陷) 天月 寡宿(陷)</td></tr><tr><td class="p">命宫</td><td class="g">辛亥</td><td class="n">命宫</td><td>天梁(陷) 天魁(旺) 凤阁(旺) 天福(庙) 年解(得)</td></tr></table></div>
+</div>
+</div>
+<div class="grid2"><div class="jointblock"><div class="jt">两人合论 · 本命盘</div>
+<p class="lead">两张本命盘放在一起，第一眼看到的是三个「意外对齐」：</p>
+<ul>
+<li><b>命宫互落空宫：</b> 甲命宫（丁卯）→ 乙的官禄宫（癸卯·空宫）；乙命宫（辛亥）→ 甲的财帛宫（乙亥·空宫）。两个人在对方盘上都落在 <b>空宫</b> 上。</li>
+<li><b>天梁双线：</b> 甲的身主 = 天梁；乙的命宫主星 = 天梁（陷）。</li>
+<li><b>都是「内耗型」软肋：</b> 甲的太阳生年忌落疾厄（心力耗损），乙的福德宫空宫见铃星（心弦常紧）。</li>
+</ul>
+<p>这三条构成了这段关系的底层逻辑，详见书末 <b>《业力合盘》</b> 一章。</p>
+</div></div>
+</div>
+<div class="chapter" id="ch1">
+<div class="chhead"><div class="k">CHAPTER 1</div><h2>第 1 大限</h2><div class="s">甲 16–25 岁 ／ 乙 14–23 岁　·　「少年气盛，各寻出处」</div></div>
+<div class="grid2">
+<div class="col colA">
+<div class="colhead"><div class="who">EscoffierZhou · 16–25 岁</div><div class="mt">戊辰限 · 踏本命父母宫 · 大限四化 戊干（贪狼禄 / 太阴权 / 右弼科 / 天机忌）</div></div>
+<div class="fig"><img src="img/A_01.webp" width="1786" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 1 大限 · 甲（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（16–25 岁，约 2019–2028）的主题是「家、根、归属」—— 以及你特别想「自己说了算」。</p>
+
+<h5>这十年的舞台：父母宫</h5>
+<p>你这十年的大限命宫落在 <b>戊辰（父母宫）</b>。父母宫不只是爸妈，它代表<b>长辈、家庭、根，以及你在这个世界上的「出处」</b>。所以这十年你会反复处理「我和家里的关系」这个题目——包括你想要的自由、他们对你的期待，还有你心里那句「我又不是小孩了」。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>太阴（落陷）+ 火星（落陷）坐命宫：</b>太阴是「母亲、情感、家的感觉、夜里」。落陷＋火星＝<b>心里有一块说不清的委屈</b>，容易憋着、夜里想、然后突然爆一下。这不是你脆弱，是这个组合本来就这样。</li>
+<li><b>太阴在这个位置又接到「大限化权」：</b>你这十年最强烈的念头是<b>「我要自己做主」</b>。凡是被安排、被决定的事，你都会本能抗拒——哪怕那个安排其实是对的。</li>
+<li><b>贪狼化禄落到你的福德宫：</b>这是这十年最甜的一件事。贪狼是「玩、兴趣、社交、欲望」，化禄在福德＝<b>你这十年最会玩、最有兴致、朋友最多、爱好最丰富</b>。你人生里最想折腾点什么的，就是这一段。</li>
+<li><b>右弼化科落到你的官禄宫（也就是你的身宫）：</b>学习／工作上有贵人帮你、容易被看见、被推荐。</li>
+<li><b>天机化忌落到本限的财帛宫：</b>花钱这件事会反复——报课、买设备、投资、计划一变再变。不是破财，是「钱的事让你烦、让你反复算」。</li>
+</ul>
+
+<h5>这十年的感情</h5>
+<p>大限夫妻宫在 <b>丙寅：禄存（庙）+ 天马（旺）</b>。禄存＝<b>对方会给你实际的帮助</b>（不只是情绪价值）；天马＝<b>跟「距离、走动、异地、来回跑」有关</b>。你们现在的状态大概很贴这个：要么有距离，要么一直在动。</p>
+
+<h5>要注意什么</h5>
+<ul>
+<li>别把「独立」跟「对抗」搞混。你现在最想证明的是「我不需要你们管」，但真正让人独立的不是这句话，是<b>能力</b>。</li>
+<li>火星在命宫：你的火来得快。发出去的话收不回来，尤其对家里人。</li>
+<li>钱的事别做长周期承诺（分期、长期订阅、需要持续投钱的项目），天机忌在这一格会让你反复改主意。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>这十年你不需要赢过家里，你需要的是「有一件自己真的做成的事」。做成一件，你所有的不服气都会变成底气。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 戊辰（本命父母宫） ｜ <b>大限四化</b>（戊干）贪狼禄 太阴权 右弼科 天机忌<br><b>落点</b> 贪狼化禄→己巳 父母宫 ｜ 右弼化科→辛未 田宅宫 ｜ 天机化忌→丙子 财帛宫 ｜ 太阴化权→戊辰 命宫</div>
+<h4>大限命宫：戊辰（父母宫）</h4>
+<p><b>太阴（陷）＋大限化权</b>、华盖（庙）、火星（陷）、封诰、蜚廉。</p>
+<p>太阴主母亲、主住所、主内敛的情绪。落陷又拿到大限化权，意思是 <b>「这十年他极想自己说了算，却偏偏使不上力」</b>——想独立、想被当成大人，但现实还在父母的屋檐下。火星（陷）同宫，脾气来得急、也走得快；华盖庙则给他一层孤高底色，喜欢一个人待着。</p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td>太阴化权</td><td>大限命宫（戊辰）</td><td>这十年要自主权，但会用力过猛</td></tr>
+<tr><td>贪狼化禄</td><td>大限父母宫（己巳·本命福德）</td><td>兴趣、社交、桃花全面爆发；长辈这条线有享受与交际的能量</td></tr>
+<tr><td>右弼化科</td><td>大限田宅宫（辛未·本命官禄）</td><td>居所与「家」的环境稳定、有人帮</td></tr>
+<tr><td>天机化忌</td><td>大限财帛宫（丙子·本命子女）</td><td>钱的事反复多想、变动多</td></tr></table>
+<h4>大限夫妻宫：丙寅（禄存庙 ＋ 天马旺 ＋ 凤阁 ＋ 年解 ＋ 天月 ＋ 天虚）</h4>
+<p>这十年感情宫的底色是 <b>「有依靠、也常移动」</b>——禄存（财与稳）配天马（动与远），典型是校园、异地、或因为学业/搬家而开始的缘分。天虚同宫＝有一段「看着有其实不实」的心动。</p>
+<h4>大限官禄宫：壬申（天同旺 ＋ 天梁陷 ＋ 文昌得 ＋ 截空 ＋ 阴煞 ＋ 天伤）</h4>
+<p>文昌（得）坐守＝<b>读书运是这十年的正资产</b>，考试、升学、文书类的事顺利。但截空＋阴煞＋天伤三颗杂曜扎堆，意味着「明明准备得很好，却总有一两件莫名其妙的事卡住」。</p>
+<h4>这十年的功课</h4>
+<p>把「我要证明自己」慢慢换成「我在长出本事」。太阴陷化权最怕的就是 <b>用力证明</b>——越急着要自主权，越显得没底气。<b>16–25 这十年，攒本事比争口气值钱得多。</b></p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">财帛宫</td><td class="g">丙子</td><td class="n">子女</td><td>天机(庙)<span class="hua">[大限忌]</span> 龙池(旺) 铃星(陷) 天刑(平)</td></tr><tr><td class="p">子女宫</td><td class="g">丁丑</td><td class="n">夫妻</td><td>紫微(庙) 破军(旺)<span class="hua">[生年权]</span> 天魁(旺) 天喜(陷) 月德 地劫(陷) 陀罗(庙)</td></tr><tr><td class="p">夫妻宫</td><td class="g">丙寅</td><td class="n">兄弟</td><td>禄存(庙) 天马(旺) 凤阁(庙) 年解(庙) 天月 天虚(旺)</td></tr><tr><td class="p">兄弟宫</td><td class="g">丁卯</td><td class="n">命宫</td><td>天府(得) 八座(平) 天寿(陷) 擎羊(陷) 大耗(不)</td></tr><tr><td class="p">命宫</td><td class="g">戊辰</td><td class="n">父母</td><td>太阴(陷)<span class="hua">[大限权]</span> 封诰 华盖(庙) 火星(陷) 蜚廉</td></tr><tr><td class="p">父母宫</td><td class="g">己巳</td><td class="n">福德</td><td>廉贞(陷)<span class="hua">[生年禄]</span> 贪狼(陷)<span class="hua">[大限禄]</span> 天德(旺)</td></tr><tr><td class="p">福德宫</td><td class="g">庚午</td><td class="n">田宅</td><td>巨门(旺) 文曲(陷) 旬空(庙)</td></tr><tr><td class="p">田宅宫</td><td class="g">辛未</td><td class="n">官禄</td><td>天相(得) 左辅(庙) 右弼(庙)<span class="hua">[大限科]</span> 天钺(旺) 红鸾(陷) 天官(庙) 寡宿(不) 副旬(陷)</td></tr><tr><td class="p">官禄宫</td><td class="g">壬申</td><td class="n">交友</td><td>天同(旺) 天梁(陷) 文昌(得) 台辅 截空(庙) 阴煞 天伤(平)</td></tr><tr><td class="p">交友宫</td><td class="g">癸酉</td><td class="n">迁移</td><td>武曲(利)<span class="hua">[生年科]</span> 七杀(旺) 天贵(庙) 天福(庙) 地空(庙) 天空(旺) 副截(庙)</td></tr><tr><td class="p">迁移宫</td><td class="g">甲戌</td><td class="n">疾厄</td><td>太阳(不)<span class="hua">[生年忌]</span> 解神(庙) 天哭(平) 天使(陷)</td></tr><tr><td class="p">疾厄宫</td><td class="g">乙亥</td><td class="n">财帛</td><td>三台(平) 恩光(不) 天才(庙) 天巫 孤辰(陷)</td></tr></table></div>
+</div>
+<div class="col colB">
+<div class="colhead"><div class="who">LindaSong · 14–23 岁</div><div class="mt">壬子限 · 踏本命父母宫 · 大限四化 壬干（天梁禄 / 紫微权 / 左辅科 / 武曲忌）</div></div>
+<div class="fig"><img src="img/B_01.webp" width="1875" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 1 大限 · 乙（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（14–23 岁，约 2020–2029）你在「急着长大」—— 骨头长得最快，心里也最空。</p>
+
+<h5>这十年的舞台：也是父母宫</h5>
+<p>你这十年的大限命宫落在 <b>壬子（父母宫）</b>。注意：<b>甲方同期的十年也落在父母宫</b>。这意味着你们此刻在处理同一个课题——「我和家、我和独立」。这正是你们「同频」的一部分。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>七杀（旺）+ 火星（陷）+ 天空（陷）坐命宫：</b>七杀是「杀破狼」里最猛的一个，主<b>冲、断、破旧</b>；火星＝来得快；天空＝心里空。合起来：<b>急着长大、急着证明、做事有股狠劲；但常常「我到底要什么」是空的</b>。这不是矛盾，这就是长骨头的年纪。</li>
+<li><b>天梁大限化禄，回照到你的本命命宫：</b>这是最好的一个配置。天梁是你的命主星、也是荫星，化禄回照＝<b>这十年你有人护着、有资源给你，就算摔了也不会摔太狠</b>。</li>
+<li><b>紫微化权落到本限的夫妻宫：</b>你这十年遇到的人「有格局、体面、有主见」。同时大限夫妻宫是 <b>庚戌：紫微 + 天相 + 右弼 + 天喜（陷）+ 寡宿（陷）</b>——<b>喜欢是真的，但心里有孤独感，或者关系里有说不出的距离</b>。你这个年纪，这个配置很正常。</li>
+<li><b>左辅化科落到本限的官禄宫：</b>学业／工作上有帮手。</li>
+<li><b>武曲化忌落到本限的迁移宫：</b>出门在外容易耗身体、容易硬撑。<b>这一条请记住：你的底子好，不代表你可以乱用。</b></li>
+</ul>
+
+<h5>要注意什么</h5>
+<ul>
+<li><b>七杀 + 火星会给你速度，但不会给你方向。</b>这十年你最容易犯的错，是用最快的速度去证明一件还没想清楚的事。</li>
+<li><b>天空在命宫：</b>你会有一阵阵的「我这样活着有什么意思」。这不是矫情，是这颗星的特质。解法是「具体的事」——把手上一件小事做完，空的感觉就退一半。</li>
+<li><b>天喜陷 + 寡宿在夫妻宫：</b>这个年纪的感情容易「很投入，但填不满心里那个洞」。别急着用一个人来填空。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>你可以慢一点。你怕的是「慢下来会被人超过」，但你的盘显示相反：<b>你的福气恰恰在「走出去」之后才出现，不在「抢第一」的时候</b>。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 壬子（本命父母宫） ｜ <b>大限四化</b>（壬干）天梁禄 紫微权 左辅科 武曲忌<br><b>落点</b> 武曲化忌→丙午 迁移宫 ｜ 紫微化权→庚戌 夫妻宫 ｜ 天梁化禄→辛亥 兄弟宫 ｜ 左辅化科→甲辰 官禄宫</div>
+<h4>大限命宫：壬子（父母宫）</h4>
+<p><b>七杀（旺）＋火星（陷）＋天空（陷）</b>。</p>
+<p>这是 <b>「急着长大、急着冲、心里却空」</b> 的组合。七杀旺＝行动力与魄力都在最好状态；火星陷＝一点就着；天空陷坐命＝常有莫名其妙的心虚与空落感，「想得比做得多」。她在这一限是 <b>「我要独立证明自己」</b> 的状态——与甲方同一个课题，但她的火气更外显。</p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td>天梁化禄</td><td>大限兄弟宫（辛亥·本命命宫）</td><td><b>这十年她被照顾、有荫庇</b>，本命命宫得禄，是这限最大的加分</td></tr>
+<tr><td>紫微化权</td><td>大限夫妻宫（庚戌·本命兄弟）</td><td>想在家里争一份话语权；遇到的对象体面、有主见</td></tr>
+<tr><td>左辅化科</td><td>大限官禄宫（甲辰·本命交友）</td><td>学业与初入职场有人相助、有名声</td></tr>
+<tr><td>武曲化忌</td><td>大限迁移宫（丙午·本命疾厄）</td><td>出门在外留意安全与小破财；也忌身体硬撑</td></tr></table>
+<h4>大限夫妻宫：庚戌（紫微得 ＋ 天相得 ＋ 右弼庙 ＋ 天喜陷 ＋ 天才陷 ＋ 天月 ＋ 寡宿陷）</h4>
+<p>紫微天相遇右弼＝这十年遇到的对象 <b>体面、有格局、有主见</b>，也容易是「被别人也看得上」的人。但 <b>天喜陷＋寡宿陷</b> 是一组矛盾：有喜不圆满、在人群里反而觉得孤独。翻译成体感：<b>「我被喜欢，但我不太确定那是不是我要的。」</b></p>
+<h4>大限官禄宫：甲辰（破军旺 ＋ 左辅庙[科] ＋ 红鸾庙 ＋ 天寿庙 ＋ 月德 ＋ 天伤 ＋ 大耗）</h4>
+<p>破军旺＝想推翻、想换路；左辅化科＝有人拉你一把；红鸾庙＝人缘与情缘在学业/职场场合特别旺；天寿庙＝生命力充足。这是「折腾但折腾得动」的十年。</p>
+<h4>大限福德宫：壬寅（廉贞庙 ＋ 地劫 ＋ 孤辰 ＋ 阴煞）</h4>
+<p>内心世界很丰富，廉贞庙在福德＝有品味、有自己的审美与享受方式；但地劫、孤辰、阴煞三颗在一起＝<b>孤独感是这十年内心最真实的部分</b>，且不太愿意讲出来。</p>
+<h4>这十年的功课</h4>
+<p>她的七杀火星需要一个出口（运动、竞赛、能证明自己的舞台），出口一旦堵住就会转成烦躁。同时要留意：<b>天空陷坐命的人，最大的敌人不是别人，是「突然觉得自己不行」的那三分钟。</b></p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">命宫</td><td class="g">壬子</td><td class="n">父母</td><td>七杀(旺) 火星(陷) 天空(陷)</td></tr><tr><td class="p">父母宫</td><td class="g">癸丑</td><td class="n">福德</td><td>铃星(得) 蜚廉</td></tr><tr><td class="p">福德宫</td><td class="g">壬寅</td><td class="n">田宅</td><td>廉贞(庙) 天官(平) 地劫(平) 孤辰(平) 阴煞 副截(陷)</td></tr><tr><td class="p">田宅宫</td><td class="g">癸卯</td><td class="n">官禄</td><td>龙池(庙) 截空(平)</td></tr><tr><td class="p">官禄宫</td><td class="g">甲辰</td><td class="n">交友</td><td>破军(旺) 左辅(庙)<span class="hua">[大限科]</span> 红鸾(庙) 天寿(庙) 月德 天伤(平) 大耗(平)</td></tr><tr><td class="p">交友宫</td><td class="g">乙巳</td><td class="n">迁移</td><td>天同(庙)<span class="hua">[生年权]</span> 天马(平) 三台(平) 封诰 天巫 陀罗(陷) 天虚(旺)</td></tr><tr><td class="p">迁移宫</td><td class="g">丙午</td><td class="n">疾厄</td><td>武曲(旺)<span class="hua">[大限忌]</span> 天府(旺) 禄存(庙) 天使(平) 副旬(庙)</td></tr><tr><td class="p">疾厄宫</td><td class="g">丁未</td><td class="n">财帛</td><td>太阳(得) 太阴(不)<span class="hua">[生年禄]</span> 文昌(利) 文曲(旺) 恩光(旺) 天贵(旺) 华盖(陷) 擎羊(庙) 旬空(陷) 天哭(平)</td></tr><tr><td class="p">财帛宫</td><td class="g">戊申</td><td class="n">子女</td><td>贪狼(平) 解神(不) 天德(平) 地空(庙)</td></tr><tr><td class="p">子女宫</td><td class="g">己酉</td><td class="n">夫妻</td><td>天机(旺)<span class="hua">[生年科]</span> 巨门(庙)<span class="hua">[生年忌]</span> 天钺(庙) 八座(庙) 台辅 天刑(庙)</td></tr><tr><td class="p">夫妻宫</td><td class="g">庚戌</td><td class="n">兄弟</td><td>紫微(得)<span class="hua">[大限权]</span> 天相(得) 右弼(庙) 天喜(陷) 天才(陷) 天月 寡宿(陷)</td></tr><tr><td class="p">兄弟宫</td><td class="g">辛亥</td><td class="n">命宫</td><td>天梁(陷)<span class="hua">[大限禄]</span> 天魁(旺) 凤阁(旺) 天福(庙) 年解(得)</td></tr></table></div>
+</div>
+</div>
+<div class="grid2"><div class="jointblock"><div class="jt">两人合论 · 第 1 大限</div>
+<p class="lead">同一人生阶段、同一个宫位、同一种焦躁 —— 这是两人「能理解彼此」的结构性来源。</p>
+<ul>
+<li><b>两人的大限命宫都踏在「本命父母宫」</b>：甲（戊辰）／乙（壬子）。都在处理「独立的自我 vs 原生家庭」这个课题。</li>
+<li><b>两人的大限四化都在「争权」</b>：甲是太阴化权坐大限命宫，乙是紫微化权入大限夫妻宫。两个都想自己说了算的人撞在一起，此刻互相点燃，日后互相摩擦。</li>
+<li><b>两人的软肋同步出现</b>：甲的天机化忌落大限财帛（钱想得多），乙的武曲化忌落大限迁移（出门破财）。这十年双方在「钱与安全感」上都不宽裕。</li>
+</ul>
+<p>这一段时期的关系特征是 <b>「并肩的同龄人」</b>：不是谁照顾谁，而是一起往前冲。这种平等的底色是好的——它为后来「谁能先让半步」埋下了伏笔。</p>
+</div></div>
+</div>
+<div class="chapter" id="ch2">
+<div class="chhead"><div class="k">CHAPTER 2</div><h2>第 2 大限</h2><div class="s">甲 26–35 岁 ／ 乙 24–33 岁　·　「一个在往外闯，一个在往里安」</div></div>
+<div class="grid2">
+<div class="col colA">
+<div class="colhead"><div class="who">EscoffierZhou · 26–35 岁</div><div class="mt">己巳限 · 踏本命福德宫 · 大限四化 己干（武曲禄 / 贪狼权 / 天梁科 / 文曲忌）</div></div>
+<div class="fig"><img src="img/A_02.webp" width="1786" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 2 大限 · 甲（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（26–35 岁，约 2029–2038）是你一生「最会活」的十年，也是最容易「玩过头／烧过头」的十年。</p>
+
+<h5>这十年的舞台：福德宫</h5>
+<p>大限命宫落在 <b>己巳（福德宫）</b>。福德宫管的是「享受、兴趣、心情、你会怎么让自己快乐」。走限进这里，意思是：<b>这十年你的重心不是「扛」，是「活」</b>。你会开始认真面对「我喜欢什么」「我要怎么过」这件事。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>廉贞（陷）+ 贪狼（陷）坐命宫：</b>这是「桃花 + 才艺 + 欲望」的组合。廉贞是你的<b>生年化禄</b>（你天生会享受、有品味），贪狼在这里又接到<b>大限化权</b>。</li>
+<li><b>好处：</b>人缘极旺、异性缘极旺、审美与才艺进步飞快，很可能发展出副业、把兴趣变成钱。</li>
+<li><b>风险：</b>陷地的廉贞贪狼＝「玩得深、也容易上头」。这十年要防的不是穷，是<b>被自己喜欢的事烧掉</b>——赌、酒、烂桃花、通宵的爱好，以及在「我还年轻」的错觉里透支。</li>
+<li><b>武曲化禄落到你的本命迁移宫：</b>出门赚钱、专业变现最顺的十年。<b>武曲是财星，化禄在迁移＝「出去就有钱」</b>。这十年你最好的机会大多不在家里，在外面。</li>
+<li><b>文曲化忌落到你的本命田宅宫：</b>房子、合同、家里的文书要看清楚；也可能搬家。这一格提醒你：<b>签任何东西先读第二遍</b>。</li>
+<li><b>天梁化科落到你的本命交友宫：</b>朋友里有能帮你的，而且是「年长型」的。这位天梁，也是你的身主星。</li>
+</ul>
+
+<h5>这十年的感情</h5>
+<p>大限夫妻宫在 <b>丁卯（也就是你的本命命宫）：天府 + 擎羊（陷）+ 大耗</b>。这一格的意思很直接：</p>
+<p class="pkey">这十年感情会直接「长进你自己里」，对象会强烈影响你「我是谁」。</p>
+<p>同时擎羊在这一格＝<b>摩擦是硬的、来得快的</b>；大耗＝<b>为感情花掉的钱和力气都多</b>。这十年的感情不是淡的，是重的。</p>
+
+<h5>要注意什么</h5>
+<ul>
+<li>廉贞贪狼在福德做命：<b>把「爽」当成「对」的十年。</b>你需要一条硬规则（比如「任何超过一定金额的玩乐支出，隔 3 天再决定」）。</li>
+<li>文曲化忌在田宅：别在这十年做复杂的房产／共同财产安排，除非文件非常清楚。</li>
+<li>这十年的桃花是真的旺，但「旺」不等于「对」。你的盘要到下一个十年（36–45）才真的适合安家。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>这十年你可以玩，但请把「玩」变成「作品」。同样一晚上的时间，做成东西和纯消费，十年后差别是巨大的。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 己巳（本命福德宫） ｜ <b>大限四化</b>（己干）武曲禄 贪狼权 天梁科 文曲忌<br><b>落点</b> 贪狼化权→己巳 命宫 ｜ 文曲化忌→庚午 父母宫 ｜ 天梁化科→壬申 田宅宫 ｜ 武曲化禄→癸酉 官禄宫</div>
+<h4>大限命宫：己巳（福德宫）</h4>
+<p><b>廉贞（陷）★生年禄 ＋ 贪狼（陷）＋大限化权 ＋ 天德（旺）</b>。</p>
+<p>走福德限＝这十年的重心是 <b>「我想要什么、我怎么活得爽」</b>。廉贞贪狼本来是最会玩、最有欲望的组合，而廉贞手里还握着 <b>生年化禄</b>、贪狼再叠 <b>大限化权</b>——禄权同宫在福德，是 <b>全盘最有「活力与魅力」的十年</b>。人缘、桃花、审美、社交能量到顶。但两颗星都落陷：<b>享受容易、满足感不容易</b>，这是福德限最典型的空转。</p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td>贪狼化权</td><td>大限命宫（己巳）</td><td>欲望有力量推动，敢要、敢试</td></tr>
+<tr><td><b>武曲化禄</b></td><td><b>大限官禄宫（癸酉·本命迁移）</b></td><td><b>★ 事业最漂亮的一格</b>：武曲生年科＋大限禄，科禄双美＋七杀旺＝出门立身、靠专业与行动力赚钱</td></tr>
+<tr><td>天梁化科</td><td>大限田宅宫（壬申·本命交友）</td><td>居所清雅、有长辈/前辈照应</td></tr>
+<tr><td>文曲化忌</td><td>大限父母宫（庚午·本命田宅）</td><td>与长辈在「文书、合约、房产」上有口舌</td></tr></table>
+<h4>大限官禄宫：癸酉（本命迁移宫）—— 本限最强</h4>
+<p><b>武曲（利）★生年科 ＋ 大限化禄 ＋ 七杀（旺）＋ 天贵 ＋ 天福 ＋ 地空 ＋ 天空</b>。</p>
+<p>这是「科禄双美＋七杀行动力」的顶级配置：<b>外出发展、技术/金融/武职类、靠一技之长立身</b> 全部说得通。地空、天空同宫则给了它一个提醒——<b>会有一次「看着成了却落空」的转折</b>，那次转折之后他才会真正走对路。</p>
+<h4>大限夫妻宫：丁卯（本命命宫）天府 ＋ 擎羊（陷）＋ 八座 ＋ 天寿 ＋ 大耗</h4>
+<p>天府在夫妻＝会被「稳重、能持家、务实」的人吸引；但擎羊陷同宫＝<b>相处必然带争执与摩擦</b>，且大耗在＝这段关系的消耗感比较明显（时间、心力、金钱）。这十年他的感情模式是「我选一个靠得住的人，然后两个人一起磨」。</p>
+<h4>这十年的功课</h4>
+<p>福德限最大的陷阱是 <b>把「爽」当成「对」</b>。事业宫科禄双美已经把路铺好了，真正的风险在于：<b>因为眼前太好玩，而错过了那条需要咬牙走三年的正路。</b></p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">疾厄宫</td><td class="g">丙子</td><td class="n">子女</td><td>天机(庙) 龙池(旺) 铃星(陷) 天刑(平)</td></tr><tr><td class="p">财帛宫</td><td class="g">丁丑</td><td class="n">夫妻</td><td>紫微(庙) 破军(旺)<span class="hua">[生年权]</span> 天魁(旺) 天喜(陷) 月德 地劫(陷) 陀罗(庙)</td></tr><tr><td class="p">子女宫</td><td class="g">丙寅</td><td class="n">兄弟</td><td>禄存(庙) 天马(旺) 凤阁(庙) 年解(庙) 天月 天虚(旺)</td></tr><tr><td class="p">夫妻宫</td><td class="g">丁卯</td><td class="n">命宫</td><td>天府(得) 八座(平) 天寿(陷) 擎羊(陷) 大耗(不)</td></tr><tr><td class="p">兄弟宫</td><td class="g">戊辰</td><td class="n">父母</td><td>太阴(陷) 封诰 华盖(庙) 火星(陷) 蜚廉</td></tr><tr><td class="p">命宫</td><td class="g">己巳</td><td class="n">福德</td><td>廉贞(陷)<span class="hua">[生年禄]</span> 贪狼(陷)<span class="hua">[大限权]</span> 天德(旺)</td></tr><tr><td class="p">父母宫</td><td class="g">庚午</td><td class="n">田宅</td><td>巨门(旺) 文曲(陷)<span class="hua">[大限忌]</span> 旬空(庙)</td></tr><tr><td class="p">福德宫</td><td class="g">辛未</td><td class="n">官禄</td><td>天相(得) 左辅(庙) 右弼(庙) 天钺(旺) 红鸾(陷) 天官(庙) 寡宿(不) 副旬(陷)</td></tr><tr><td class="p">田宅宫</td><td class="g">壬申</td><td class="n">交友</td><td>天同(旺) 天梁(陷)<span class="hua">[大限科]</span> 文昌(得) 台辅 截空(庙) 阴煞 天伤(平)</td></tr><tr><td class="p">官禄宫</td><td class="g">癸酉</td><td class="n">迁移</td><td>武曲(利)<span class="hua">[生年科]</span><span class="hua">[大限禄]</span> 七杀(旺) 天贵(庙) 天福(庙) 地空(庙) 天空(旺) 副截(庙)</td></tr><tr><td class="p">交友宫</td><td class="g">甲戌</td><td class="n">疾厄</td><td>太阳(不)<span class="hua">[生年忌]</span> 解神(庙) 天哭(平) 天使(陷)</td></tr><tr><td class="p">迁移宫</td><td class="g">乙亥</td><td class="n">财帛</td><td>三台(平) 恩光(不) 天才(庙) 天巫 孤辰(陷)</td></tr></table></div>
+</div>
+<div class="col colB">
+<div class="colhead"><div class="who">LindaSong · 24–33 岁</div><div class="mt">癸丑限 · 踏本命福德宫 · 大限四化 癸干（破军禄 / 巨门权 / 太阴科 / 贪狼忌）</div></div>
+<div class="fig"><img src="img/B_02.webp" width="1875" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 2 大限 · 乙（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（24–33 岁，约 2030–2039）你要「动」—— 往外走，或者往一个方向定下来，但别再原地转圈。</p>
+
+<h5>这十年的舞台：福德宫（跟甲方同宫）</h5>
+<p>大限命宫落在 <b>癸丑（福德宫）</b>，是空宫加 <b>铃星</b>。福德宫是「你心里舒不舒服」。空宫做命宫，代表<b>这十年「形式是空的、内容是靠你自己填的」</b>——没有一个现成的剧本告诉你该过成什么样，你怎么过，就是什么。<b>铃星</b>在这儿＝心里容易紧、容易急、也容易「突然想通」。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>破军大限化禄，落到本限的田宅宫：</b>这是这十年最有实感的一件事。<b>破军化禄在田宅＝住的地方会变，且变好了</b>——搬家、换城市、买房、装修、或者住进一个完全不同状态的家。</li>
+<li><b>巨门大限化权，落到本限的财帛宫（本命夫妻宫 天机 + 巨门）：</b>你的钱这十年「靠嘴、靠沟通、靠把话说清楚」来。业务、谈判、内容、教学、销售这类能力，会成为收入的主轴。<b>同时也意味着：钱的事必须谈明白，不能靠默契。</b></li>
+<li><b>太阴大限化科，落到本限的迁移宫：</b>出门顺、在外有名声、也容易在异地遇到能帮你的人。</li>
+<li><b>贪狼大限化忌，落到本限的疾厄宫（本命子女宫 贪狼 + 地空）：</b>这十年要留意「熬夜、放纵型的消耗」——贪狼忌在疾厄，身体的坑多来自生活作息与欲望管理，不是意外。</li>
+</ul>
+
+<h5>这十年的感情</h5>
+<p>大限夫妻宫在 <b>辛亥（也就是你的本命命宫）：天梁（陷）+ 天魁（旺）</b>。这一格的意思很美：</p>
+<p class="pkey">这十年你会遇到「像家人、像长辈、能护住你」的那种关系 —— 感情会直接长进你的自我里。</p>
+<p>而且天魁在夫妻宫＝<b>对方会带来贵人运</b>。你要的不是激情，是「有人站在我这边」。</p>
+
+<h5>要注意什么</h5>
+<ul>
+<li>空宫做命宫的最大风险是<b>「跟着外界走」</b>——别人做什么你也做，最后发现没一件是自己要的。你需要自己给自己定一个十年的方向。</li>
+<li>巨门化权在财帛：<b>钱务必白纸黑字。</b>这十年你在「口头承诺」上吃亏的概率很高。</li>
+<li>铃星在命宫：你的焦虑需要一个具体出口，不要只靠忍。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>这十年是「把方向定下来」的黄金窗口。你的官禄宫是空宫，所以方向不是想出来的，是<b>试出来 + 被关系推出来的</b>。这十年你身边那个人（或那个合作者），很可能就是你的答案。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 癸丑（本命福德宫） ｜ <b>大限四化</b>（癸干）破军禄 巨门权 太阴科 贪狼忌<br><b>落点</b> 太阴化科→丁未 迁移宫 ｜ 贪狼化忌→戊申 疾厄宫 ｜ 巨门化权→己酉 财帛宫 ｜ 破军化禄→甲辰 田宅宫</div>
+<h4>大限命宫：癸丑（福德宫）—— 空宫，借对宫日月</h4>
+<p><b>铃星（得）＋蜚廉</b>，无主星，借对宫 <b>丁未 太阳（得）＋太阴（不）★生年禄＋大限化科</b>。</p>
+<p>空宫走限＝<b>这十年「没有剧本」</b>，得靠自己一砖一瓦填出来。借来的日月同宫是「光暗交替」——<b>情绪起伏大、状态时好时坏</b>，但也意味着 <b>凡事要靠自己照亮</b>，没有现成的靠山。铃星得在命＝心里有一根弦始终紧着，急、燥、习惯隐忍。</p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td>破军化禄</td><td>大限田宅宫（甲辰·本命交友）</td><td>家宅有大变动且是好的变动（搬家、置产、与人同住）</td></tr>
+<tr><td><b>巨门化权</b></td><td><b>大限财帛宫（己酉·本命夫妻）</b></td><td><b>★ 钱与话绑在一起</b>：能靠专业/口才赚钱；同时巨门从「忍」变成「敢说了」</td></tr>
+<tr><td>太阴化科</td><td>大限迁移宫（丁未·本命财帛）</td><td>出外有名声、有女性贵人</td></tr>
+<tr><td>贪狼化忌</td><td>大限疾厄宫（戊申·本命子女）</td><td>身体忌熬夜与放纵；欲望受阻、易郁</td></tr></table>
+<h4>大限夫妻宫：辛亥（本命命宫）天梁（陷）＋ 天魁（旺）＋ 凤阁 ＋ 天福 ＋ 年解</h4>
+<p>天梁在夫妻＝对象是 <b>「照顾型、有原则、心性偏长」</b> 的人，容易被「像个大人」的人吸引；天魁旺＝这段关系带来长辈/贵人层面的助力。天梁落陷则提示：<b>照顾久了会变成「我为你扛」，这份账要早点说清。</b></p>
+<h4>大限官禄宫：乙巳（本命迁移宫·身宫）天同（庙）★生年权 ＋ 天马 ＋ 封诰 ＋ 天巫 ＋ 陀罗（陷）</h4>
+<p>身宫＋天同化权＋天马＝<b>「走出去才有福」在这十年被具体化</b>：换城市、换环境、出差、异地，都是她的正解。陀罗陷＝决定慢、行动拖，容易「想很久才动」，动起来又嫌晚。</p>
+<h4>大限福德宫：癸卯（本命官禄宫）空宫</h4>
+<p>空宫见龙池、截空＝内心「说不清想要什么」，且容易阶段性的空转、想中断。<b>这十年她需要的是一个具体的小目标，而不是一个宏大的意义。</b></p>
+<h4>这十年的功课</h4>
+<p><b>巨门化权是她这十年最好也最危险的一张牌</b>：好在她终于敢说了（不再像本命那样把话咽下去）；危险在力度——巨门生年忌＋大限权＝<b>一开口就用力过猛</b>，把「表达」变成「指责」。学会「说轻一点、说具体一点」，这十年的关系质量会完全不同。</p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">兄弟宫</td><td class="g">壬子</td><td class="n">父母</td><td>七杀(旺) 火星(陷) 天空(陷)</td></tr><tr><td class="p">命宫</td><td class="g">癸丑</td><td class="n">福德</td><td>铃星(得) 蜚廉</td></tr><tr><td class="p">父母宫</td><td class="g">壬寅</td><td class="n">田宅</td><td>廉贞(庙) 天官(平) 地劫(平) 孤辰(平) 阴煞 副截(陷)</td></tr><tr><td class="p">福德宫</td><td class="g">癸卯</td><td class="n">官禄</td><td>龙池(庙) 截空(平)</td></tr><tr><td class="p">田宅宫</td><td class="g">甲辰</td><td class="n">交友</td><td>破军(旺)<span class="hua">[大限禄]</span> 左辅(庙) 红鸾(庙) 天寿(庙) 月德 天伤(平) 大耗(平)</td></tr><tr><td class="p">官禄宫</td><td class="g">乙巳</td><td class="n">迁移</td><td>天同(庙)<span class="hua">[生年权]</span> 天马(平) 三台(平) 封诰 天巫 陀罗(陷) 天虚(旺)</td></tr><tr><td class="p">交友宫</td><td class="g">丙午</td><td class="n">疾厄</td><td>武曲(旺) 天府(旺) 禄存(庙) 天使(平) 副旬(庙)</td></tr><tr><td class="p">迁移宫</td><td class="g">丁未</td><td class="n">财帛</td><td>太阳(得) 太阴(不)<span class="hua">[生年禄]</span><span class="hua">[大限科]</span> 文昌(利) 文曲(旺) 恩光(旺) 天贵(旺) 华盖(陷) 擎羊(庙) 旬空(陷) 天哭(平)</td></tr><tr><td class="p">疾厄宫</td><td class="g">戊申</td><td class="n">子女</td><td>贪狼(平)<span class="hua">[大限忌]</span> 解神(不) 天德(平) 地空(庙)</td></tr><tr><td class="p">财帛宫</td><td class="g">己酉</td><td class="n">夫妻</td><td>天机(旺)<span class="hua">[生年科]</span> 巨门(庙)<span class="hua">[生年忌]</span><span class="hua">[大限权]</span> 天钺(庙) 八座(庙) 台辅 天刑(庙)</td></tr><tr><td class="p">子女宫</td><td class="g">庚戌</td><td class="n">兄弟</td><td>紫微(得) 天相(得) 右弼(庙) 天喜(陷) 天才(陷) 天月 寡宿(陷)</td></tr><tr><td class="p">夫妻宫</td><td class="g">辛亥</td><td class="n">命宫</td><td>天梁(陷) 天魁(旺) 凤阁(旺) 天福(庙) 年解(得)</td></tr></table></div>
+</div>
+</div>
+<div class="grid2"><div class="jointblock"><div class="jt">两人合论 · 第 2 大限</div>
+<p class="lead">这一限是两人「需求分层」第一次被清晰暴露出来的十年。</p>
+<ul>
+<li><b>甲走福德限（己巳）</b>：重心在「我要活得有意思」——享受、社交、魅力、往外闯。</li>
+<li><b>乙走福德限（癸丑·空宫）</b>：同一个宫位，但她的版本是「没有剧本、情绪起伏、要自己照亮」。</li>
+</ul>
+<p>同样是福德限，甲拿到的是 <b>禄权同宫的热闹</b>，乙拿到的是 <b>空宫借日月的颠簸</b>。这很容易形成一个隐形落差：<b>他在享受人生，她在熬自己的不确定。</b></p>
+<p>注意两个细节：<br>
+① 甲的大限官禄（癸酉·本命迁移）科禄双美 —— 他往外走是对的；<br>
+② 乙的大限官禄（乙巳·身宫）天同化权＋天马 —— 她往外走也是对的。<br>
+<b>两个人都对，但方向不一定同一个城市。</b> 这是这一限最现实的压力点：距离。</p>
+<p><b>建议：</b>这一限不要用「谁为谁迁就」来解，而要用「谁的窗口期更短」来排序。<b>甲的科禄官禄限是稀有窗口（一次只有十年），乙的迁移化权窗口同样只在身宫发动时最有效。</b> 与其争谁让步，不如约定「两人各自往能发展的地方走，但每年至少一次真正的同行」——这正是甲迁移宫与乙身宫的解法。</p>
+</div></div>
+</div>
+<div class="chapter" id="ch3">
+<div class="chhead"><div class="k">CHAPTER 3</div><h2>第 3 大限</h2><div class="s">甲 36–45 岁 ／ 乙 34–43 岁　·　「一个置产成家，一个要耐住性子」</div></div>
+<div class="grid2">
+<div class="col colA">
+<div class="colhead"><div class="who">EscoffierZhou · 36–45 岁</div><div class="mt">庚午限 · 踏本命田宅宫 · 大限四化 庚干（太阳禄 / 武曲权 / 太阴科 / 天同忌）</div></div>
+<div class="fig"><img src="img/A_03.webp" width="1786" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 3 大限 · 甲（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（36–45 岁，约 2039–2048）你靠「说话」吃饭 —— 嘴是你的资产，房子是你的底气。</p>
+
+<h5>这十年的舞台：田宅宫</h5>
+<p>你这十年的大限命宫落在 <b>庚午（本命田宅宫）</b>，同宫是 <b>巨门（旺）+ 文曲（陷）+ 旬空（庙）</b>。田宅宫讲的是<b>「家、落脚的地方、你攒下来的东西」</b>。所以这十年你的心思大半围着「住在哪、家要摆成什么样」转 —— 不一定是买，也可能是搬、是装修。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>巨门（口舌之星，也是靠嘴谋生的星）在旺位坐守命宫：</b>这十年你的表达就是硬本钱 —— 谈判、讲课、带人做事，你会靠「讲清楚」赚到钱和位置。旺位的巨门不是爱吵架，而是<b>话有分量</b>。</li>
+<li><b>文曲（才艺、文书之星，在这里落陷）：</b>才华够，但细节容易掉。合同、报表这类东西别自己签完就算数，找人复核一遍。</li>
+<li><b>旬空（「空掉」的杂曜）：</b>会有一些「看着有、伸手抓不住」的事 —— 口头承诺、还没落地的合作。别把整十年的指望押在一句没写下来的话上。</li>
+<li><b>太阳化禄落到官禄宫（甲戌，本命疾厄宫）：</b>太阳是「光、名声、被看见」，化禄落这儿＝<b>你在工作场合会亮起来</b>，容易被推上台、被需要。代价是容易把精神透支掉。</li>
+<li><b>武曲化权落到田宅宫（癸酉，本命迁移宫）：</b>武曲是财星，化权＝<b>钱的事你能自己拍板了</b>；这一格又跟搬家、置产绑在一起，关于房子的决定多半是你拍下的。</li>
+<li><b>太阴化科落到本限的夫妻宫（戊辰，本命父母宫）：</b>感情里会演出「名分、被认可」的情节，也常有长辈参与其中。</li>
+<li><b>天同化忌落到福德宫（壬申，本命交友宫）：</b>天同是福星，化忌＝<b>你很难真正松下来</b>，热闹散场后反而更累。</li>
+</ul>
+
+<h5>这十年的感情</h5>
+<p>大限夫妻宫在 <b>戊辰（本命父母宫）：太阴（陷）+ 火星（陷）+ 太阴化科</b>。太阴是「情感、温度、家里的感觉」，落陷＝<b>心里有话不太说出口，习惯用做事代替表达</b>；火星＝情绪来得快也走得快。化科是最温柔的一笔：<b>你们的关系会被看见、被承认</b>。</p>
+
+<h5>要注意什么</h5>
+<ul>
+<li>靠嘴赢来的东西要用纸钉住 —— 巨门旺在命，你容易把还没定的事说成已经定了。</li>
+<li>太阳化禄落在疾厄的位置：忙起来最先忽略吃饭、睡觉和眼睛。身体不会替你还价。</li>
+<li>旬空坐命，别把某一份承诺当成整十年的指望；留一条备用路，你会睡得踏实很多。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>这十年你不用再证明自己会说话，你要练的是「说完就落地」—— 把每一次谈成的事，变成一份能拿出来给人看的东西 —— 配上纸，你的嘴会更值钱。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 庚午（本命田宅宫） ｜ <b>大限四化</b>（庚干）太阳禄 武曲权 太阴科 天同忌<br><b>落点</b> 天同化忌→壬申 福德宫 ｜ 武曲化权→癸酉 田宅宫 ｜ 太阳化禄→甲戌 官禄宫 ｜ 太阴化科→戊辰 夫妻宫</div>
+<h4>大限命宫：庚午（田宅宫）</h4>
+<p><b>巨门（旺）＋ 文曲（陷）＋ 旬空（庙）</b>。</p>
+<p>走田宅限＝这十年的重心是 <b>家、不动产、根基</b>。巨门旺＝靠口／专业立身，也主「家里多议论」；文曲陷＋旬空＝<b>文书、合约要格外小心</b>，容易说得好听却落不到纸面。三者合起来是一句话：<b>这十年成在家，也磨在家。</b></p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td>太阳化禄</td><td>大限官禄宫（甲戌·本命疾厄）</td><td>与 <b>太阳生年忌</b> 同宫 → <b>禄忌交战</b>：事业先苦后甜，耗心力，主名与男性长辈/上司</td></tr>
+<tr><td><b>武曲化权</b></td><td><b>大限田宅宫（癸酉·本命迁移）</b></td><td><b>★ 置产最强的十年</b>：武曲生年科＋大限权＋七杀旺；但地空天空＝也有一次「落空」的教训</td></tr>
+<tr><td>太阴化科</td><td>大限夫妻宫（戊辰·本命父母）</td><td>感情与「家、长辈、女性」绑在一起；有名分、被看见</td></tr>
+<tr><td>天同化忌</td><td>大限福德宫（壬申·本命交友）</td><td>想享福却享不到，心力被朋友/人情消耗</td></tr></table>
+<h4>大限夫妻宫：戊辰（本命父母宫）太阴（陷）＋ 大限化科 ＋ 火星（陷）＋ 华盖 ＋ 蜚廉</h4>
+<p>太阴化科＝这段关系 <b>有名义、被双方家庭看见</b>（这十年是「把关系落成名分」的窗口）；但太阴落陷＋火星陷＝<b>情绪摩擦明显</b>，且容易因为「长辈/住所」起争执。华盖＝两个人各有各的精神世界，需要独处空间。</p>
+<h4>大限财帛宫：丙寅（本命兄弟宫）禄存（庙）＋ 天马（旺）＋ 凤阁 ＋ 年解</h4>
+<p>禄存＋天马＝<b>财源稳且流动</b>，靠人脉、靠合作、靠走动。这是「财路不断」的配置，不是暴富型，但是「一直有」型。</p>
+<h4>大限疾厄宫：丁丑（本命夫妻宫）紫微（庙）＋ 破军（旺）★权 ＋ 天魁 ＋ 陀罗 ＋ 地劫</h4>
+<p>紫微破军＝底子够硬，能扛；但陀罗庙＋地劫＝<b>慢性耗损型</b>，问题不是突然倒下，而是「一直好不透」。</p>
+<h4>这十年的功课</h4>
+<p><b>这十年是他人生的「落地期」</b>：官禄禄忌交战（事业要熬）、田宅科权双美（资产要买）。正确的次序是先稳住事业的那口气，再上资产。<b>最忌的是：为了买而借得太满——地空天空在田宅，就是警示杠杆。</b></p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">迁移宫</td><td class="g">丙子</td><td class="n">子女</td><td>天机(庙) 龙池(旺) 铃星(陷) 天刑(平)</td></tr><tr><td class="p">疾厄宫</td><td class="g">丁丑</td><td class="n">夫妻</td><td>紫微(庙) 破军(旺)<span class="hua">[生年权]</span> 天魁(旺) 天喜(陷) 月德 地劫(陷) 陀罗(庙)</td></tr><tr><td class="p">财帛宫</td><td class="g">丙寅</td><td class="n">兄弟</td><td>禄存(庙) 天马(旺) 凤阁(庙) 年解(庙) 天月 天虚(旺)</td></tr><tr><td class="p">子女宫</td><td class="g">丁卯</td><td class="n">命宫</td><td>天府(得) 八座(平) 天寿(陷) 擎羊(陷) 大耗(不)</td></tr><tr><td class="p">夫妻宫</td><td class="g">戊辰</td><td class="n">父母</td><td>太阴(陷)<span class="hua">[大限科]</span> 封诰 华盖(庙) 火星(陷) 蜚廉</td></tr><tr><td class="p">兄弟宫</td><td class="g">己巳</td><td class="n">福德</td><td>廉贞(陷)<span class="hua">[生年禄]</span> 贪狼(陷) 天德(旺)</td></tr><tr><td class="p">命宫</td><td class="g">庚午</td><td class="n">田宅</td><td>巨门(旺) 文曲(陷) 旬空(庙)</td></tr><tr><td class="p">父母宫</td><td class="g">辛未</td><td class="n">官禄</td><td>天相(得) 左辅(庙) 右弼(庙) 天钺(旺) 红鸾(陷) 天官(庙) 寡宿(不) 副旬(陷)</td></tr><tr><td class="p">福德宫</td><td class="g">壬申</td><td class="n">交友</td><td>天同(旺)<span class="hua">[大限忌]</span> 天梁(陷) 文昌(得) 台辅 截空(庙) 阴煞 天伤(平)</td></tr><tr><td class="p">田宅宫</td><td class="g">癸酉</td><td class="n">迁移</td><td>武曲(利)<span class="hua">[生年科]</span><span class="hua">[大限权]</span> 七杀(旺) 天贵(庙) 天福(庙) 地空(庙) 天空(旺) 副截(庙)</td></tr><tr><td class="p">官禄宫</td><td class="g">甲戌</td><td class="n">疾厄</td><td>太阳(不)<span class="hua">[生年忌]</span><span class="hua">[大限禄]</span> 解神(庙) 天哭(平) 天使(陷)</td></tr><tr><td class="p">交友宫</td><td class="g">乙亥</td><td class="n">财帛</td><td>三台(平) 恩光(不) 天才(庙) 天巫 孤辰(陷)</td></tr></table></div>
+</div>
+<div class="col colB">
+<div class="colhead"><div class="who">LindaSong · 34–43 岁</div><div class="mt">壬寅限 · 踏本命田宅宫 · 大限四化 壬干（天梁禄 / 紫微权 / 左辅科 / 武曲忌）</div></div>
+<div class="fig"><img src="img/B_03.webp" width="1875" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 3 大限 · 乙（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（34–43 岁，约 2040–2049）你在把家安下来、把事情扛起来 —— 辛苦，但每一分都算数。</p>
+
+<h5>这十年的舞台：田宅宫</h5>
+<p>大限命宫落在 <b>壬寅（本命田宅宫）</b>：<b>廉贞（庙）+ 天官 + 地劫 + 孤辰 + 阴煞</b>。田宅宫讲的是<b>你落脚的地方</b>。廉贞在庙位坐守，说明这十年你对「家」有掌控欲：东西怎么摆、钱怎么花，你希望自己说了算。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>廉贞（次桃花星，也是「规矩与自律」之星）在庙位坐命：</b>这十年你身上有一股「硬」的气质，难事扛得下来；庙位也带人缘，容易被信任、被托付。</li>
+<li><b>地劫 + 阴煞同宫：</b>钱和计划容易「漏一点」—— 不是什么大风浪，而是小地方反复往外淌：换设备、修东西、替人垫一下。</li>
+<li><b>孤辰（孤单之星）：</b>这十年你会出现「就想一个人待着」的时段 —— 不是关系出问题，是你更需要独处来充电。</li>
+<li><b>天梁化禄落到子女宫（辛亥，本命命宫）：</b>天梁是荫星、长辈星，化禄落在你的本命命宫＝<b>这十年你成了「被依靠的人」</b>，有人找你出主意、撑一把。你帮过的人，后来会回头帮你。</li>
+<li><b>武曲化忌落到官禄宫（丙午，本命疾厄宫）：</b>武曲是财星，也是「硬碰硬」的星，化忌压在工作位置＝工作上的钱和决定会让你反复较劲。</li>
+<li><b>左辅化科落到福德宫（甲辰，本命交友宫）：</b>左辅是帮手星，化科落在心里那一格＝<b>你身边有一个能说话的伴儿</b>，那是你的情绪出口。</li>
+<li><b>紫微化权落到财帛宫（庚戌，本命兄弟宫）：</b>紫微是帝星，化权放到钱的位置＝你怎么调度钱越来越有主张，也更敢做主。</li>
+</ul>
+
+<h5>这十年的感情</h5>
+<p>大限夫妻宫在 <b>壬子（本命父母宫）：七杀（旺）+ 火星（陷）+ 天空（陷）</b>。七杀是「将星」，讲干脆、独立、不拖泥带水 —— 旺位代表对方是有主见、能自己站住的人；火星＝脾气直、火气来得快；天空＝你有时会觉得「这段关系抓不实」。这十年你们的爱，更像两个各自忙的人互相留一盏灯。</p>
+
+<h5>要注意什么</h5>
+<ul>
+<li>武曲化忌在官禄：钱的事别一个人闷头算，找个人一起把数字对一遍，能少走很多弯路。</li>
+<li>地劫在命宫：这十年最该做的动作是「留缓冲」—— 时间、体力、钱都别排到 100%，留两成给意外。</li>
+<li>孤辰在命、七杀在夫妻宫：你们都需要自己的空间。把「各忙各的」当成默契，不要解读成疏远。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>这十年你把太多事拧在自己手里了。真正的稳，不是一个人扛住全部，而是让一部分事有人接得住。你可以继续当那个扛事的人，但请留一件小事给别人做。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 壬寅（本命田宅宫） ｜ <b>大限四化</b>（壬干）天梁禄 紫微权 左辅科 武曲忌<br><b>落点</b> 武曲化忌→丙午 官禄宫 ｜ 紫微化权→庚戌 财帛宫 ｜ 天梁化禄→辛亥 子女宫 ｜ 左辅化科→甲辰 福德宫</div>
+<h4>大限命宫：壬寅（田宅宫）</h4>
+<p><b>廉贞（庙）＋ 天官（平）＋ 地劫（平）＋ 孤辰（平）＋ 阴煞 ＋ 副截（陷）</b>。</p>
+<p>廉贞庙在田宅＝<b>家宅讲究、有品味、重规矩</b>；但地劫、孤辰、阴煞三颗同宫＝<b>家里会有孤寂感，也可能有一次意外变动</b>。天官在＝这十年她在家事与责任上「被赋予位置」。</p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td>天梁化禄</td><td>大限子女宫（辛亥·本命命宫）</td><td>与子女/晚辈有荫；也主「付出得到回应」</td></tr>
+<tr><td>紫微化权</td><td>大限财帛宫（庚戌·本命兄弟）</td><td>财上有格、有主导权，也靠手足/伙伴</td></tr>
+<tr><td>左辅化科</td><td>大限福德宫（甲辰·本命交友）</td><td>内心有人扶、朋友是她的精神资源</td></tr>
+<tr><td><b>武曲化忌</b></td><td><b>大限官禄宫（丙午·本命疾厄）</b></td><td><b>★ 事业压力最实的一格</b>：武曲旺＋天府禄存＝有实力，但化忌＝金钱压力、硬拼伤身</td></tr></table>
+<h4>大限夫妻宫：壬子（本命父母宫）七杀（旺）＋ 火星（陷）＋ 天空（陷）</h4>
+<p><b>这是她九限里最需要耐心的一段感情宫。</b> 七杀旺＝关系里充满推动与冲撞；火星陷＝一点就着；天空陷＝<b>「我明明有伴，却觉得空」</b>。这不是感情不好，是 <b>这个宫位的表达方式本身就很硬</b>。化解只有一条：把冲突延后 24 小时再谈。</p>
+<h4>大限官禄宫：丙午（本命疾厄宫）武曲（旺）＋ 大限化忌 ＋ 天府（旺）＋ 禄存（庙）</h4>
+<p>武曲＋天府＋禄存三吉在官禄，<b>是极好的「实力盘」</b>——有能力、有资源、能守成。但武曲化忌压在上面：<b>钱与身体是这十年事业的两道坎</b>。她最可能的陷阱是「用健康换业绩」。</p>
+<h4>大限田宅宫：乙巳（本命迁移宫·身宫）天同（庙）★生年权 ＋ 天马 ＋ 封诰 ＋ 陀罗（陷）</h4>
+<p>田宅落身宫＋天马＝<b>这十年可能换居所、换城市</b>，且是「往外走」型的变动。天同化权＝换过去之后过得舒服。</p>
+<h4>大限福德宫：甲辰（本命交友宫）破军（旺）＋ 左辅庙[科] ＋ 红鸾（庙）＋ 天寿（庙）</h4>
+<p>内心想折腾、有活力、人缘极好、红鸾庙主人际与情缘旺盛。<b>这是她情绪的补给站</b>——朋友、社群、热闹，对她这十年的心理健康极其重要。</p>
+<h4>这十年的功课</h4>
+<p><b>夫妻宫七杀火星 × 官禄武曲化忌</b> 是这一限真正的难关：外部压力（事业/钱）会直接倒灌进关系里。<b>她必须学会区分「我在气他」和「我在气我的工作」。</b> 这两件事分不开，最亲的人就会变成最近的出气口。</p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">夫妻宫</td><td class="g">壬子</td><td class="n">父母</td><td>七杀(旺) 火星(陷) 天空(陷)</td></tr><tr><td class="p">兄弟宫</td><td class="g">癸丑</td><td class="n">福德</td><td>铃星(得) 蜚廉</td></tr><tr><td class="p">命宫</td><td class="g">壬寅</td><td class="n">田宅</td><td>廉贞(庙) 天官(平) 地劫(平) 孤辰(平) 阴煞 副截(陷)</td></tr><tr><td class="p">父母宫</td><td class="g">癸卯</td><td class="n">官禄</td><td>龙池(庙) 截空(平)</td></tr><tr><td class="p">福德宫</td><td class="g">甲辰</td><td class="n">交友</td><td>破军(旺) 左辅(庙)<span class="hua">[大限科]</span> 红鸾(庙) 天寿(庙) 月德 天伤(平) 大耗(平)</td></tr><tr><td class="p">田宅宫</td><td class="g">乙巳</td><td class="n">迁移</td><td>天同(庙)<span class="hua">[生年权]</span> 天马(平) 三台(平) 封诰 天巫 陀罗(陷) 天虚(旺)</td></tr><tr><td class="p">官禄宫</td><td class="g">丙午</td><td class="n">疾厄</td><td>武曲(旺)<span class="hua">[大限忌]</span> 天府(旺) 禄存(庙) 天使(平) 副旬(庙)</td></tr><tr><td class="p">交友宫</td><td class="g">丁未</td><td class="n">财帛</td><td>太阳(得) 太阴(不)<span class="hua">[生年禄]</span> 文昌(利) 文曲(旺) 恩光(旺) 天贵(旺) 华盖(陷) 擎羊(庙) 旬空(陷) 天哭(平)</td></tr><tr><td class="p">迁移宫</td><td class="g">戊申</td><td class="n">子女</td><td>贪狼(平) 解神(不) 天德(平) 地空(庙)</td></tr><tr><td class="p">疾厄宫</td><td class="g">己酉</td><td class="n">夫妻</td><td>天机(旺)<span class="hua">[生年科]</span> 巨门(庙)<span class="hua">[生年忌]</span> 天钺(庙) 八座(庙) 台辅 天刑(庙)</td></tr><tr><td class="p">财帛宫</td><td class="g">庚戌</td><td class="n">兄弟</td><td>紫微(得)<span class="hua">[大限权]</span> 天相(得) 右弼(庙) 天喜(陷) 天才(陷) 天月 寡宿(陷)</td></tr><tr><td class="p">子女宫</td><td class="g">辛亥</td><td class="n">命宫</td><td>天梁(陷)<span class="hua">[大限禄]</span> 天魁(旺) 凤阁(旺) 天福(庙) 年解(得)</td></tr></table></div>
+</div>
+</div>
+<div class="grid2"><div class="jointblock"><div class="jt">两人合论 · 第 3 大限</div>
+<p class="lead">这一限两人 <b>同时走田宅限</b>（甲庚午 / 乙壬寅）—— 这是关系中「要不要落成一个家」的关键十年。</p>
+<ul>
+<li><b>甲：</b> 田宅科权双美（武曲生年科＋大限权）→ <b>他这十年真的买得起、也有能力置产</b>。</li>
+<li><b>乙：</b> 廉贞庙守田宅但夹地劫、孤辰、阴煞 → <b>她对「家」的期待很高，同时对「家里的孤独」很敏感</b>。</li>
+</ul>
+<p>同一件事，两种体感：<b>他看到的是「资产」，她看到的是「归属」。</b> 这是本限最容易错位的地方——他把房产证当成承诺，她要的却是「这个家里有人在等我」。</p>
+<p>再看感情宫：<br>
+① 甲的夫妻宫（戊辰）太阴化科 —— <b>有名分、被双方家庭看见的窗口</b>；<br>
+② 乙的夫妻宫（壬子）七杀＋火星＋天空 —— <b>最容易起冲突的配置</b>。</p>
+<p><b>结论非常明确：这一限如果能把「名分/家」这件事谈定，关系的底盘就稳了；如果谈不定，乙那边的七杀火星会持续制造摩擦，而甲的太阴火星会因为「说不清谁对」而选择沉默。</b></p>
+<p><b>具体建议：</b><br>
+· 甲：把「我买了房」翻译成「这是我们的家」—— 太阴化科要的是 <b>被看见</b>，不是被通知。<br>
+· 乙：<b>不要在压力最大的时候讨论关系</b>（武曲化忌在官禄的年份尤其）—— 七杀火星会把工作怒气投射到最近的人身上。<br>
+· 双方：这十年是 <b>「定名分」的窗口</b>，不要拖到下一限（甲的下一限走向交友，乙走向官禄空宫），窗口期一过，成本会显著上升。</p>
+</div></div>
+</div>
+<div class="chapter" id="ch4">
+<div class="chhead"><div class="k">CHAPTER 4</div><h2>第 4 大限</h2><div class="s">甲 46–55 岁 ／ 乙 44–53 岁　·　「他的巅峰期，她的名声期」</div></div>
+<div class="grid2">
+<div class="col colA">
+<div class="colhead"><div class="who">EscoffierZhou · 46–55 岁</div><div class="mt">辛未限 · 踏本命官禄宫（身宫）· 大限四化 辛干（巨门禄 / 太阳权 / 文曲科 / 文昌忌）</div></div>
+<div class="fig"><img src="img/A_04.webp" width="1786" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 4 大限 · 甲（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（46–55 岁，约 2049–2058）是「上台的十年」—— 位置给你了，人也给你了，只看你敢不敢站出去。</p>
+
+<h5>这十年的舞台：官禄宫</h5>
+<p>大限命宫落在 <b>辛未（本命官禄宫）</b>：<b>天相（得）+ 左辅（庙）+ 右弼（庙）+ 天钺（旺）+ 红鸾（陷）+ 天官 + 寡宿 + 副旬</b>。<b>左辅、右弼（两颗帮手星）和天钺（贵人星）同时在命宫</b>，意思是这十年你身边有人：有人愿跟你做事、有人愿意替你说话。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>天相（印星，管「盖章、把关、协调」）坐命宫：</b>这十年你的角色是「让事情成」的那个人 —— 不一定是台前最亮的位置，但所有人绕不开。</li>
+<li><b>左辅、右弼双星同宫：</b>团队、伙伴、助手是你的资产。这十年你越舍得把事分出去，成果越大。</li>
+<li><b>红鸾（喜星）在这里落陷：</b>喜事会有，但偏「低调地来」—— 不是那种热闹张扬的场面，而是你自己心里觉得踏实。</li>
+<li><b>寡宿同宫：</b>位置越高，能说真话的人越少，「热闹里我最孤单」—— 这不是你的人际出了问题。</li>
+<li><b>巨门化禄 + 文曲化科一起落到兄弟宫（庚午，本命田宅宫）：</b>兄弟宫看「平辈、伙伴、日常合作的圈子」。巨门化禄＝<b>靠嘴和人脉生财</b>；文曲化科＝你的专业表达开始被认成「有水准的东西」。也暗示置产的钱会有一部分来自你的嘴与人脉。</li>
+<li><b>太阳化权落到田宅宫（甲戌，本命疾厄宫）：</b>太阳是光，化权＝<b>你在家里、在自己的地盘上说话算数了</b>。</li>
+<li><b>文昌化忌落到父母宫（壬申，本命交友宫）：</b>文昌是文书星，化忌＝文件、契约、流程容易出小麻烦；也和长辈、上级打交道时容易觉得「话说不清」。</li>
+</ul>
+
+<h5>这十年的感情</h5>
+<p>大限夫妻宫在 <b>己巳（本命福德宫）：廉贞（陷）+ 贪狼（陷）+ 天德（旺）</b>。廉贞与贪狼是斗数里最「有魅力」的一组 —— 落在夫妻宫，讲的是<b>这十年感情里仍有让对方心动的东西</b>：不是平淡过日子的那种。两颗都落陷，说明这份心动带着不确定、也容易被琐事磨钝；而 <b>天德（福星）同宫</b>是最好的部分 —— 关键时刻你们能互相护住，不会真的散。</p>
+
+<h5>要注意什么</h5>
+<ul>
+<li>空宫的位置少算命，多看人。天相坐命最怕「只做和事佬」，该定的规矩要定下来。</li>
+<li>文昌化忌在父母宫位置：要签的东西多读一遍，口头说的尽量补成文字。</li>
+<li>寡宿在命、红鸾落陷：别把「没人懂我」当成事实，主动约一次饭就会好很多。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>这十年你手上有位置、有帮手、有话语权 —— 最适合「做成一件有名字的事」。别只顾协调所有人，也给自己留一件署你名字的成果。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 辛未（本命官禄宫） ｜ <b>大限四化</b>（辛干）巨门禄 太阳权 文曲科 文昌忌<br><b>落点</b> 巨门化禄→庚午 兄弟宫 ｜ 文曲化科→庚午 兄弟宫 ｜ 文昌化忌→壬申 父母宫 ｜ 太阳化权→甲戌 田宅宫</div>
+<h4>大限命宫：辛未（官禄宫 · 身宫）</h4>
+<p><b>天相（得）＋ 左辅（庙）＋ 右弼（庙）＋ 天钺（旺）＋ 天官（庙）＋ 红鸾（陷）＋ 寡宿（不）＋ 副旬（陷）</b>。</p>
+<p><b>这是全盘最漂亮的「官禄限」。</b> 辅、弼、钺三大贵人星齐会天相，再加天官主名位——<b>这十年是「位至中枢」的十年</b>，最宜做管理、辅佐、平台型角色、二把手或合伙人。而且这限正好踏在 <b>身宫</b> 上：身宫是他后天归向、真正下功夫的地方，走到身宫＝<b>人生重心落到「事业与位置」上</b>。</p>
+<p>唯一的杂音：红鸾陷＋寡宿＝<b>人情热、心里孤</b>。位置越高，可说话的人越少。</p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td>巨门化禄</td><td>大限兄弟宫（庚午·本命田宅）</td><td>兄弟/合作/房产上得利</td></tr>
+<tr><td>文曲化科</td><td>大限兄弟宫（庚午·本命田宅）</td><td>同宫再得文名 —— <b>禄科双落兄弟，合作与家宅双美</b></td></tr>
+<tr><td>太阳化权</td><td>大限田宅宫（甲戌·本命疾厄）</td><td>与太阳生年忌同宫 → <b>权忌交战</b>：家宅与长辈耗心，房产上有权力争执</td></tr>
+<tr><td>文昌化忌</td><td>大限父母宫（壬申·本命交友）</td><td>与长辈/上级在「文书、承诺」上易有误会</td></tr></table>
+<h4>大限夫妻宫：己巳（本命福德宫）廉贞（陷）★生年禄 ＋ 贪狼（陷）＋ 天德（旺）</h4>
+<p>廉贞生年禄＋贪狼在夫妻＝<b>感情有甜头、有情趣、有生活品味</b>——这十年的关系是「享受型」的，一起玩、一起享受生活。但两颗星都落陷，提示：<b>容易生倦怠，也容易因为「太熟」而失去新鲜感</b>。天德在＝有底线、不会越过原则线。</p>
+<h4>大限官禄宫：乙亥（本命财帛宫）空宫</h4>
+<p>大限命宫是官禄、大限官禄却是空宫——这是一个很有意思的结构：<b>「名」有，「实」要靠借。</b> 借对宫丁卯（本命命宫）天府＋擎羊＝守成中带争。翻译：<b>这十年他不是自己去抢位置，而是位置来找他，他只要守住。</b></p>
+<h4>大限财帛宫：丁卯（本命命宫）天府 ＋ 擎羊（陷）＋ 大耗 ＋ 八座 ＋ 天寿</h4>
+<p>天府是库星＝<b>守财能力好</b>；但擎羊陷＋大耗同宫＝<b>耗损大</b>，钱留得住但花得也凶。这个组合的典型形态是：收入很好，但开销同样很大，净积累不如账面漂亮。</p>
+<h4>这十年的功课</h4>
+<p><b>这是他这一生的高光期，也是最容易「过度承担」的十年。</b> 辅弼钺齐会的人，天生会被推上「大家都来找你」的位置。而他的太阳权忌交战在家宅、文昌化忌在长辈宫——<b>外面越是顶梁柱，家里越是说不出话</b>。<br>
+<b>关键提醒：这十年他必须学会「分权」，否则身体会替他说不。</b></p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">交友宫</td><td class="g">丙子</td><td class="n">子女</td><td>天机(庙) 龙池(旺) 铃星(陷) 天刑(平)</td></tr><tr><td class="p">迁移宫</td><td class="g">丁丑</td><td class="n">夫妻</td><td>紫微(庙) 破军(旺)<span class="hua">[生年权]</span> 天魁(旺) 天喜(陷) 月德 地劫(陷) 陀罗(庙)</td></tr><tr><td class="p">疾厄宫</td><td class="g">丙寅</td><td class="n">兄弟</td><td>禄存(庙) 天马(旺) 凤阁(庙) 年解(庙) 天月 天虚(旺)</td></tr><tr><td class="p">财帛宫</td><td class="g">丁卯</td><td class="n">命宫</td><td>天府(得) 八座(平) 天寿(陷) 擎羊(陷) 大耗(不)</td></tr><tr><td class="p">子女宫</td><td class="g">戊辰</td><td class="n">父母</td><td>太阴(陷) 封诰 华盖(庙) 火星(陷) 蜚廉</td></tr><tr><td class="p">夫妻宫</td><td class="g">己巳</td><td class="n">福德</td><td>廉贞(陷)<span class="hua">[生年禄]</span> 贪狼(陷) 天德(旺)</td></tr><tr><td class="p">兄弟宫</td><td class="g">庚午</td><td class="n">田宅</td><td>巨门(旺)<span class="hua">[大限禄]</span> 文曲(陷)<span class="hua">[大限科]</span> 旬空(庙)</td></tr><tr><td class="p">命宫</td><td class="g">辛未</td><td class="n">官禄</td><td>天相(得) 左辅(庙) 右弼(庙) 天钺(旺) 红鸾(陷) 天官(庙) 寡宿(不) 副旬(陷)</td></tr><tr><td class="p">父母宫</td><td class="g">壬申</td><td class="n">交友</td><td>天同(旺) 天梁(陷) 文昌(得)<span class="hua">[大限忌]</span> 台辅 截空(庙) 阴煞 天伤(平)</td></tr><tr><td class="p">福德宫</td><td class="g">癸酉</td><td class="n">迁移</td><td>武曲(利)<span class="hua">[生年科]</span> 七杀(旺) 天贵(庙) 天福(庙) 地空(庙) 天空(旺) 副截(庙)</td></tr><tr><td class="p">田宅宫</td><td class="g">甲戌</td><td class="n">疾厄</td><td>太阳(不)<span class="hua">[生年忌]</span><span class="hua">[大限权]</span> 解神(庙) 天哭(平) 天使(陷)</td></tr><tr><td class="p">官禄宫</td><td class="g">乙亥</td><td class="n">财帛</td><td>三台(平) 恩光(不) 天才(庙) 天巫 孤辰(陷)</td></tr></table></div>
+</div>
+<div class="col colB">
+<div class="colhead"><div class="who">LindaSong · 44–53 岁</div><div class="mt">癸卯限 · 踏本命官禄宫 · 大限四化 癸干（破军禄 / 巨门权 / 太阴科 / 贪狼忌）</div></div>
+<div class="fig"><img src="img/B_04.webp" width="1875" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 4 大限 · 乙（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（44–53 岁，约 2050–2059）你的官禄宫是空的 —— 没有剧本，也就是说你能自己写。</p>
+
+<h5>这十年的舞台：官禄宫空宫</h5>
+<p>大限命宫落在 <b>癸卯（本命官禄宫）</b>，而这一格<b>没有主星</b>，只有 <b>龙池（庙）+ 截空（平）</b> 这类杂曜。这一点非常关键：<b>官禄宫空宫，代表这十年没有哪条路是「注定给你」的</b>。所以你会觉得同龄人都跑得很稳，而你还在想「我到底要做什么」。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>龙池（才华、器物之星）在庙位：</b>你手上有一门别人没有的本事。这十年最该「把它做深」，而不是把范围铺宽。</li>
+<li><b>截空（空星）同宫：</b>计划会被打断 —— 说好的事情临时变，这是这一格的常态。学会「先做能做的」，别等条件齐了才动。</li>
+<li><b>破军化禄落到父母宫（甲辰，本命交友宫）：</b>破军主「破旧立新」，化禄＝<b>你换掉的东西会带来好处</b>，换圈子、换相处方式，越敢换越有利。</li>
+<li><b>巨门化权落到迁移宫（己酉，本命夫妻宫）：</b>巨门是口，化权＝<b>你在外面说话越来越有分量</b>。这一格也是你本命夫妻宫 —— 表达和关系是连着的。</li>
+<li><b>太阴化科落到官禄宫（丁未，本命财帛宫）：</b>太阴是「财、静、细水长流」，化科落在钱的位置＝<b>你的进账会变得「有名字、有口碑」</b>，靠积累而不是靠冲一把。</li>
+<li><b>贪狼化忌落到交友宫（戊申，本命子女宫）：</b>贪狼是「欲望、交际」，化忌在圈子位置＝<b>你会被某段人际关系消耗</b>，总有些「不好意思拒绝」的局。</li>
+</ul>
+
+<h5>这十年的感情</h5>
+<p>大限夫妻宫在 <b>癸丑（本命福德宫）：只有 铃星（得）+ 蜚廉</b>，是一格「空宫带煞」。铃星是「心里的火」—— 不吵出来，但会在心里烧。这十年你们的相处偏向<b>各自安静、各自消化</b>，表面没事心里各有小疙瘩。空宫借对宫（本限官禄宫丁未：太阳、太阴、文昌、文曲、擎羊），所以 —— <b>关系最好有一个「共同的具体项目」托着</b>：有了共同的事，铃星的火就有了出口。</p>
+
+<h5>要注意什么</h5>
+<ul>
+<li>空宫最怕「等答案」。答案是做出来的，选一件小事做满一年。</li>
+<li>贪狼化忌在交友：学会说「这次我不去」。人情不是靠每次都答应撑起来的。</li>
+<li>铃星在夫妻宫：火别憋着，也别炸。找个固定的时间把话说出来，比什么都管用。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>这十年你不是「还没找到方向」，你是「还没有把某一件事做够久」。空宫的人是靠时间填出来的 —— 选一条路走三年，你的盘自然就长出主星了。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 癸卯（本命官禄宫） ｜ <b>大限四化</b>（癸干）破军禄 巨门权 太阴科 贪狼忌<br><b>落点</b> 太阴化科→丁未 官禄宫 ｜ 贪狼化忌→戊申 交友宫 ｜ 巨门化权→己酉 迁移宫 ｜ 破军化禄→甲辰 父母宫</div>
+<h4>大限命宫：癸卯（官禄宫）—— 空宫</h4>
+<p><b>龙池（庙）＋ 截空（平）</b>，无主星。借对宫 <b>己酉 天机（旺）★科 ＋ 巨门（庙）★忌</b>。</p>
+<p>官禄宫本来就是她的空宫，现在大限又踏回来——<b>「事业形态要自己定义」这个课题，在 44–53 岁会以最强的方式回来一次</b>。龙池＝有才艺、有文采、有专门的技术性；截空＝中断、转换、中途另起。借天机化科＋巨门生年忌＝<b>她的事业与「说话、专业、伴侣」高度绑定</b>，也容易在中途换赛道。</p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td>破军化禄</td><td>大限父母宫（甲辰·本命交友）</td><td>长辈/上级这条线有意外的好处，也主「换血」</td></tr>
+<tr><td>巨门化权</td><td>大限迁移宫（己酉·本命夫妻）</td><td>对外发言、专业表达有分量，敢争、敢辩</td></tr>
+<tr><td><b>太阴化科</b></td><td><b>大限官禄宫（丁未·本命财帛）</b></td><td><b>★ 名声最亮的十年</b>：日月并明＋昌曲＋恩光天贵，专业被认可、名利双收之象；但擎羊庙＋旬空＋天哭＝也有硬仗与失落</td></tr>
+<tr><td>贪狼化忌</td><td>大限交友宫（戊申·本命子女）</td><td>朋友圈有耗、有失望；也忌过度的欲望投入</td></tr></table>
+<h4>大限夫妻宫：癸丑（本命福德宫）空宫，借对宫日月</h4>
+<p>夫妻宫也是空宫（铃星＋蜚廉），借丁未日月。这意味着 <b>这十年的关系要靠「主动经营」才存在</b>——空宫不会自己长出内容。日月同宫＝阴晴不定：<b>白天很亲，晚上很冷</b>，或者「对外的我们」和「关起门的我们」差很多。</p>
+<h4>大限财帛宫：辛亥（本命命宫）天梁（陷）＋ 天魁（旺）＋ 凤阁 ＋ 天福 ＋ 年解</h4>
+<p>天梁是清贵之星，主 <b>「饿不死，也发不了大财」</b>；天魁旺＝钱上有贵人。天福庙在财帛＝<b>够用、有福气</b>，这个组合的实感是「不缺，但不富」。</p>
+<h4>大限田宅宫：丙午（本命疾厄宫）武曲（旺）＋ 天府（旺）＋ 禄存（庙）</h4>
+<p><b>三吉聚在田宅，这是她一生「房子」最稳的十年</b>——置产、安家、资产落地都在这十年最顺。</p>
+<h4>大限疾厄宫：庚戌（本命兄弟宫）紫微（得）＋ 天相（得）＋ 右弼（庙）＋ 天喜（陷）＋ 寡宿（陷）</h4>
+<p>身体底子好（紫微天相），但天喜陷＋寡宿＝<b>心里偏孤</b>。这十年的健康重点不在器官，在 <b>情绪与睡眠</b>。</p>
+<h4>这十年的功课</h4>
+<p><b>这是她一生「名声」最可能被兑现的十年</b>（太阴化科＋日月并明＋昌曲＋恩光天贵在官禄），而且田宅三吉聚＝家也稳。<b>唯一要守住的是「人」——</b> 夫妻宫与福德宫双双空宫，意味着如果她全力冲事业，回头可能发现「关系是空的」。<b>这十年必须在最忙的时候，留出固定的关系时间。</b></p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">子女宫</td><td class="g">壬子</td><td class="n">父母</td><td>七杀(旺) 火星(陷) 天空(陷)</td></tr><tr><td class="p">夫妻宫</td><td class="g">癸丑</td><td class="n">福德</td><td>铃星(得) 蜚廉</td></tr><tr><td class="p">兄弟宫</td><td class="g">壬寅</td><td class="n">田宅</td><td>廉贞(庙) 天官(平) 地劫(平) 孤辰(平) 阴煞 副截(陷)</td></tr><tr><td class="p">命宫</td><td class="g">癸卯</td><td class="n">官禄</td><td>龙池(庙) 截空(平)</td></tr><tr><td class="p">父母宫</td><td class="g">甲辰</td><td class="n">交友</td><td>破军(旺)<span class="hua">[大限禄]</span> 左辅(庙) 红鸾(庙) 天寿(庙) 月德 天伤(平) 大耗(平)</td></tr><tr><td class="p">福德宫</td><td class="g">乙巳</td><td class="n">迁移</td><td>天同(庙)<span class="hua">[生年权]</span> 天马(平) 三台(平) 封诰 天巫 陀罗(陷) 天虚(旺)</td></tr><tr><td class="p">田宅宫</td><td class="g">丙午</td><td class="n">疾厄</td><td>武曲(旺) 天府(旺) 禄存(庙) 天使(平) 副旬(庙)</td></tr><tr><td class="p">官禄宫</td><td class="g">丁未</td><td class="n">财帛</td><td>太阳(得) 太阴(不)<span class="hua">[生年禄]</span><span class="hua">[大限科]</span> 文昌(利) 文曲(旺) 恩光(旺) 天贵(旺) 华盖(陷) 擎羊(庙) 旬空(陷) 天哭(平)</td></tr><tr><td class="p">交友宫</td><td class="g">戊申</td><td class="n">子女</td><td>贪狼(平)<span class="hua">[大限忌]</span> 解神(不) 天德(平) 地空(庙)</td></tr><tr><td class="p">迁移宫</td><td class="g">己酉</td><td class="n">夫妻</td><td>天机(旺)<span class="hua">[生年科]</span> 巨门(庙)<span class="hua">[生年忌]</span><span class="hua">[大限权]</span> 天钺(庙) 八座(庙) 台辅 天刑(庙)</td></tr><tr><td class="p">疾厄宫</td><td class="g">庚戌</td><td class="n">兄弟</td><td>紫微(得) 天相(得) 右弼(庙) 天喜(陷) 天才(陷) 天月 寡宿(陷)</td></tr><tr><td class="p">财帛宫</td><td class="g">辛亥</td><td class="n">命宫</td><td>天梁(陷) 天魁(旺) 凤阁(旺) 天福(庙) 年解(得)</td></tr></table></div>
+</div>
+</div>
+<div class="grid2"><div class="jointblock"><div class="jt">两人合论 · 第 4 大限</div>
+<p class="lead">这一限是两人「各自到达高光」的十年 —— 他走到身宫（位置），她走到名声（被认可）。</p>
+<ul>
+<li><b>甲（46–55）：大限命宫＝本命官禄宫＝身宫</b>，辅弼钺齐会天相 —— 事业的顶点，掌权的一限。</li>
+<li><b>乙（44–53）：大限官禄宫＝本命财帛宫</b>，太阴化科＋日月并明＋昌曲＋恩光天贵 —— 名声的顶点。</li>
+</ul>
+<p>两个人在同一时期都爬到各自的高点，这在合盘上是 <b>「互相撑得起」</b> 的好结构。但要注意：<b>高位的人最容易没时间。</b></p>
+<p>再看最锋利的一条：<br>
+· 甲的身宫落官禄、乙的身宫落迁移 —— <b>两个人后天的归向都在「外面」，都不在家里。</b><br>
+· 而甲的夫妻宫（己巳·本命福德）是廉贞贪狼的「享受型」，乙的夫妻宫（癸丑）却是 <b>空宫</b>。</p>
+<p><b>这意味着：这十年「家」会是最容易被两个忙碌的人一起忽略的东西。</b> 他的享受型夫妻宫还能自己找乐子，她的空宫夫妻宫却会真实地感到「空」。</p>
+<p><b>具体建议：</b><br>
+· 甲：<b>这十年不要用「我在为这个家拼」来代替「我在这个家里」</b>——廉贞贪狼的夫妻宫需要一起玩、一起享受，不是把成果交回去。<br>
+· 乙：<b>空宫夫妻宫不能等，要主动提出需求。</b> 她的天梁（陷）容易「我照顾你就好」，最后累积成巨门式的怨。把「我需要你今晚回来吃饭」直接讲出来。<br>
+· 双方：<b>把「共同的事」制度化</b>——固定的旅行、固定的家庭日、共同的资产或共同的项目。空宫需要「制度」去填，靠感觉撑不住。</p>
+</div></div>
+</div>
+<div class="chapter" id="ch5">
+<div class="chhead"><div class="k">CHAPTER 5</div><h2>第 5 大限</h2><div class="s">甲 56–65 岁 ／ 乙 54–63 岁　·　「两个人都走回交友宫」</div></div>
+<div class="grid2">
+<div class="col colA">
+<div class="colhead"><div class="who">EscoffierZhou · 56–65 岁</div><div class="mt">壬申限 · 踏本命交友宫 · 大限四化 壬干（天梁禄 / 紫微权 / 左辅科 / 武曲忌）</div></div>
+<div class="fig"><img src="img/A_05.webp" width="1786" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 5 大限 · 甲（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（56–65 岁，约 2059–2068）朋友成了你的舞台 —— 你不是在管事，就是在帮人，热闹里也有累。</p>
+
+<h5>这十年的舞台：交友宫</h5>
+<p>大限命宫落在 <b>壬申（本命交友宫）</b>：<b>天同（旺）+ 天梁（陷）+ 文昌（得）+ 台辅 + 截空 + 阴煞</b>。交友宫讲的是<b>朋友、圈子、你跟「一群人」的关系</b>。这十年的你会明显往人群里走：老同事、老同学、固定来往的一群人，热闹但难彻底清静。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>天同（福星，主安逸享乐）在旺位坐命：</b>这十年你终于活得松一点了：会吃、会玩、会享受，脾气也软了，不再像前十年那么绷。</li>
+<li><b>天梁（荫星、长辈星）同宫落陷：</b>你还是那个「谁有事都来找你」的人。落陷＝你替人操心会操很久，事后才觉得累。</li>
+<li><b>文昌（文书星）在得位：</b>这十年适合写东西、整理、教书、留记录。你积累了一辈子的经验，正是能变成文字的时候。</li>
+<li><b>天梁化禄落到命宫（壬申）：</b>化禄落命＝<b>这十年整体「有得吃、有人捧」</b>，尤其从人脉里来 —— 你帮过的人会回头照顾你。</li>
+<li><b>紫微化权落到交友宫（丁丑，本命夫妻宫）：</b>紫微是帝星，化权＝<b>你在关系里越来越有主导权</b>，也更愿意替亲近的人做决定。</li>
+<li><b>左辅化科落到兄弟宫（辛未，本命官禄宫）：</b>左辅是帮手星，化科＝<b>你的合作对象会给你面子</b>，一起做的事容易有口碑、有名字。</li>
+<li><b>武曲化忌落到父母宫（癸酉，本命迁移宫）：</b>武曲是财星，化忌在外面的位置＝<b>出门、异地、跟外面打交道时，钱上容易卡一下</b>：垫款、报销、来回折腾，别嫌麻烦，慢慢对账。</li>
+</ul>
+
+<h5>这十年的感情</h5>
+<p>大限夫妻宫在 <b>庚午（本命田宅宫）：巨门（旺）+ 文曲（陷）+ 旬空（庙）</b>。巨门是口舌之星，坐夫妻宫＝<b>你们之间最要紧的事是「说」</b>：说清楚就没事，含在心里会越积越厚。旺位的巨门说明你们其实都挺会讲道理，只是讲着容易变成辩论；文曲落陷＝细腻的表达反而容易走形。<b>旬空</b>则提醒：把日子过成能看见的小事，比许愿管用。</p></p>
+
+<h5>要注意什么</h5>
+<ul>
+<li>天同旺在命：舒服是好事，但别让「算了、随它去」变成默认反应。该争一次的时候，还是争一次。</li>
+<li>天梁落陷加天伤：你会替人扛情绪，但要记得把别人的事放回他自己手上。</li>
+<li>武曲化忌在迁移：出门在外，合同、票据、押金都要留底，这是这一格最实在的提醒。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>这十年你最大的资产是「你认识的人」和「你说过的话」。挑三五个人认真来往，挑一两件事写下来 —— 这就够撑起一个很扎实的十年。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 壬申（本命交友宫） ｜ <b>大限四化</b>（壬干）天梁禄 紫微权 左辅科 武曲忌<br><b>落点</b> 左辅化科→辛未 兄弟宫 ｜ 天梁化禄→壬申 命宫 ｜ 武曲化忌→癸酉 父母宫 ｜ 紫微化权→丁丑 交友宫</div>
+<h4>大限命宫：壬申（交友宫）</h4>
+<p><b>天同（旺）＋ 天梁（陷）★大限化禄 ＋ 文昌（得）＋ 台辅 ＋ 截空（庙）＋ 阴煞 ＋ 天伤（平）</b>。</p>
+<p>斗数里「同梁在申」是福荫组合。天同旺＝这十年心态松弛、能享福；天梁是荫星，<b>再叠大限化禄坐命</b>，主「有名望、被供养、成为圈中主事的长者」。限踏交友宫，意味着这十年的重心在 <b>人脉、老友、社群、合伙</b>。</p>
+<p>但要提两个暗面：① <b>截空＋阴煞＋天伤</b> 三颗空亡杂曜扎堆，容易「热闹是他们的」，一场「人走茶凉」的体悟；② 天梁落陷又化禄，易 <b>「名大于实」</b>——话说得漂亮，落地打折。</p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td><b>天梁化禄</b></td><td><b>大限命宫（壬申）</b></td><td><b>这十年他被照顾、有清誉</b>，是本限最大的加分</td></tr>
+<tr><td><b>紫微化权</b></td><td><b>大限交友宫（丁丑·本命夫妻宫）</b></td><td><b>★ 与生年破军权同落丁丑「双权叠本命夫妻宫」</b> —— 这十年的权力重分配同时发生在<b>伴侣关系</b>与<b>朋友圈／合伙</b>两处，且是「推翻重建」级的力度</td></tr>
+<tr><td>左辅化科</td><td>大限兄弟宫（辛未·本命官禄）</td><td>兄弟／同事／辅佐力量有面子、有支持</td></tr>
+<tr><td>武曲化忌</td><td>大限父母宫（癸酉·本命迁移）</td><td>出门在外与长辈/上级「有理说不清」，兼主筋骨与金钱破耗</td></tr></table>
+<h4>大限夫妻宫：庚午（本命田宅宫）巨门（旺）＋ 文曲（陷）＋ 旬空（庙）</h4>
+<p>本限真正的夫妻宫落在 <b>庚午</b>（大限命宫壬申倒退两位），而庚午在本命盘上是 <b>田宅宫</b>——<b>这十年的感情议题就是「家」</b>：住哪、怎么住、算不算一家人。</p>
+<p>巨门（旺）＋ 文曲（陷）同宫＝<b>「话多、话重、也容易说错」</b>。巨门主口舌，文曲主文辞与情绪，两者一叠，最典型的实感是：<b>明明想好好说，说出来就变成辩论</b>。旬空（庙）同宫＝<b>话讲完就散了，不留痕</b>——所以这十年最怕的不是吵，是「吵完什么都没解决」。</p>
+<h4>大限交友宫：丁丑（本命夫妻宫）紫微（庙）★大限权 ＋ 破军（旺）★生年权 ＋ 天魁 ＋ 天喜 ＋ 月德 ＋ 地劫 ＋ 陀罗</h4>
+<p><b>这是全盘最重的一格：双权叠本命夫妻宫。</b> 紫微化权＋破军生年权，意味着这十年的关系必然经历一次 <b>「权力重分配」</b>：谁说了算、谁让步、谁改。破军权主「推翻重建」，紫微权主「我要当主」。<b>注意它在本限的宫职是「交友宫」</b>——所以这场重分配不只发生在伴侣之间，也发生在<b>朋友圈、合伙人、老同事</b>之间：谁是这个圈子的主事者，这十年要重新排一次。</p>
+<p>陀罗（庙）＋地劫（陷）同宫＝<b>拖磨反复、节奏慢</b>。它不是激烈冲突，而是 <b>长期的、反复的、说不清的角力</b>。这一格最怕的不是吵架，是耗。</p>
+<h4>大限福德宫：甲戌（本命疾厄宫）太阳（不）★生年忌 ＋ 解神 ＋ 天哭 ＋ 天使</h4>
+<p><b>这十年内心耗损是全限最需要留意的一格。</b> 福德宫落生年太阳忌＝<b>精神郁结比身体更需照看</b>。天哭、天使同宫＝易悲、易感伤。这个配置的实感是：外面朋友一大堆、面子上很有分量，<b>关起门来却觉得「没人真的懂我」</b>。</p>
+<h4>大限疾厄宫：丁卯（本命命宫）天府（得）＋ 擎羊（陷）＋ 大耗 ＋ 天寿（陷）</h4>
+<p>慢性积累型。<b>留意牙科、外科、以及长期的耗损性疾病</b>。擎羊陷＋天寿陷＝不是急症，是「一直拖着」。<b>这十年最该做的是定期检查，不是硬扛。</b></p>
+<h4>大限官禄宫：丙子（本命子女宫）天机（庙）＋ 铃星（陷）＋ 天刑（平）</h4>
+<p>天机庙＝仍然机变、聪明、想得多；铃星陷＋天刑＝<b>退居幕后、变动多、压力与口舌在</b>。这十年事业上不再需要冲，而是「顾问、参谋、幕后」的角色。</p>
+<h4>这十年的功课</h4>
+<p><b>「名」有了，「位」也有了，唯一在漏的是「里子」</b>——福德宫生年忌＋本命夫妻宫（本限交友宫）双权，内外两头都在耗。<b>这十年必须学会一件事：把「我扛了一辈子」的架子放下来。</b> 放不下来，天梁化禄给他的这份福，他一口都喝不到。</p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">官禄宫</td><td class="g">丙子</td><td class="n">子女</td><td>天机(庙) 龙池(旺) 铃星(陷) 天刑(平)</td></tr><tr><td class="p">交友宫</td><td class="g">丁丑</td><td class="n">夫妻</td><td>紫微(庙)<span class="hua">[大限权]</span> 破军(旺)<span class="hua">[生年权]</span> 天魁(旺) 天喜(陷) 月德 地劫(陷) 陀罗(庙)</td></tr><tr><td class="p">迁移宫</td><td class="g">丙寅</td><td class="n">兄弟</td><td>禄存(庙) 天马(旺) 凤阁(庙) 年解(庙) 天月 天虚(旺)</td></tr><tr><td class="p">疾厄宫</td><td class="g">丁卯</td><td class="n">命宫</td><td>天府(得) 八座(平) 天寿(陷) 擎羊(陷) 大耗(不)</td></tr><tr><td class="p">财帛宫</td><td class="g">戊辰</td><td class="n">父母</td><td>太阴(陷) 封诰 华盖(庙) 火星(陷) 蜚廉</td></tr><tr><td class="p">子女宫</td><td class="g">己巳</td><td class="n">福德</td><td>廉贞(陷)<span class="hua">[生年禄]</span> 贪狼(陷) 天德(旺)</td></tr><tr><td class="p">夫妻宫</td><td class="g">庚午</td><td class="n">田宅</td><td>巨门(旺) 文曲(陷) 旬空(庙)</td></tr><tr><td class="p">兄弟宫</td><td class="g">辛未</td><td class="n">官禄</td><td>天相(得) 左辅(庙)<span class="hua">[大限科]</span> 右弼(庙) 天钺(旺) 红鸾(陷) 天官(庙) 寡宿(不) 副旬(陷)</td></tr><tr><td class="p">命宫</td><td class="g">壬申</td><td class="n">交友</td><td>天同(旺) 天梁(陷)<span class="hua">[大限禄]</span> 文昌(得) 台辅 截空(庙) 阴煞 天伤(平)</td></tr><tr><td class="p">父母宫</td><td class="g">癸酉</td><td class="n">迁移</td><td>武曲(利)<span class="hua">[生年科]</span><span class="hua">[大限忌]</span> 七杀(旺) 天贵(庙) 天福(庙) 地空(庙) 天空(旺) 副截(庙)</td></tr><tr><td class="p">福德宫</td><td class="g">甲戌</td><td class="n">疾厄</td><td>太阳(不)<span class="hua">[生年忌]</span> 解神(庙) 天哭(平) 天使(陷)</td></tr><tr><td class="p">田宅宫</td><td class="g">乙亥</td><td class="n">财帛</td><td>三台(平) 恩光(不) 天才(庙) 天巫 孤辰(陷)</td></tr></table></div>
+</div>
+<div class="col colB">
+<div class="colhead"><div class="who">LindaSong · 54–63 岁</div><div class="mt">甲辰限 · 踏本命交友宫 · 大限四化 甲干（廉贞禄 / 破军权 / 武曲科 / 太阳忌）</div></div>
+<div class="fig"><img src="img/B_05.webp" width="1875" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 5 大限 · 乙（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（54–63 岁，约 2060–2069）你在换血 —— 圈子换代、做法翻新，旧的拆掉，新的才有位置。</p>
+
+<h5>这十年的舞台：交友宫</h5>
+<p>大限命宫落在 <b>甲辰（本命交友宫）</b>：<b>破军（旺）+ 左辅（庙）+ 红鸾（庙）+ 天寿（庙）+ 月德</b>。破军是「破旧立新」的星，在旺位坐命，意思是<b>这十年你会主动去翻篇</b>：换环境、换圈子、换做法 —— 不是被推着变，而是你自己待不住了。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>破军（改造之星）旺坐命宫：</b>你身上会冒出一股久违的劲 —— 想重新装修、想搬、想学新东西。这股劲是好事，让你不会停在原地。</li>
+<li><b>左辅（帮手星）在庙位：</b>你不是孤军奋战。这十年带的团队、身边的人，是真能搭把手的。</li>
+<li><b>红鸾（喜星）庙旺同宫：</b>这十年会有喜事，家里的、圈子里的，气氛偏热。</li>
+<li><b>破军化权落在命宫（甲辰，本命交友宫）：</b>破军再化权＝<b>改动由你主导</b>。你想变，而且你说了能算，这是很难得的组合。</li>
+<li><b>廉贞化禄落到本限夫妻宫（壬寅，本命田宅宫）：</b>廉贞是交际与自律之星，化禄落在感情与家的位置＝<b>这十年感情上有人缘、有照应</b>。</li>
+<li><b>武曲化科落到福德宫（丙午，本命疾厄宫）：</b>武曲是财星，化科落在心里那一格＝<b>你对钱的态度变得体面、清楚</b>，不爱糊涂账。</li>
+<li><b>太阳化忌落到田宅宫（丁未，本命财帛宫）：</b>太阳是光，化忌＝<b>家里、房子的事容易让你「费心又费嘴」</b>；也提醒你别再拿身体换事情。</li>
+</ul>
+
+<h5>这十年的感情</h5>
+<p>大限夫妻宫在 <b>壬寅（本命田宅宫）：廉贞（庙）+ 天官 + 地劫 + 孤辰 + 阴煞</b>。廉贞在庙位坐夫妻宫，是这十年最暖的一笔 —— <b>对方在你心里是有分量的、是被你认下的</b>，你们之间有默契也有规矩。但同宫的 <b>地劫</b>（耗损之星）说明：体谅、耐心、钱，都会在日常里一点一点漏掉；<b>孤辰</b>（孤单之星）则说明你们各自都需要独处的时间。所以你们各留一块自己的空间，剩下的时间认真陪对方。</p>
+
+<h5>要注意什么</h5>
+<ul>
+<li>破军旺在命：能改的都改，但别把「家」也当成需要推翻的东西。有些结构拆了很难重建。</li>
+<li>太阳化忌在田宅位置：家里的事别一个人扛，说出来，让对方也参与决定。</li>
+<li>地劫与孤辰在夫妻宫：钱上留一份自己的底，情绪上留一块自己的地。这不是防人，是给自己安全感。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>这十年你手里有「改」的权力，也有「改」的力气。用它去改一件你憋了很久的事 —— 比如一个环境、一门手艺、一种相处方式。改对了，这个岁数的你比三十几岁更有神。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 甲辰（本命交友宫） ｜ <b>大限四化</b>（甲干）廉贞禄 破军权 武曲科 太阳忌<br><b>落点</b> 武曲化科→丙午 福德宫 ｜ 太阳化忌→丁未 田宅宫 ｜ 廉贞化禄→壬寅 夫妻宫 ｜ 破军化权→甲辰 命宫</div>
+<h4>大限命宫：甲辰（交友宫）</h4>
+<p><b>破军（旺）★大限化权 ＋ 左辅（庙）＋ 红鸾（庙）＋ 天寿（庙）＋ 月德 ＋ 天伤 ＋ 大耗</b>。</p>
+<p><b>破军化权坐大限命宫</b>——这是「主动求变、不甘平淡」的十年，有力量推动、也容易独断。但同宫三颗吉星极好：<b>左辅庙＝得人相助；红鸾庙＝浪漫与喜庆（子女婚嫁/添孙/新人缘）；天寿庙＝生命力旺</b>。这是「折腾得有底气」的一限。</p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td><b>廉贞化禄</b></td><td><b>大限夫妻宫（壬寅·本命田宅）</b></td><td><b>★ 感情有实利、有甜头</b>，且夫妻宫与田宅重叠 → 这十年感情重心就是「家」</td></tr>
+<tr><td>破军化权</td><td>大限命宫（甲辰）</td><td>敢变、能推</td></tr>
+<tr><td><b>武曲化科 ＋ 天府 ＋ 禄存</b></td><td><b>大限福德宫（丙午·本命疾厄）</b></td><td><b>★ 三吉聚福德</b> —— 内心富足、有安全感、有钱可依。<b>这十年她的心理状态是两人中更稳的那一个</b></td></tr>
+<tr><td>太阳化忌</td><td>大限田宅宫（丁未·本命财帛）</td><td>家宅/房产有耗损或变动，也为男性长辈（父亲、丈夫）耗心</td></tr></table>
+<h4>大限夫妻宫：壬寅（本命田宅宫）廉贞（庙）★大限禄 ＋ 天官（平）＋ 地劫（平）＋ 孤辰（平）＋ 阴煞</h4>
+<p>廉贞庙＋化禄＝<b>感情有品质、有实际的好处，也有品味</b>（庙旺的廉贞是「有格调」）。但 <b>地劫＋孤辰＋阴煞</b> 同宫＝<b>得而有失，也需要独处的余地</b>。这个组合的实感是：<b>关系很好，但她仍需要一小块只属于自己的空间。</b> 这不是不爱，是她的必需。</p>
+<h4>大限财帛宫：壬子（本命父母宫）七杀（旺）＋ 火星（陷）＋ 天空（陷）</h4>
+<p>钱来得急去得急，<b>忌冲动性大额支出</b>。七杀火星＝敢下手，天空＝容易落空。这十年理财的关键是「慢」。</p>
+<h4>大限疾厄宫：辛亥（本命命宫）天梁（陷）＋ 天魁（旺）＋ 凤阁 ＋ 天福 ＋ 年解</h4>
+<p>天梁是「药星」，有病有救、有贵人相扶，<b>总体不凶</b>。天魁旺＝能遇到对的大夫/对的人。</p>
+<h4>这十年的功课</h4>
+<p><b>这是她一生人缘与活力最旺的十年之一</b>（破军权＋左辅＋红鸾天寿庙）。唯一的隐患是 <b>太阳化忌在田宅</b>：家里的男性长辈（父亲、丈夫）是这十年她要操心的对象。</p>
+<p><b>而她的大限福德宫是三吉聚</b>——这意味着 <b>她在这十年有能力当那个「稳住场面的人」</b>。这份稳定，恰好是甲方最需要的。</p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">财帛宫</td><td class="g">壬子</td><td class="n">父母</td><td>七杀(旺) 火星(陷) 天空(陷)</td></tr><tr><td class="p">子女宫</td><td class="g">癸丑</td><td class="n">福德</td><td>铃星(得) 蜚廉</td></tr><tr><td class="p">夫妻宫</td><td class="g">壬寅</td><td class="n">田宅</td><td>廉贞(庙)<span class="hua">[大限禄]</span> 天官(平) 地劫(平) 孤辰(平) 阴煞 副截(陷)</td></tr><tr><td class="p">兄弟宫</td><td class="g">癸卯</td><td class="n">官禄</td><td>龙池(庙) 截空(平)</td></tr><tr><td class="p">命宫</td><td class="g">甲辰</td><td class="n">交友</td><td>破军(旺)<span class="hua">[大限权]</span> 左辅(庙) 红鸾(庙) 天寿(庙) 月德 天伤(平) 大耗(平)</td></tr><tr><td class="p">父母宫</td><td class="g">乙巳</td><td class="n">迁移</td><td>天同(庙)<span class="hua">[生年权]</span> 天马(平) 三台(平) 封诰 天巫 陀罗(陷) 天虚(旺)</td></tr><tr><td class="p">福德宫</td><td class="g">丙午</td><td class="n">疾厄</td><td>武曲(旺)<span class="hua">[大限科]</span> 天府(旺) 禄存(庙) 天使(平) 副旬(庙)</td></tr><tr><td class="p">田宅宫</td><td class="g">丁未</td><td class="n">财帛</td><td>太阳(得)<span class="hua">[大限忌]</span> 太阴(不)<span class="hua">[生年禄]</span> 文昌(利) 文曲(旺) 恩光(旺) 天贵(旺) 华盖(陷) 擎羊(庙) 旬空(陷) 天哭(平)</td></tr><tr><td class="p">官禄宫</td><td class="g">戊申</td><td class="n">子女</td><td>贪狼(平) 解神(不) 天德(平) 地空(庙)</td></tr><tr><td class="p">交友宫</td><td class="g">己酉</td><td class="n">夫妻</td><td>天机(旺)<span class="hua">[生年科]</span> 巨门(庙)<span class="hua">[生年忌]</span> 天钺(庙) 八座(庙) 台辅 天刑(庙)</td></tr><tr><td class="p">迁移宫</td><td class="g">庚戌</td><td class="n">兄弟</td><td>紫微(得) 天相(得) 右弼(庙) 天喜(陷) 天才(陷) 天月 寡宿(陷)</td></tr><tr><td class="p">疾厄宫</td><td class="g">辛亥</td><td class="n">命宫</td><td>天梁(陷) 天魁(旺) 凤阁(旺) 天福(庙) 年解(得)</td></tr></table></div>
+</div>
+</div>
+<div class="grid2"><div class="jointblock"><div class="jt">两人合论 · 第 5 大限</div>
+<p class="lead"><b>这是全书最重要的一章。</b></p>
+<p>两个人在这一限，<b>大限命宫同时踏在「本命交友宫」</b>：</p>
+<p class="formula">甲 56–65：<b>壬申</b> ＝ 本命交友宫　　｜　　乙 54–63：<b>甲辰</b> ＝ 本命交友宫</p>
+<p>这是 <b>两个人一生中只可能重叠一两次的高度同步</b>。同一人生阶段，双方的重心都落在「人脉、社群、老友、圈子」这条线上 —— 这在合盘上是极正面的「同频落在同一格」的信号。</p>
+<p>但 <b>方向相反</b>：</p>
+<ul>
+<li><b>他（天同天梁＋荫星得禄）</b>：想安定、想被尊重、想做那个「有清誉的长者」；</li>
+<li><b>她（破军化权）</b>：想动、想推、想改造点什么。</li>
+</ul>
+<p><b>一个想安居，一个想折腾</b> —— 是这一限最真实的张力。</p>
+<p>再看感情宫，这是最需要被看见的一条：</p>
+<ul>
+<li><b>她的夫妻宫拿到廉贞化禄（＋庙）＝感情有实利、有甜头；</b></li>
+<li><b>他的夫妻宫是紫微化权＋破军生年权双权叠＝关系权力重分配。</b></li>
+</ul>
+<p>所以这十年的主题可以一句话概括：</p>
+<p class="formula" style="font-size:1.05em;border-left-color:#c9743a"><b>不是爱不爱的问题，是「权与利怎么重新分配」的问题。</b></p>
+<p>还有一句非常重要：<b>他的大限福德宫落生年太阳忌（内心耗损），而她的大限福德宫是三吉聚（内心富足）。</b></p>
+<p><b>这意味着——这十年她是他情绪上的补给站，只要他肯接。</b> 反过来说，如果他把「我扛了一辈子」的架子放不下，这个补给他一滴都喝不到。</p>
+<p><b>具体建议：</b><br>
+· <b>甲：</b>「我需要你」这四个字，是这十年最该练的本事。天梁禄在命给他的是「被供养、被尊重」，但接不接得住取决于他肯不肯示弱。<br>
+· <b>乙：</b>给他「被需要」的位置，但不替他扛。破军权＋左辅＋红鸾＝她能组织起一整个圈子，把「家里的社交与关系」交给她主导，他退到「被尊重的位置」上，这一格就是全解。<br>
+· <b>双方：</b>这一限两个人都在「交友宫」，最好的解是 <b>「共同的朋友圈」</b>。一起经营一个圈子（共同的兴趣、老友、社群），比两个人对坐更能维持关系。<b>因为这一限的能量在「外圈」，不在「内室」。</b></p>
+</div></div>
+</div>
+<div class="chapter" id="ch6">
+<div class="chhead"><div class="k">CHAPTER 6</div><h2>第 6 大限</h2><div class="s">甲 66–75 岁 ／ 乙 64–73 岁　·　「一个出门即运，一个走走停停」</div></div>
+<div class="grid2">
+<div class="col colA">
+<div class="colhead"><div class="who">EscoffierZhou · 66–75 岁</div><div class="mt">癸酉限 · 踏本命迁移宫 · 大限四化 癸干（破军禄 / 巨门权 / 太阴科 / 贪狼忌）</div></div>
+<div class="fig"><img src="img/A_06.webp" width="1786" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 6 大限 · 甲（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（66–75 岁，约 2069–2078）你还在往外走 —— 脚步、见闻，和身上那股不肯软的硬气。</p>
+
+<h5>这十年的舞台：迁移宫</h5>
+<p>大限命宫落在 <b>癸酉（本命迁移宫）</b>：<b>武曲（利）+ 七杀（旺）+ 天贵（庙）+ 天福（庙）+ 地空 + 天空</b>。迁移宫看的是<b>「你在外面、在远方、在陌生环境里的样子」</b>。武曲（财星、刚毅之星）配七杀（将星）—— 很硬的一组，说明这十年你仍然在路上、仍有想做的事。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>武曲（财星，做事果断）在利位：</b>这十年你跟「实际的产出」还有缘 —— 有持续要管的事、要看账的事。你不会突然变得什么都不问。</li>
+<li><b>七杀（将星，主独立与执行）旺同宫：</b>你的判断力和执行力都还在，遇事仍会自己上。这是底气，也要留意消耗。</li>
+<li><b>天贵 + 天福在庙位：</b>外面的人对你客气，出门办事有人给方便。</li>
+<li><b>地空 + 天空双空同宫：</b>这十年你会觉出「有些东西不必抓那么紧」。双空让你轻一点。</li>
+<li><b>破军化禄落到官禄宫（丁丑，本命夫妻宫）：</b>破军是「革新」之星，化禄＝<b>「换」会带来实惠</b>。换做法、换地方、换安排，越换越顺。</li>
+<li><b>巨门化权落到子女宫（庚午，本命田宅宫）：</b>巨门是口，化权落在晚辈与家的位置＝<b>你在家里说话是有分量的</b>，孩子、晚辈遇到事愿意来问你。</li>
+<li><b>太阴化科落到疾厄宫（戊辰，本命父母宫）：</b>太阴是静、是养，化科落在身体这一格＝<b>越是安静规律，身体越给你面子</b>。</li>
+<li><b>贪狼化忌落到财帛宫（己巳，本命福德宫）：</b>贪狼是欲望之星，化忌在钱的格子＝<b>别被「想再多一点」牵着走</b>。买大件之前多等三天。</li>
+</ul>
+
+<h5>这十年的感情</h5>
+<p>大限夫妻宫在 <b>辛未（本命官禄宫）：天相（得）+ 左辅（庙）+ 右弼（庙）+ 天钺（旺）+ 红鸾（陷）+ 天官 + 寡宿</b>。天相是「印星，主照顾、把关、体面」，坐夫妻宫＝<b>这十年你们的关系是「互相照应」型的</b>：有人提醒你吃药、替你打理琐事，这种实在的好比情话靠得住。左辅右弼同宫，说明身边有儿女、有朋友帮衬；<b>寡宿</b> 提醒：心里的话要说出口。</p>
+
+<h5>要注意什么</h5>
+<ul>
+<li>七杀旺在命、武曲在迁移：你会习惯「我自己来」。请练习「让人帮」，这是最划算的养法。</li>
+<li>凭据、钥匙、单据容易找不到，养成固定归位的习惯。</li>
+<li>贪狼化忌在财帛：别为了「赶一趟」去冒不必要的风险，稳比快重要。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>这十年你要的不是「再多做一点」，而是「换一种做法」。七杀的人一旦肯改方法，路会突然变宽。走得动时多出去看看，不想动就把外面的事讲给身边的人听。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 癸酉（本命迁移宫） ｜ <b>大限四化</b>（癸干）破军禄 巨门权 太阴科 贪狼忌<br><b>落点</b> 贪狼化忌→己巳 财帛宫 ｜ 巨门化权→庚午 子女宫 ｜ 破军化禄→丁丑 官禄宫 ｜ 太阴化科→戊辰 疾厄宫</div>
+<h4>大限命宫：癸酉（迁移宫）</h4>
+<p><b>武曲（利）★生年科 ＋ 七杀（旺）＋ 天贵（庙）＋ 天福（庙）＋ 地空（庙）＋ 天空（旺）＋ 副截</b>。</p>
+<p>迁移宫是他「出门即场」的宫位，本命已有武曲化科＋七杀，现在大限直接踏进来——<b>这十年「动」就是运势本身</b>。武曲七杀＝有行动力、有专业、有魄力；天贵天福＝有贵气与福气。地空天空则提示：<b>会有「一场空」的领悟，也主思想上的开悟</b>。</p>
+<p><b>66–75 走迁移限的人，最忌「待在家里」。</b> 出门、旅行、异地、换环境，都是这十年的正解。</p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td>破军化禄</td><td>大限官禄宫（丁丑·本命夫妻）</td><td>仍有「新局可开」的机会与资源</td></tr>
+<tr><td>巨门化权</td><td>大限子女宫（庚午·本命田宅）</td><td>在家里说话有分量；也主与晚辈/房产的争论</td></tr>
+<tr><td>太阴化科</td><td>大限疾厄宫（戊辰·本命父母）</td><td>身体上有女性贵人/好的照护</td></tr>
+<tr><td><b>贪狼化忌</b></td><td><b>大限财帛宫（己巳·本命福德）</b></td><td><b>★ 与廉贞生年禄同宫</b> —— 禄忌交战在财帛：<b>钱上「想享受又舍不得」的拉扯</b></td></tr></table>
+<h4>大限夫妻宫：辛未（本命官禄宫）天相（得）＋ 左辅（庙）＋ 右弼（庙）＋ 天钺（旺）＋ 红鸾（陷）＋ 寡宿（不）</h4>
+<p><b>辅弼钺齐会天相在夫妻宫，是极好的晚年伴侣宫</b>——互相扶持、有第三方的助力（子女、朋友、社群）。红鸾陷＋寡宿＝<b>热闹中的孤独感仍在</b>，两人需要有各自的圈子。</p>
+<h4>大限福德宫：乙亥（本命财帛宫）空宫</h4>
+<p>内心「够用就好」——空宫在福德，这十年不再折腾意义，<b>反而是最放松的一限</b>。</p>
+<h4>大限疾厄宫：戊辰（本命父母宫）太阴（陷）★大限化科 ＋ 华盖 ＋ 火星（陷）＋ 蜚廉</h4>
+<p>太阴化科＝有好的照护；但太阴陷＋火星陷＝<b>情绪起伏、血压/睡眠需留意</b>。</p>
+<h4>这十年的功课</h4>
+<p><b>「出门」是这十年的药。</b> 迁移限＋武曲七杀＋天贵天福＝越动越有精神。<b>最忌的是把自己关在家里、把日子过成等。</b> 同时贪狼忌在财帛＝<b>不要在这十年做「想享受又怕花钱」的自我折磨</b>，该花的花。</p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">田宅宫</td><td class="g">丙子</td><td class="n">子女</td><td>天机(庙) 龙池(旺) 铃星(陷) 天刑(平)</td></tr><tr><td class="p">官禄宫</td><td class="g">丁丑</td><td class="n">夫妻</td><td>紫微(庙) 破军(旺)<span class="hua">[生年权]</span><span class="hua">[大限禄]</span> 天魁(旺) 天喜(陷) 月德 地劫(陷) 陀罗(庙)</td></tr><tr><td class="p">交友宫</td><td class="g">丙寅</td><td class="n">兄弟</td><td>禄存(庙) 天马(旺) 凤阁(庙) 年解(庙) 天月 天虚(旺)</td></tr><tr><td class="p">迁移宫</td><td class="g">丁卯</td><td class="n">命宫</td><td>天府(得) 八座(平) 天寿(陷) 擎羊(陷) 大耗(不)</td></tr><tr><td class="p">疾厄宫</td><td class="g">戊辰</td><td class="n">父母</td><td>太阴(陷)<span class="hua">[大限科]</span> 封诰 华盖(庙) 火星(陷) 蜚廉</td></tr><tr><td class="p">财帛宫</td><td class="g">己巳</td><td class="n">福德</td><td>廉贞(陷)<span class="hua">[生年禄]</span> 贪狼(陷)<span class="hua">[大限忌]</span> 天德(旺)</td></tr><tr><td class="p">子女宫</td><td class="g">庚午</td><td class="n">田宅</td><td>巨门(旺)<span class="hua">[大限权]</span> 文曲(陷) 旬空(庙)</td></tr><tr><td class="p">夫妻宫</td><td class="g">辛未</td><td class="n">官禄</td><td>天相(得) 左辅(庙) 右弼(庙) 天钺(旺) 红鸾(陷) 天官(庙) 寡宿(不) 副旬(陷)</td></tr><tr><td class="p">兄弟宫</td><td class="g">壬申</td><td class="n">交友</td><td>天同(旺) 天梁(陷) 文昌(得) 台辅 截空(庙) 阴煞 天伤(平)</td></tr><tr><td class="p">命宫</td><td class="g">癸酉</td><td class="n">迁移</td><td>武曲(利)<span class="hua">[生年科]</span> 七杀(旺) 天贵(庙) 天福(庙) 地空(庙) 天空(旺) 副截(庙)</td></tr><tr><td class="p">父母宫</td><td class="g">甲戌</td><td class="n">疾厄</td><td>太阳(不)<span class="hua">[生年忌]</span> 解神(庙) 天哭(平) 天使(陷)</td></tr><tr><td class="p">福德宫</td><td class="g">乙亥</td><td class="n">财帛</td><td>三台(平) 恩光(不) 天才(庙) 天巫 孤辰(陷)</td></tr></table></div>
+</div>
+<div class="col colB">
+<div class="colhead"><div class="who">LindaSong · 64–73 岁</div><div class="mt">乙巳限 · 踏本命迁移宫（身宫）· 大限四化 乙干（天机禄 / 天梁权 / 紫微科 / 太阴忌）</div></div>
+<div class="fig"><img src="img/B_06.webp" width="1875" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 6 大限 · 乙（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（64–73 岁，约 2070–2079）你走的是「清闲里带一点飘」的路 —— 不再赶，但别把日子过成浮的。</p>
+
+<h5>这十年的舞台：迁移宫</h5>
+<p>大限命宫落在 <b>乙巳（本命迁移宫）</b>：<b>天同（庙）+ 天马（平）+ 三台 + 天巫 + 陀罗（陷）+ 天虚</b>。迁移宫看的是<b>你在外的状态</b>。天同（福星，主安逸享乐）在庙位配 <b>天马</b>（动星），是「一边享福、一边动」的组合 —— 这十年你会出门走动、旅行探亲，并在走动里享到福。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>天同（福星，主安逸）在庙位坐命：</b>这是天同最舒服的位置。你整个人会松下来，越来越会把日子过像日子。</li>
+<li><b>天马（动星）同宫：</b>你闲不住，会出门走动。天马也带「心不落地」，偶尔会觉得哪里都不完全属于自己。</li>
+<li><b>陀罗（陷）同宫：</b>陀罗是「拖拉之星」，落陷＝事容易打转、拖久。别硬赶，适合慢工。</li>
+<li><b>天虚同宫：</b>会有一些「心里空落落」的时刻。这不是坏事，是提醒你该找点具体的事把它填上。</li>
+<li><b>天机化禄落到官禄宫（己酉，本命夫妻宫）：</b>天机是智多星，化禄落在工作与关系重叠的位置＝<b>你的聪明才智还能换来实际好处</b>，和亲近的人商量本身就是福气。</li>
+<li><b>天梁化权落到迁移宫（辛亥，本命命宫）：</b>天梁是荫星，化权＝<b>你成了家里、圈子里的「定盘星」</b>，有人来问、有人来靠，你撑得住。</li>
+<li><b>紫微化科落到交友宫（庚戌，本命兄弟宫）：</b>紫微是帝星，化科在朋友圈＝<b>你的名声和体面都从「人」这里来</b>，朋友里有人愿意替你说话。</li>
+<li><b>太阴化忌落到福德宫（丁未，本命财帛宫）：</b>太阴是静也是藏，化忌＝<b>心里容易反复想事</b>，尤其跟钱和安全感有关的。</li>
+</ul>
+
+<h5>这十年的感情</h5>
+<p>大限夫妻宫在 <b>癸卯（本命官禄宫）</b>，这一格<b>没有主星</b>，只有 <b>龙池（庙）+ 截空（平）</b>。空宫意味着<b>关系没有固定剧本，靠你们自己填</b>。龙池代表爱好 —— <b>一起学点或养点什么</b>最能粘住彼此；截空提醒临时改计划别动气。</p>
+
+<h5>要注意什么</h5>
+<ul>
+<li>天马在命、陀罗落陷：既想动、又常常拖。给自己定一个「小到不可能拒绝」的起点，比如今天走十分钟。</li>
+<li>太阴化忌在福德：心里想多了就说出来，别让「我自己想清楚」变成闷着。</li>
+<li>空宫带截空：钱和安排都留点余地，别把日程和预算排到满。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>你不需要再证明什么了，需要一件「持续给回馈」的小事 —— 一门手艺、一盆花、一条常走的路。天同的福气就在你好好过这一天里。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 乙巳（本命迁移宫） ｜ <b>大限四化</b>（乙干）天机禄 天梁权 紫微科 太阴忌<br><b>落点</b> 太阴化忌→丁未 福德宫 ｜ 天机化禄→己酉 官禄宫 ｜ 紫微化科→庚戌 交友宫 ｜ 天梁化权→辛亥 迁移宫</div>
+<h4>大限命宫：乙巳（迁移宫 · 身宫）</h4>
+<p><b>天同（庙）★生年权 ＋ 天马（平）＋ 三台（平）＋ 封诰 ＋ 天巫 ＋ 陀罗（陷）＋ 天虚（旺）</b>。</p>
+<p><b>这是她身宫所在，也是她一生「往外走越有福」的兑现期。</b> 天同庙＋生年权＝有福气、也想自己说了算；天马＝动；三台封诰＝有体面与名分。</p>
+<p>唯一的阻力：<b>陀罗（陷）＋天虚</b>——行动拖、决定慢、偶尔「觉得一切都虚」。<b>这十年的关键不是「想去哪」，而是「别再拖」。</b></p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td><b>天机化禄</b></td><td><b>大限官禄宫（己酉·本命夫妻）</b></td><td><b>★ 与天机生年科同宫 → 科禄双美</b>：脑子好用、有专业、有产出；<b>但巨门生年忌也在这格</b> —— 做事顺、说话仍要小心</td></tr>
+<tr><td>天梁化权</td><td>大限迁移宫（辛亥·本命命宫）</td><td>「被需要」的感觉回来了，她仍是那个照顾人的人</td></tr>
+<tr><td>紫微化科</td><td>大限交友宫（庚戌·本命兄弟）</td><td>朋友层次高、有贵人</td></tr>
+<tr><td><b>太阴化忌</b></td><td><b>大限福德宫（丁未·本命财帛）</b></td><td><b>★ 与太阴生年禄同宫 → 禄忌交战在福德</b>：<b>心里对「钱与安全感」的焦虑在这一限会反复出现</b></td></tr></table>
+<h4>大限夫妻宫：癸卯（本命官禄宫）空宫</h4>
+<p>夫妻宫空宫（龙池＋截空），借对宫己酉（天机科＋巨门忌）。<b>这十年关系要靠「经营」才存在</b>，不会自动运转。而且借来的正是她本命最在意的那格——<b>说话的方式，依旧是这一限的考题</b>。</p>
+<h4>大限财帛宫：癸丑（本命福德宫）空宫</h4>
+<p>钱上「不紧也不宽」，空宫＝没有大进大出。<b>这十年的理财原则是「守住已有的」。</b></p>
+<h4>大限疾厄宫：壬子（本命父母宫）七杀（旺）＋ 火星（陷）＋ 天空（陷）</h4>
+<p><b>这是她全限里最需要留意的健康宫</b>：七杀火星＝急症、上火、心血管；天空＝忽然的虚弱。<b>64 岁之后必须把体检做成制度。</b></p>
+<h4>这十年的功课</h4>
+<p><b>「走出去」的窗口终于开了，但陀罗让她容易拖着不动。</b> 这十年最实际的一句话是：<b>订票比计划重要。</b></p>
+<p>同时太阴禄忌交战在福德＝<b>她对「够不够」的焦虑，比实际状况严重</b>。要有人告诉她：够了。</p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">疾厄宫</td><td class="g">壬子</td><td class="n">父母</td><td>七杀(旺) 火星(陷) 天空(陷)</td></tr><tr><td class="p">财帛宫</td><td class="g">癸丑</td><td class="n">福德</td><td>铃星(得) 蜚廉</td></tr><tr><td class="p">子女宫</td><td class="g">壬寅</td><td class="n">田宅</td><td>廉贞(庙) 天官(平) 地劫(平) 孤辰(平) 阴煞 副截(陷)</td></tr><tr><td class="p">夫妻宫</td><td class="g">癸卯</td><td class="n">官禄</td><td>龙池(庙) 截空(平)</td></tr><tr><td class="p">兄弟宫</td><td class="g">甲辰</td><td class="n">交友</td><td>破军(旺) 左辅(庙) 红鸾(庙) 天寿(庙) 月德 天伤(平) 大耗(平)</td></tr><tr><td class="p">命宫</td><td class="g">乙巳</td><td class="n">迁移</td><td>天同(庙)<span class="hua">[生年权]</span> 天马(平) 三台(平) 封诰 天巫 陀罗(陷) 天虚(旺)</td></tr><tr><td class="p">父母宫</td><td class="g">丙午</td><td class="n">疾厄</td><td>武曲(旺) 天府(旺) 禄存(庙) 天使(平) 副旬(庙)</td></tr><tr><td class="p">福德宫</td><td class="g">丁未</td><td class="n">财帛</td><td>太阳(得) 太阴(不)<span class="hua">[生年禄]</span><span class="hua">[大限忌]</span> 文昌(利) 文曲(旺) 恩光(旺) 天贵(旺) 华盖(陷) 擎羊(庙) 旬空(陷) 天哭(平)</td></tr><tr><td class="p">田宅宫</td><td class="g">戊申</td><td class="n">子女</td><td>贪狼(平) 解神(不) 天德(平) 地空(庙)</td></tr><tr><td class="p">官禄宫</td><td class="g">己酉</td><td class="n">夫妻</td><td>天机(旺)<span class="hua">[生年科]</span><span class="hua">[大限禄]</span> 巨门(庙)<span class="hua">[生年忌]</span> 天钺(庙) 八座(庙) 台辅 天刑(庙)</td></tr><tr><td class="p">交友宫</td><td class="g">庚戌</td><td class="n">兄弟</td><td>紫微(得)<span class="hua">[大限科]</span> 天相(得) 右弼(庙) 天喜(陷) 天才(陷) 天月 寡宿(陷)</td></tr><tr><td class="p">迁移宫</td><td class="g">辛亥</td><td class="n">命宫</td><td>天梁(陷)<span class="hua">[大限权]</span> 天魁(旺) 凤阁(旺) 天福(庙) 年解(得)</td></tr></table></div>
+</div>
+</div>
+<div class="grid2"><div class="jointblock"><div class="jt">两人合论 · 第 6 大限</div>
+<p class="lead">这一限又是一次高度同步：<b>两人同时走迁移限</b>。</p>
+<p class="formula">甲 66–75：<b>癸酉</b> 本命迁移　　｜　　乙 64–73：<b>乙巳</b> 本命迁移（身宫）</p>
+<p><b>这是合盘上极难得的「同频」，而且方向一致——两个人都该动。</b></p>
+<ul>
+<li><b>他：</b> 武曲七杀＋天贵天福，动得有底气、有魄力；</li>
+<li><b>她：</b> 天同化权＋天马，动得有福气、也终于能自己说了算。</li>
+</ul>
+<p>但一个矛盾要提前说：<b>她的命宫带着陀罗（陷）＋天虚</b>——想动却拖着不动；<b>他的命宫带着地空天空</b>——动起来又容易有「一场空」的失落。</p>
+<p><b>翻译成日常：他想立刻出发，她想再想想；他终于出了门，她又觉得没什么意思。</b> 这是这一限最可能出现的节奏错位。</p>
+<p><b>建议：</b><br>
+· <b>用「固定行程」解决陀罗。</b> 不要问「你想去哪」，而是「三月我们去这里」——把决定变成既定事实，她的陀罗就绕不过去。<br>
+· <b>用「具体的事」解决地空天空。</b> 他的迁移限最怕空转，所以每次出门都要有一个具体的目标（看一个地方、见一个人、做一件事），不要纯粹为了「走」而走。<br>
+· <b>这一限是两人一生中最适合一起旅行的十年。</b> 两个人的迁移限同时发动，这样的重叠一辈子不会超过两三次。<b>错过这一限，下一次要等很久。</b></p>
+</div></div>
+</div>
+<div class="chapter" id="ch7">
+<div class="chhead"><div class="k">CHAPTER 7</div><h2>第 7 大限</h2><div class="s">甲 76–85 岁 ／ 乙 74–83 岁　·　「他的关卡，她的安稳」</div></div>
+<div class="grid2">
+<div class="col colA">
+<div class="colhead"><div class="who">EscoffierZhou · 76–85 岁</div><div class="mt">甲戌限 · 踏本命疾厄宫 · 大限四化 甲干（廉贞禄 / 破军权 / 武曲科 / 太阳忌）</div></div>
+<div class="fig"><img src="img/A_07.webp" width="1786" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 7 大限 · 甲（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（76–85 岁，约 2079–2088）灯收小一点，暖反而更集中 —— 你把力气从「外面」收回到「身边」。</p>
+
+<h5>这十年的舞台：疾厄宫</h5>
+<p>大限命宫落在 <b>甲戌（本命疾厄宫）</b>：<b>太阳（不）+ 解神（庙）+ 天哭（平）+ 天使（陷）</b>。疾厄宫讲的是<b>身体、作息与日常节奏</b>。这十年重心会转到「怎么过得舒服、怎么安排身体」上 —— 不是退，是换一种经营方式。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>太阳（光、热度、付出之星）在这里是不的位置：</b>太阳的力量收起来了 —— <b>不再需要照亮所有人</b>，把光留给自己和最近的人。</li>
+<li><b>解神（解厄、化解之星）在庙位：</b>解神主「松绑、化解」，很多纠结会自己解开，旧账也能放下。</li>
+<li><b>天哭 + 天使同宫：</b>这两颗偏情绪，容易被小事触动 —— 一首歌、旧物件、老话。代表你变得柔软了。</li>
+<li><b>太阳化忌落到命宫（甲戌，本命疾厄宫）：</b>太阳化忌＝<b>「付出过头」的提醒</b>。别又想把所有人的事揽过来，少管一件，身体轻一分。</li>
+<li><b>廉贞化禄落到疾厄宫（己巳，本命福德宫）：</b>廉贞是自律之星，化禄＝<b>把生活安排得有条理，会换来快乐</b>。规律起居在这十年最值钱。</li>
+<li><b>破军化权落到田宅宫（丁丑，本命夫妻宫）：</b>破军化权＝<b>家里的事由你来定</b>。想重新安排房间、想换个住法，做就是了。</li>
+<li><b>武曲化科落到兄弟宫（癸酉，本命迁移宫）：</b>武曲是财星，化科＝<b>财务上你会理得比年轻时更清楚</b>，也容易被晚辈信任、被托付。</li>
+</ul>
+
+<h5>这十年的感情</h5>
+<p>大限夫妻宫在 <b>壬申（本命交友宫）：天同（旺）+ 天梁（陷）+ 文昌（得）+ 台辅 + 截空 + 阴煞</b>。天同（福星）在旺位坐夫妻宫 —— <b>这十年相处是「一起舒服过日子」</b>：吃得下、睡得着，就是最好的感情。天梁（荫星、长辈星）代表互相照顾；文昌在得位说明共同话题仍多；截空提醒别为临时改期生气。</p>
+
+<h5>要注意什么</h5>
+<ul>
+<li>太阳化忌在命：看到别人有难就想冲上去，这是你的本能。这十年请先问一句「这事真的需要我吗」。</li>
+<li>天哭天使同宫：情绪来了就让它来，别憋着，也别把它当成坏兆头。</li>
+<li>疾厄宫坐命：把体检和作息当成正经事办，比任何补品都实在。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>这十年你的功课是「往回收」。少做一点外面的事，多做一点让自己暖的事。你这辈子照亮过很多人了，现在轮到让别人替你开一会儿灯。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 甲戌（本命疾厄宫） ｜ <b>大限四化</b>（甲干）廉贞禄 破军权 武曲科 太阳忌<br><b>落点</b> 廉贞化禄→己巳 疾厄宫 ｜ 武曲化科→癸酉 兄弟宫 ｜ 太阳化忌→甲戌 命宫 ｜ 破军化权→丁丑 田宅宫</div>
+<h4>大限命宫：甲戌（疾厄宫）—— 双忌叠宫，全局最需布防的一限</h4>
+<p><b>太阳（不）★生年忌 ＋ ★大限忌 ＋ 解神（庙）＋ 天哭（平）＋ 天使（陷）</b>。</p>
+<p><b>这是全盘唯一「生年忌＋大限忌」双忌叠在同一宫、且该宫又是大限命宫的一限。</b> 太阳落陷再双忌，主 <b>「心力、眼目、心血管」三处最需要守住</b>，也连到「父亲／男性长辈」这条线。</p>
+<p>天哭、天使同宫＝情绪上易悲、易感伤。<b>这一限的功课不是「求好运」，而是「做减法」。</b></p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td>廉贞化禄</td><td>大限疾厄宫（己巳·本命福德）</td><td>又见廉贞生年禄 → <b>双禄在疾厄</b>：身体有底子、有好的照护</td></tr>
+<tr><td>破军化权</td><td>大限田宅宫（丁丑·本命夫妻）</td><td>与生年破军权同宫 → <b>双权在田宅</b>：家宅有一次重新安排（搬家、改装、分配）</td></tr>
+<tr><td>武曲化科</td><td>大限兄弟宫（癸酉·本命迁移）</td><td>与生年武曲科同宫 → <b>双科在兄弟</b>：出门在外有人帮、有面子</td></tr>
+<tr><td><b>太阳化忌</b></td><td><b>大限命宫（甲戌）</b></td><td><b>★ 双忌叠命宫</b> —— 本限的核心风险点，必须提前布防</td></tr></table>
+<h4>大限夫妻宫：壬申（本命交友宫）天同（旺）＋ 天梁（陷）＋ 文昌（得）＋ 截空 ＋ 阴煞 ＋ 天伤</h4>
+<p>天同天梁在夫妻＝<b>晚年伴侣关系是「相伴型、彼此照顾」的</b>，感情转成一种安静的依靠。截空、阴煞、天伤＝<b>会有「聚少离多」或「各有各的静」</b> 的时刻。这不是坏，是这个年纪的自然形态。</p>
+<h4>大限官禄宫：丙寅（本命兄弟宫）禄存（庙）＋ 天马（旺）＋ 凤阁 ＋ 年解 ＋ 天虚</h4>
+<p>禄存＋天马＝<b>仍有「动的财」</b>——这十年不适合完全静止，适度走动、适度社交反而有益（与命宫太阳需养并不冲突，要的是「轻松的动」）。</p>
+<h4>大限福德宫：丙子（本命子女宫）天机（庙）＋ 铃星（陷）＋ 天刑（平）</h4>
+<p>天机庙＝脑子还好用，思虑多；铃星陷＋天刑＝<b>内心容易紧、容易想不开</b>。<b>这一限最怕的是「一个人想」。</b></p>
+<h4>大限疾厄宫：己巳（本命福德宫）廉贞（陷）★生年禄 ＋ ★大限禄 ＋ 贪狼（陷）＋ 天德</h4>
+<p><b>双禄在疾厄是本限最重要的好消息</b>：身体有底子、有好的照护资源、也有愿意照顾他的人。<b>它说明这一限的危险不是「没救」，而是「不肯停下来」。</b></p>
+<h4>这十年的功课</h4>
+<p><b>只有一个字：减。</b> 减工作量、减熬夜、减情绪内耗、减「我还能扛」的执念。<br>
+好消息是：疾厄宫双禄、兄弟宫双科——<b>身体有底子，身边也不缺人。这一限的关键不在「有没有救」，而在「他肯不肯停下来」。</b></p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">福德宫</td><td class="g">丙子</td><td class="n">子女</td><td>天机(庙) 龙池(旺) 铃星(陷) 天刑(平)</td></tr><tr><td class="p">田宅宫</td><td class="g">丁丑</td><td class="n">夫妻</td><td>紫微(庙) 破军(旺)<span class="hua">[生年权]</span><span class="hua">[大限权]</span> 天魁(旺) 天喜(陷) 月德 地劫(陷) 陀罗(庙)</td></tr><tr><td class="p">官禄宫</td><td class="g">丙寅</td><td class="n">兄弟</td><td>禄存(庙) 天马(旺) 凤阁(庙) 年解(庙) 天月 天虚(旺)</td></tr><tr><td class="p">交友宫</td><td class="g">丁卯</td><td class="n">命宫</td><td>天府(得) 八座(平) 天寿(陷) 擎羊(陷) 大耗(不)</td></tr><tr><td class="p">迁移宫</td><td class="g">戊辰</td><td class="n">父母</td><td>太阴(陷) 封诰 华盖(庙) 火星(陷) 蜚廉</td></tr><tr><td class="p">疾厄宫</td><td class="g">己巳</td><td class="n">福德</td><td>廉贞(陷)<span class="hua">[生年禄]</span><span class="hua">[大限禄]</span> 贪狼(陷) 天德(旺)</td></tr><tr><td class="p">财帛宫</td><td class="g">庚午</td><td class="n">田宅</td><td>巨门(旺) 文曲(陷) 旬空(庙)</td></tr><tr><td class="p">子女宫</td><td class="g">辛未</td><td class="n">官禄</td><td>天相(得) 左辅(庙) 右弼(庙) 天钺(旺) 红鸾(陷) 天官(庙) 寡宿(不) 副旬(陷)</td></tr><tr><td class="p">夫妻宫</td><td class="g">壬申</td><td class="n">交友</td><td>天同(旺) 天梁(陷) 文昌(得) 台辅 截空(庙) 阴煞 天伤(平)</td></tr><tr><td class="p">兄弟宫</td><td class="g">癸酉</td><td class="n">迁移</td><td>武曲(利)<span class="hua">[生年科]</span><span class="hua">[大限科]</span> 七杀(旺) 天贵(庙) 天福(庙) 地空(庙) 天空(旺) 副截(庙)</td></tr><tr><td class="p">命宫</td><td class="g">甲戌</td><td class="n">疾厄</td><td>太阳(不)<span class="hua">[生年忌]</span><span class="hua">[大限忌]</span> 解神(庙) 天哭(平) 天使(陷)</td></tr><tr><td class="p">父母宫</td><td class="g">乙亥</td><td class="n">财帛</td><td>三台(平) 恩光(不) 天才(庙) 天巫 孤辰(陷)</td></tr></table></div>
+</div>
+<div class="col colB">
+<div class="colhead"><div class="who">LindaSong · 74–83 岁</div><div class="mt">丙午限 · 踏本命疾厄宫 · 大限四化 丙干（天同禄 / 天机权 / 文昌科 / 廉贞忌）</div></div>
+<div class="fig"><img src="img/B_07.webp" width="1875" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 7 大限 · 乙（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（74–83 岁，约 2080–2089）你的身体是你的地盘 —— 节奏放慢，日子反而被你握得更稳。</p>
+
+<h5>这十年的舞台：疾厄宫</h5>
+<p>大限命宫落在 <b>丙午（本命疾厄宫）</b>：<b>武曲（旺）+ 天府（旺）+ 禄存（庙）</b>，另带 天使、副旬 这类小星。这三颗全是「稳」的星：武曲（财星、刚毅之星）、天府（库房、管家之星）、禄存（守财之星）。疾厄宫坐命配这组，说明<b>这十年你最能决定的，是自己的作息与生活秩序</b>。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>武曲（财星，做事果断）在旺位：</b>你身上那股「不服老」的劲还在。武曲旺的人，年纪大了也还是喜欢把事办得利索。</li>
+<li><b>天府（库房、钱柜、大管家）在旺位：</b>天府最讲「存」—— 这十年你把家底、生活都收拾得妥当。天生就有把日子经营稳的本事。</li>
+<li><b>禄存（守财之星）在庙位：</b>禄存主「留得住」。这十年该你得的，留得下来；你也不容易被说动去乱花。</li>
+<li><b>天同化禄落到兄弟宫（乙巳，本命迁移宫）：</b>天同是福星，化禄＝<b>与同龄人、老朋友的来往给你快乐</b>，饭局与邀约都是养分。</li>
+<li><b>天机化权落到田宅宫（己酉，本命夫妻宫）：</b>天机是智多星，化权落在家的位置＝<b>家里怎么安排，你越来越有主意</b>，也愿意主动调整。</li>
+<li><b>文昌化科落到父母宫（丁未，本命财帛宫）：</b>文昌是文书之星，化科＝<b>账目、安排、嘱托都能清清楚楚</b>。把该写的写清楚最省心。</li>
+<li><b>廉贞化忌落到财帛宫（壬寅，本命田宅宫）：</b>廉贞化忌＝<b>家里、房子的事容易有反复牵挂</b>，别一个人把心事缠成结。</li>
+</ul>
+
+<h5>这十年的感情</h5>
+<p>大限夫妻宫在 <b>甲辰（本命交友宫）：破军（旺）+ 左辅（庙）+ 红鸾（庙）+ 天寿（庙）+ 月德</b>。破军坐夫妻宫其实是好事 —— <b>你们在晚年还有「更新」的能力</b>：改改家里样子、试试新过法。左辅（帮手星）与 <b>红鸾（喜星）</b> 庙旺，家里有喜事、有人帮衬；<b>天寿</b> 是稳，<b>月德</b> 是化解。</p>
+
+<h5>要注意什么</h5>
+<ul>
+<li>武曲天府旺在命：你会习惯「我来安排」。但有些事交出去，别人做得也够好，试着放手。</li>
+<li>廉贞化忌在财帛位置：和家里人谈钱、谈房子，尽量一次说清，别拖着。</li>
+<li>疾厄宫坐命：把规律当成最重要的养生。武曲旺的人容易硬撑，觉得累就早点停。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>你手里握着「稳」的牌 —— <b>按自己的节奏动</b>。每天过得像样，交代写清楚，想见的人约出来，这就是享福的十年。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 丙午（本命疾厄宫） ｜ <b>大限四化</b>（丙干）天同禄 天机权 文昌科 廉贞忌<br><b>落点</b> 天同化禄→乙巳 兄弟宫 ｜ 文昌化科→丁未 父母宫 ｜ 天机化权→己酉 田宅宫 ｜ 廉贞化忌→壬寅 财帛宫</div>
+<h4>大限命宫：丙午（疾厄宫）</h4>
+<p><b>武曲（旺）＋ 天府（旺）＋ 禄存（庙）＋ 天使（平）＋ 副旬（庙）</b>。</p>
+<p><b>三吉聚在疾厄宫，而且是武曲天府禄存——这是全盘底子最好的一格。</b> 走限踏进这里，意味着 <b>74–83 这十年她的身体与物质基础都相当稳</b>。武曲天府＝有实力、守得住；禄存＝有余。</p>
+<p>对比甲方同期的双忌叠宫，<b>这一限她是两人中更稳的那一个</b>。</p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td>天同化禄</td><td>大限兄弟宫（乙巳·本命迁移）</td><td>与天同生年权同宫 → <b>权禄在兄弟</b>：出门有福、有人陪</td></tr>
+<tr><td>天机化权</td><td>大限田宅宫（己酉·本命夫妻）</td><td>家里的事她说了算</td></tr>
+<tr><td>文昌化科</td><td>大限父母宫（丁未·本命财帛）</td><td>有名分、有文书上的体面</td></tr>
+<tr><td><b>廉贞化忌</b></td><td><b>大限财帛宫（壬寅·本命田宅）</b></td><td><b>★ 钱与家绑在一起</b>：房产／家用的支出是这一限的耗点，也主可能的纠纷</td></tr></table>
+<h4>大限夫妻宫：甲辰（本命交友宫）破军（旺）＋ 左辅（庙）＋ 红鸾（庙）＋ 天寿（庙）＋ 大耗</h4>
+<p>破军＋左辅＋红鸾＋天寿＝<b>晚年关系仍有活力、有热闹、有陪伴</b>。天寿庙＝共同生活还能长久。大耗＝<b>耗损感（心力／金钱）仍在</b>，但那是「有人可耗」的耗。</p>
+<h4>大限官禄宫：庚戌（本命兄弟宫）紫微（得）＋ 天相（得）＋ 右弼（庙）＋ 天喜（陷）＋ 寡宿（陷）</h4>
+<p>紫微天相＋右弼＝<b>在社会关系里仍有位置、被尊重</b>。天喜陷＋寡宿＝热闹里的那点孤。</p>
+<h4>大限福德宫：戊申（本命子女宫）贪狼（平）＋ 地空（庙）＋ 解神 ＋ 天德</h4>
+<p>贪狼平＋地空＝<b>欲望淡了，反而清爽</b>。解神天德＝能化解、能放下。<b>这十年她的心境是松弛的。</b></p>
+<h4>大限疾厄宫：癸丑（本命福德宫）空宫，铃星（得）＋ 蜚廉</h4>
+<p>空宫＝身体上「没有明确的大病信号」，但铃星在＝<b>容易紧张、睡不好</b>。<b>这十年她的健康重点在「放松」。</b></p>
+<h4>这十年的功课</h4>
+<p><b>她的关卡不在自己身上，在身边那个人。</b> 因为同期甲方的命宫是双忌叠宫（太阳忌）。<b>这十年她要做的是「照护者」与「稳定器」</b>——而她正好有这份底子（三吉聚命＋本命天梁药星）。</p>
+<p>唯一要留心的是 <b>廉贞化忌在财帛（本命田宅）</b>：家里的钱与房产上可能有纠纷或大额支出，<b>要提前把账目与分配说清楚</b>。</p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">迁移宫</td><td class="g">壬子</td><td class="n">父母</td><td>七杀(旺) 火星(陷) 天空(陷)</td></tr><tr><td class="p">疾厄宫</td><td class="g">癸丑</td><td class="n">福德</td><td>铃星(得) 蜚廉</td></tr><tr><td class="p">财帛宫</td><td class="g">壬寅</td><td class="n">田宅</td><td>廉贞(庙)<span class="hua">[大限忌]</span> 天官(平) 地劫(平) 孤辰(平) 阴煞 副截(陷)</td></tr><tr><td class="p">子女宫</td><td class="g">癸卯</td><td class="n">官禄</td><td>龙池(庙) 截空(平)</td></tr><tr><td class="p">夫妻宫</td><td class="g">甲辰</td><td class="n">交友</td><td>破军(旺) 左辅(庙) 红鸾(庙) 天寿(庙) 月德 天伤(平) 大耗(平)</td></tr><tr><td class="p">兄弟宫</td><td class="g">乙巳</td><td class="n">迁移</td><td>天同(庙)<span class="hua">[生年权]</span><span class="hua">[大限禄]</span> 天马(平) 三台(平) 封诰 天巫 陀罗(陷) 天虚(旺)</td></tr><tr><td class="p">命宫</td><td class="g">丙午</td><td class="n">疾厄</td><td>武曲(旺) 天府(旺) 禄存(庙) 天使(平) 副旬(庙)</td></tr><tr><td class="p">父母宫</td><td class="g">丁未</td><td class="n">财帛</td><td>太阳(得) 太阴(不)<span class="hua">[生年禄]</span> 文昌(利)<span class="hua">[大限科]</span> 文曲(旺) 恩光(旺) 天贵(旺) 华盖(陷) 擎羊(庙) 旬空(陷) 天哭(平)</td></tr><tr><td class="p">福德宫</td><td class="g">戊申</td><td class="n">子女</td><td>贪狼(平) 解神(不) 天德(平) 地空(庙)</td></tr><tr><td class="p">田宅宫</td><td class="g">己酉</td><td class="n">夫妻</td><td>天机(旺)<span class="hua">[生年科]</span><span class="hua">[大限权]</span> 巨门(庙)<span class="hua">[生年忌]</span> 天钺(庙) 八座(庙) 台辅 天刑(庙)</td></tr><tr><td class="p">官禄宫</td><td class="g">庚戌</td><td class="n">兄弟</td><td>紫微(得) 天相(得) 右弼(庙) 天喜(陷) 天才(陷) 天月 寡宿(陷)</td></tr><tr><td class="p">交友宫</td><td class="g">辛亥</td><td class="n">命宫</td><td>天梁(陷) 天魁(旺) 凤阁(旺) 天福(庙) 年解(得)</td></tr></table></div>
+</div>
+</div>
+<div class="grid2"><div class="jointblock"><div class="jt">两人合论 · 第 7 大限</div>
+<p class="lead">这一限是两人一生中 <b>「一强一弱」对比最鲜明</b> 的十年。</p>
+<p class="formula" style="font-size:1.05em;border-left-color:#c9743a">
+甲 76–85：大限命宫 <b>太阳双忌叠宫</b>（全局最需布防）<br>
+乙 74–83：大限命宫 <b>武曲天府禄存三吉聚</b>（全局底子最好）</p>
+<p><b>这不是坏消息——这是这段关系最后一次「互相成全」的机会。</b></p>
+<ul>
+<li><b>她：</b> 命宫三吉聚＋本命天梁药星 ＝ <b>天生就是能照护人的那个人</b>。这十年她的角色是稳定器。</li>
+<li><b>他：</b> 太阳双忌 ＝ <b>必须交出主导权</b>。这一限他学不会「被照顾」，双忌会非常难受。</li>
+</ul>
+<p>回看两人一路的轨迹，会发现一个很动人的结构：</p>
+<p><b>前一限（56–65 / 54–63）：</b> 他的福德宫落生年忌（内心耗损），她的福德宫三吉聚（内心富足）→ <b>她是他情绪的补给站</b>。<br>
+<b>这一限（76–85 / 74–83）：</b> 他的命宫双忌（身心关卡），她的命宫三吉聚 → <b>她再当一次稳定器</b>。</p>
+<p><b>两次都是她给、他接。</b> 这就是这段关系最核心的业力结构（详见书末《业力合盘》第三节「天梁双线」）。</p>
+<p><b>具体建议：</b><br>
+· <b>甲：</b>这十年必须主动交出决定权。从「今天吃什么」到「钱怎么放」，都交给对方或子女。太阳双忌的人越抓越耗。<br>
+· <b>乙：</b>照护要设边界。天梁落陷的人最容易「我全接下来」，然后身体先垮。三吉聚给了她本钱，但不是无限的。<br>
+· <b>双方：</b>这十年要把「财务与照护安排」写成纸面文件（呼应她大限财帛的廉贞化忌与田宅重叠）。<b>把话说到纸上，是这一限最实在的爱。</b></p>
+</div></div>
+</div>
+<div class="chapter" id="ch8">
+<div class="chhead"><div class="k">CHAPTER 8</div><h2>第 8 大限</h2><div class="s">甲 86–95 岁 ／ 乙 84–93 岁　·　「归于平淡」</div></div>
+<div class="grid2">
+<div class="col colA">
+<div class="colhead"><div class="who">EscoffierZhou · 86–95 岁</div><div class="mt">乙亥限 · 踏本命财帛宫 · 大限四化 乙干（天机禄 / 天梁权 / 紫微科 / 太阴忌）</div></div>
+<div class="fig"><img src="img/A_08.webp" width="1786" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 8 大限 · 甲（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（86–95 岁，约 2089–2098）东西越少，心越宽 —— 你终于可以只留真正重要的几样。</p>
+
+<h5>这十年的舞台：财帛宫</h5>
+<p>大限命宫落在 <b>乙亥（本命财帛宫）</b>：<b>三台 + 恩光 + 天才（庙）+ 天巫 + 孤辰（陷）</b> —— 这一格<b>没有主星</b>。财帛宫坐命而没有主星，意思是<b>这十年「值多少」不再靠外在数目衡量</b>。空宫借对宫己巳（本命福德宫：廉贞、贪狼、天德）—— 方向在「心里舒服」。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>三台 + 恩光（贵气、被敬重的小星）：</b>这两颗主「受人尊重」。这阶段你自带一种被敬着的气场，晚辈、邻居、老友都愿意听你说话。</li>
+<li><b>天才（庙）：</b>天才主「聪明、手巧」。哪怕年纪大了，你脑子依然活，学东西、琢磨事都不吃亏。</li>
+<li><b>天巫：</b>天巫主「通透、看得开」，也跟传统、老手艺、老道理有缘。这十年你讲出来的道理，别人会记住。</li>
+<li><b>孤辰（陷）同宫：</b>孤单的感觉会来，但不是关系出了问题。想找人就主动打个电话。</li>
+<li><b>天机化禄落到父母宫（丙子，本命子女宫）：</b>天机是智多星，化禄落在晚辈格＝<b>跟孩子、晚辈的交流是福气来源</b>。有人陪你说话，就是禄。</li>
+<li><b>天梁化权落到子女宫（壬申，本命交友宫）：</b>天梁是荫星、长辈星，化权落在你身边的人际格＝<b>你在圈子里是被请教、被倚重的那位</b>。这个位置的权，是温和的权。</li>
+<li><b>太阴化忌落到交友宫（戊辰，本命父母宫）：</b>太阴是静、是藏，化忌＝<b>心里的话容易存着不说</b>，尤其关于家和旧事。说出来会轻。</li>
+<li><b>紫微化科落到福德宫（丁丑，本命夫妻宫）：</b>紫微是帝星，化科落在心里那一格＝<b>你会越来越有「我是个值得被尊重的人」的笃定</b>。这份稳，比什么都值钱。</li>
+</ul>
+
+<h5>这十年的感情</h5>
+<p>大限夫妻宫在 <b>癸酉（本命迁移宫）：武曲（利）+ 七杀（旺）+ 天贵（庙）+ 天福（庙）+ 地空 + 天空</b>。武曲与七杀是「硬」星，坐夫妻宫讲的是<b>你们的关系靠「一起扛过事」建立</b>，看眼神就懂。天贵、天福在庙位带来晚年福气；地空、天空则是「不执着」，不用每件事都算明白。</p>
+
+<h5>要注意什么</h5>
+<ul>
+<li>孤辰落陷在命：孤单来了不要扛着。主动联系一个人，比等别人想起你更有效。</li>
+<li>太阴化忌在交友位置：家里和旧事上的心结，说给一个愿意听的人听。</li>
+<li>空宫坐命：别让「算了吧」成为唯一的回答。想做的事，就挑一件小的去做。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>把身边的东西收一收，把心里的人点一遍名字，把还说得动的话说出口。你一生的重量早不在账本上了。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 乙亥（本命财帛宫） ｜ <b>大限四化</b>（乙干）天机禄 天梁权 紫微科 太阴忌<br><b>落点</b> 天梁化权→壬申 子女宫 ｜ 天机化禄→丙子 父母宫 ｜ 紫微化科→丁丑 福德宫 ｜ 太阴化忌→戊辰 交友宫</div>
+<h4>大限命宫：乙亥（财帛宫）空宫</h4>
+<p><b>三台（平）＋ 恩光（不）＋ 天才（庙）＋ 天巫 ＋ 孤辰（陷）</b>，无主星，借对宫 <b>己巳 廉贞（陷）★生年禄 ＋ 贪狼（陷）</b>。</p>
+<p>空宫走限＝<b>「没有剧本的晚年」</b>。借来的廉贞贪狼双陷，但 <b>廉贞带着生年禄</b>——这是「不富，但也不缺」的配置。三台、恩光＝仍有人记得他、给他体面；天才庙＋天巫＝<b>脑子与灵性都还在</b>；孤辰陷＝<b>喜欢一个人待着</b>。</p>
+<p><b>这一限的实感是「够用就好」。</b> 财帛宫空宫的人走到晚年，最忌的反而是一直算钱。</p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td>天机化禄</td><td>大限父母宫（丙子·本命子女）</td><td>脑子好用、能自娱、有兴趣可寄托</td></tr>
+<tr><td>天梁化权</td><td>大限子女宫（壬申·本命交友）</td><td>在晚辈／朋友圈里仍有威望</td></tr>
+<tr><td>紫微化科</td><td>大限福德宫（丁丑·本命夫妻）</td><td><b>紫微化科入福德＝内心有尊严、有体面</b></td></tr>
+<tr><td>太阴化忌</td><td>大限交友宫（戊辰·本命父母）</td><td>与母系／女性长辈这条线有缺憾或牵挂</td></tr></table>
+<h4>大限夫妻宫：癸酉（本命迁移宫）武曲（利）★生年科 ＋ 七杀（旺）＋ 天贵 ＋ 天福 ＋ 地空 ＋ 天空</h4>
+<p>夫妻宫落迁移宫＋武曲科七杀＝<b>「伴侣就是一起往外走的人」</b>，晚年仍会一起动、一起出门。地空天空＝<b>聚散有时</b>，这需要提前有心理准备。</p>
+<h4>大限官禄宫：丁卯（本命命宫）天府（得）＋ 擎羊（陷）＋ 天寿（陷）＋ 大耗</h4>
+<p>官禄宫落本命命宫＝「一辈子做的事，最后回到自己身上」。天府库星＝有守成、有积累；擎羊陷＋大耗＝<b>仍有一点不服气与耗损</b>。</p>
+<h4>大限福德宫：丁丑（本命夫妻宫）紫微（庙）★大限化科 ＋ 破军（旺）★生年权 ＋ 天魁 ＋ 陀罗 ＋ 地劫</h4>
+<p><b>紫微化科在福德，是他晚年最珍贵的东西：尊严。</b> 破军权仍在＝心里还有一口气、还想做点什么；陀罗＋地劫＝但做不动了，也放下了。<b>这是「英雄迟暮但体面」的一格。</b></p>
+<h4>这十年的功课</h4>
+<p><b>「放下账本」。</b> 财帛空宫＋孤辰＝这十年的功课是接受「够了」。</p>
+<p>而天梁化权在子女宫、紫微化科在福德＝<b>他晚年最珍贵的不是钱，是「被晚辈尊重」与「自己心里有尊严」</b>。这两样他都还有。</p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">父母宫</td><td class="g">丙子</td><td class="n">子女</td><td>天机(庙)<span class="hua">[大限禄]</span> 龙池(旺) 铃星(陷) 天刑(平)</td></tr><tr><td class="p">福德宫</td><td class="g">丁丑</td><td class="n">夫妻</td><td>紫微(庙)<span class="hua">[大限科]</span> 破军(旺)<span class="hua">[生年权]</span> 天魁(旺) 天喜(陷) 月德 地劫(陷) 陀罗(庙)</td></tr><tr><td class="p">田宅宫</td><td class="g">丙寅</td><td class="n">兄弟</td><td>禄存(庙) 天马(旺) 凤阁(庙) 年解(庙) 天月 天虚(旺)</td></tr><tr><td class="p">官禄宫</td><td class="g">丁卯</td><td class="n">命宫</td><td>天府(得) 八座(平) 天寿(陷) 擎羊(陷) 大耗(不)</td></tr><tr><td class="p">交友宫</td><td class="g">戊辰</td><td class="n">父母</td><td>太阴(陷)<span class="hua">[大限忌]</span> 封诰 华盖(庙) 火星(陷) 蜚廉</td></tr><tr><td class="p">迁移宫</td><td class="g">己巳</td><td class="n">福德</td><td>廉贞(陷)<span class="hua">[生年禄]</span> 贪狼(陷) 天德(旺)</td></tr><tr><td class="p">疾厄宫</td><td class="g">庚午</td><td class="n">田宅</td><td>巨门(旺) 文曲(陷) 旬空(庙)</td></tr><tr><td class="p">财帛宫</td><td class="g">辛未</td><td class="n">官禄</td><td>天相(得) 左辅(庙) 右弼(庙) 天钺(旺) 红鸾(陷) 天官(庙) 寡宿(不) 副旬(陷)</td></tr><tr><td class="p">子女宫</td><td class="g">壬申</td><td class="n">交友</td><td>天同(旺) 天梁(陷)<span class="hua">[大限权]</span> 文昌(得) 台辅 截空(庙) 阴煞 天伤(平)</td></tr><tr><td class="p">夫妻宫</td><td class="g">癸酉</td><td class="n">迁移</td><td>武曲(利)<span class="hua">[生年科]</span> 七杀(旺) 天贵(庙) 天福(庙) 地空(庙) 天空(旺) 副截(庙)</td></tr><tr><td class="p">兄弟宫</td><td class="g">甲戌</td><td class="n">疾厄</td><td>太阳(不)<span class="hua">[生年忌]</span> 解神(庙) 天哭(平) 天使(陷)</td></tr><tr><td class="p">命宫</td><td class="g">乙亥</td><td class="n">财帛</td><td>三台(平) 恩光(不) 天才(庙) 天巫 孤辰(陷)</td></tr></table></div>
+</div>
+<div class="col colB">
+<div class="colhead"><div class="who">LindaSong · 84–93 岁</div><div class="mt">丁未限 · 踏本命财帛宫 · 大限四化 丁干（太阴禄 / 天同权 / 天机科 / 巨门忌）</div></div>
+<div class="fig"><img src="img/B_08.webp" width="1875" height="2400" loading="lazy" decoding="async" alt="紫微盘"><div class="cap">第 8 大限 · 乙（点击放大）</div></div>
+<div class="plain">
+<p class="poneline"><b>一句话：</b>这十年（84–93 岁，约 2090–2099）你身上还有太阳 —— 慢一点没关系，光一直在。</p>
+
+<h5>这十年的舞台：财帛宫</h5>
+<p>大限命宫落在 <b>丁未（本命财帛宫）</b>：<b>太阳（得）+ 太阴（不）+ 文昌（利）+ 文曲（旺）+ 恩光（旺）+ 天贵（旺）+ 华盖（陷）+ 擎羊（庙）</b>。这一格很热闹 —— <b>太阳与太阴（日月双星）同时坐在这一格</b>，再配文昌、文曲（才艺星）。财帛宫坐命配日月，意思是<b>这十年既有外面（太阳）也有里面（太阴）</b>：白天见人，晚上静养。</p>
+
+<h5>会发生什么</h5>
+<ul>
+<li><b>太阳（光、热度、付出之星）在得位：</b>你身上仍有光。太阳得位的人到老都容易被看见、被需要，也仍然愿意对人好。</li>
+<li><b>太阴（情感、温度、静养之星）在不位：</b>太阴力量弱些，说明<b>「安静、往内」需要你刻意安排</b>，比如留出独处和不那么热闹的日子。</li>
+<li><b>文昌 + 文曲在利旺位：</b>这是极好的一笔 —— <b>你依然能读、能写、能欣赏</b>。写字、听戏、记旧事都是滋养。</li>
+<li><b>恩光 + 天贵在旺位：</b>受人敬重、有人照顾，出门办事有人给方便。</li>
+<li><b>擎羊（庙）同宫：</b>擎羊是「刀锋之星」，在庙位反而有力 —— 你还有脾气、还有底线，不服气的地方会说。这是好事，别把自己活成没意见的人。</li>
+<li><b>太阴化禄落到命宫（丁未，本命财帛宫）：</b>化禄落命＝<b>这十年整体「有得享、有人给」</b>，尤其从家里人、亲近的人那儿。</li>
+<li><b>天同化权落到夫妻宫（乙巳，本命迁移宫）：</b>天同是福星，化权＝<b>你会主动安排自己的舒适</b>：想出门就安排、想休息就休息。这份主动，是这十年最有用的能力。</li>
+<li><b>天机化科 + 巨门化忌一起落到福德宫（己酉，本命夫妻宫）：</b>天机化科＝<b>脑子清楚、道理讲得明白</b>；巨门化忌＝<b>话到嘴边容易收着，或一开口多说两句</b>。用最平的方式讲出来就好。</li>
+</ul>
+
+<h5>这十年的感情</h5>
+<p>大限夫妻宫在 <b>乙巳（本命迁移宫）：天同（庙）+ 天马（平）+ 三台 + 天巫 + 陀罗（陷）+ 天虚</b>。天同（福星，主安逸）在庙位坐夫妻宫 —— <b>你们的日子是「安安稳稳、有吃有喝、说说话」的样子</b>，需要的是有人在场。天马说明仍会走动；陀罗落陷是慢，正好。天虚提醒：偶尔觉得空，就找点事一起做。</p>
+
+<h5>要注意什么</h5>
+<ul>
+<li>太阴在不位：别让自己一直待在热闹里。安静的时间不是浪费，是你需要的补药。</li>
+<li>巨门化忌在福德：话别憋、也别一急就说重。慢一点说，效果更好。</li>
+<li>擎羊在庙：有脾气是好事，把它用在「说明白」上，不要用在「不说了」上。</li>
+</ul>
+<p class="padvice"><b>猫猫建议：</b>不必赶进度了。白天好好见人，晚上好好休息。把还能做的事做了，把想说的话说了，就是圆满。</p>
+</div>
+<div class="pro"><div class="dstrip"><b>大限命宫</b> 丁未（本命财帛宫） ｜ <b>大限四化</b>（丁干）太阴禄 天同权 天机科 巨门忌<br><b>落点</b> 天同化权→乙巳 夫妻宫 ｜ 太阴化禄→丁未 命宫 ｜ 天机化科→己酉 福德宫 ｜ 巨门化忌→己酉 福德宫</div>
+<h4>大限命宫：丁未（财帛宫）</h4>
+<p><b>太阳（得）＋ 太阴（不）★生年禄 ＋ ★大限禄 ＋ 文昌（利）＋ 文曲（旺）＋ 恩光（旺）＋ 天贵（旺）＋ 华盖（陷）＋ 擎羊（庙）＋ 旬空（陷）＋ 天哭（平）</b>。</p>
+<p><b>太阴生年禄＋大限禄「双禄叠命」</b>，再加日月并明、昌曲、恩光天贵——<b>这是她全盘「最有福气」的一限</b>。双禄在命＝晚年不缺、有福、有人供养；恩光天贵＝有名分、有体面；昌曲＝心有所寄（书、艺、文）。</p>
+<p>杂音是：华盖陷＋旬空＋天哭＋擎羊庙——<b>福中带一点空落与孤高</b>，仍会有感伤的时刻。但底盘极好。</p>
+<h4>大限四化落点</h4>
+<table class="mini"><tr><th>四化</th><th>落宫</th><th>真实含义</th></tr>
+<tr><td><b>太阴化禄</b></td><td><b>大限命宫（丁未）</b></td><td><b>★ 双禄叠命</b>：这一限最大的福气所在</td></tr>
+<tr><td>天同化权</td><td>大限夫妻宫（乙巳·本命迁移）</td><td>与天同生年权同宫 → <b>双权在夫妻</b>：关系里她说了算，尚能主事</td></tr>
+<tr><td>天机化科</td><td>大限福德宫（己酉·本命夫妻）</td><td>与天机生年科同宫 → <b>双科在福德</b>：心境清明、想得开</td></tr>
+<tr><td><b>巨门化忌</b></td><td><b>大限福德宫（己酉·本命夫妻）</b></td><td><b>★ 与巨门生年忌同宫 → 双忌在福德</b>：心里仍有「没说出口的话」；与伴侣／最亲的人之间，仍有解不开的一两句</td></tr></table>
+<h4>大限夫妻宫：乙巳（本命迁移宫 · 身宫）天同（庙）★生年权 ＋ ★大限权 ＋ 天马 ＋ 三台 ＋ 封诰 ＋ 天巫 ＋ 陀罗（陷）</h4>
+<p><b>双权叠夫妻宫＋落在身宫</b>——这十年关系里她是主事的那个。<b>天同庙＝有福、安稳。</b> 陀罗陷＝行动慢，节奏缓下来了。</p>
+<p>这个配置说明：<b>晚年是她照顾他、也是她决定节奏</b>。与甲方（太阳双忌、必须交出主导权）恰好互补。</p>
+<h4>大限福德宫：己酉（本命夫妻宫）天机（旺）双科 ＋ 巨门（庙）双忌 ＋ 天钺 ＋ 八座 ＋ 天刑</h4>
+<p><b>科忌双叠在福德，且落在本命夫妻宫</b>——这是她一生课题的「收尾站」。天机双科＝想得开、能自解；巨门双忌＝<b>那几句没说出口的话，一辈子都还在</b>。</p>
+<p><b>这一格是这本书最后一句话的由来：把话说出口，别等到这个年纪。</b></p>
+<h4>大限财帛宫：癸卯（本命官禄宫）空宫</h4>
+<p>钱上不再有大进大出，空宫＝「只要够用就没有问题」。<b>这十年的理财只需要一件事：提前把账目交代清楚。</b></p>
+<h4>这十年的功课</h4>
+<p>双禄叠命是福气，双忌在福德是心事。<b>她这一生「给」得太多、「说」得太少</b>。84 岁之后，如果还能把那句最想说的话说出来，这一限就圆满了。</p>
+<table class="mini twelve"><tr><th>宫</th><th>干支</th><th>本命宫</th><th>星曜（含四化标记）</th></tr><tr><td class="p">交友宫</td><td class="g">壬子</td><td class="n">父母</td><td>七杀(旺) 火星(陷) 天空(陷)</td></tr><tr><td class="p">迁移宫</td><td class="g">癸丑</td><td class="n">福德</td><td>铃星(得) 蜚廉</td></tr><tr><td class="p">疾厄宫</td><td class="g">壬寅</td><td class="n">田宅</td><td>廉贞(庙) 天官(平) 地劫(平) 孤辰(平) 阴煞 副截(陷)</td></tr><tr><td class="p">财帛宫</td><td class="g">癸卯</td><td class="n">官禄</td><td>龙池(庙) 截空(平)</td></tr><tr><td class="p">子女宫</td><td class="g">甲辰</td><td class="n">交友</td><td>破军(旺) 左辅(庙) 红鸾(庙) 天寿(庙) 月德 天伤(平) 大耗(平)</td></tr><tr><td class="p">夫妻宫</td><td class="g">乙巳</td><td class="n">迁移</td><td>天同(庙)<span class="hua">[生年权]</span><span class="hua">[大限权]</span> 天马(平) 三台(平) 封诰 天巫 陀罗(陷) 天虚(旺)</td></tr><tr><td class="p">兄弟宫</td><td class="g">丙午</td><td class="n">疾厄</td><td>武曲(旺) 天府(旺) 禄存(庙) 天使(平) 副旬(庙)</td></tr><tr><td class="p">命宫</td><td class="g">丁未</td><td class="n">财帛</td><td>太阳(得) 太阴(不)<span class="hua">[生年禄]</span><span class="hua">[大限禄]</span> 文昌(利) 文曲(旺) 恩光(旺) 天贵(旺) 华盖(陷) 擎羊(庙) 旬空(陷) 天哭(平)</td></tr><tr><td class="p">父母宫</td><td class="g">戊申</td><td class="n">子女</td><td>贪狼(平) 解神(不) 天德(平) 地空(庙)</td></tr><tr><td class="p">福德宫</td><td class="g">己酉</td><td class="n">夫妻</td><td>天机(旺)<span class="hua">[生年科]</span><span class="hua">[大限科]</span> 巨门(庙)<span class="hua">[生年忌]</span><span class="hua">[大限忌]</span> 天钺(庙) 八座(庙) 台辅 天刑(庙)</td></tr><tr><td class="p">田宅宫</td><td class="g">庚戌</td><td class="n">兄弟</td><td>紫微(得) 天相(得) 右弼(庙) 天喜(陷) 天才(陷) 天月 寡宿(陷)</td></tr><tr><td class="p">官禄宫</td><td class="g">辛亥</td><td class="n">命宫</td><td>天梁(陷) 天魁(旺) 凤阁(旺) 天福(庙) 年解(得)</td></tr></table></div>
+</div>
+</div>
+<div class="grid2"><div class="jointblock"><div class="jt">两人合论 · 第 8 大限</div>
+<p class="lead">两人的最后一限，是这一生业力结构的 <b>收束与和解</b>。</p>
+<p class="formula" style="font-size:1.05em">
+甲 86–95：大限命宫 <b>乙亥 · 空宫</b>（借廉贞生年禄）—— 够用就好<br>
+乙 84–93：大限命宫 <b>丁未 · 太阴双禄叠命</b>—— 福气最厚</p>
+<p>有意思的是：<b>两个人这一限都走「本命财帛宫」</b>（甲本命财帛乙亥／乙本命财帛丁未）—— 又同步了。</p>
+<p>而两人的 <b>福德宫都各带一层忌</b>：<br>
+· 甲的福德（丁丑）＝紫微化科 ＋ 破军生年权 ＋ 地劫 ＋ 陀罗 —— 有尊严，但心里有耗；<br>
+· 乙的福德（己酉）＝天机双科 ＋ <b>巨门双忌</b> —— 想得开，但那句话没说。</p>
+<p><b>这就是这段关系的最终形态：两个都不缺、都能安顿自己、但都还留着一句没说的话。</b></p>
+<p><b>建议：</b><br>
+· <b>甲：</b>把「我这一生扛下来了」说出来，但要加上「谢谢你」。破军权＋紫微科在福德，他要的始终是「被承认」。<br>
+· <b>乙：</b>把「我其实很累」说出来。天梁落陷一辈子照顾人，巨门双忌在福德＝所有委屈都留在心里。<b>这句话说出口，双忌就解了。</b><br>
+· <b>双方：</b>这一限不是要「过得更好」，而是要「说得更清楚」。两个人的命宫都足够安稳，缺的只是那几句话。</p>
+</div></div>
+</div>
+
+<div class="bigsec" id="chj">
+<h2 class="chap" id="joint">业力合盘</h2>
+<p class="chapsub">两张盘放在一起会看到什么 —— 现为情侣 · 基准年 2026</p>
+
+<div class="note-box">
+<b>阅读说明：</b>这一章不是星座配对，也不是「你们很配／不配」的结论。它做的是另一件事：<b>把两张盘叠在一起，看它们互相咬合在哪些位置。</b>每一条都标出来源（哪个宫、哪颗星、哪一化），你可以自己回去核对。请按顺序读：<b>第一到第二节是「为什么会被吸引」，第三到第八节是「日常会卡在哪」，第九到第十一节是「时间怎么走」，第十二到第十三节是「怎么办」。</b>
+</div>
+
+<p class="lead">先说一句最要紧的：这两张盘的关系，<b>不是「互补型」，也不是「相似型」，而是「互为空位型」</b>。这个类型很少见，也很难得，但它有一个副作用 —— 你们会一直觉得「对方身上有一块我填不满的地方」，而那块地方，恰恰是你们最初被吸引的原因。</p>
+
+<h3 class="sect">一 · 你们为什么会被对方吸引 —— 机制层</h3>
+
+<p class="poneline"><b>一句话：</b>因为你们在对方盘上，都落在了一个「空着的房间」里 —— 而人天生会想把自己放进一个空房间。</p>
+
+<p>先把两个人的基本盘摆出来（这是全章的地基，后面所有推论都从这里长出来）：</p>
+
+<table class="mini">
+<tr><th></th><th>甲 · EscoffierZhou</th><th>乙 · LindaSong</th></tr>
+<tr><td><b>出生</b></td><td>2004.05.23 04:17　成都　寅时</td><td>2007.03.15 05:03　临沂　卯时</td></tr>
+<tr><td><b>局 / 阴阳</b></td><td>火六局　阳男</td><td>金四局　阴女</td></tr>
+<tr><td><b>命宫</b></td><td><b>丁卯</b>（天府得 · 八座 · 天寿 · 擎羊陷 · 大耗）</td><td><b>辛亥</b>（天梁陷 · 天魁旺 · 凤阁旺 · 天福庙 · 年解）</td></tr>
+<tr><td><b>身宫</b></td><td><b>辛未</b>（官禄宫 · 天相 · 左辅 · 右弼 · 天钺 · 红鸾）</td><td><b>乙巳</b>（迁移宫 · 天同庙化权 · 天马 · 三台 · 天巫 · 陀罗陷）</td></tr>
+<tr><td><b>命主 / 身主</b></td><td>命主 文曲　身主 <b>天梁</b></td><td>命主 巨门　身主 天机</td></tr>
+</table>
+
+<p>现在做第一件最关键的事：<b>把甲的命宫，放到乙的盘上去看它落在哪一宫。</b></p>
+
+<p class="formula">甲的命宫（丁卯）⟶ 落在乙的<b>官禄宫</b>（癸卯 · 空宫 · 只有龙池、截空）<br>
+乙的命宫（辛亥）⟶ 落在甲的<b>财帛宫</b>（乙亥 · 空宫 · 只有三台、恩光、天才、天巫、孤辰）</p>
+
+<p>两个都是<b>空宫</b> —— 没有主星坐镇。这在斗数里叫「无主星」，意思是这个宫位的主题<b>没有既定的答案，要靠对宫借星、要靠后天自己填</b>。</p>
+
+<p>这件事翻译成人话是这样的：</p>
+
+<p><b>对甲来说</b>，乙这个人的「我是谁」，落在他的官禄宫 —— 也就是他的<b>事业、社会身份、对外的那张脸</b>。这意味着：他遇到乙的时候，第一反应不是「这个人好可爱」，而是<b>「这个人让我觉得自己可以更像个样子」</b>。乙在他心里，天然带着一种「向上」的、跟「我要成为什么样的人」绑在一起的分量。而且这个宫是空的 —— 空宫的意思是，<b>他并没有一个现成的模板去套乙，他得自己一点点想、一点点填。</b>所以他会在很长一段时间里，觉得「我好像还没完全搞懂她」，但又不肯放手。</p>
+
+<p><b>对乙来说</b>，甲这个人的「我是谁」，落在她的财帛宫 —— 也就是她的<b>钱、资源、日常的实在感、值不值得</b>。这意味着：她遇到甲的时候，第一反应是<b>「这个人靠得住吗？他能不能给我一个实在的东西？」</b>。她不是先被浪漫打动，她是先被「稳」打动的。同样，这个宫也是空的 —— 所以她心里那杆秤，<b>一直在称，一直没称出一个准数</b>。她会反复确认：他到底给不给我？他给的是不是我要的？</p>
+
+<div class="note-box2">
+<b>这就是第一层吸引力的真相：</b>你们不是被对方的「满」吸引，而是被对方的「空」吸引。<br><br>
+甲看到乙，看到的是一个<b>还没被定义的可能性</b>（官禄空宫）；<br>
+乙看到甲，看到的是一个<b>还没被兑现的承诺</b>（财帛空宫）。<br><br>
+两个人都以为自己在对方身上看到了「未来」，其实看到的是<b>自己心里那块还没填上的地方</b>。这不是错觉，也不是骗局 —— 这是所有深度关系最开始的样子。只是要提醒一句：<b>空宫是要靠人自己填的，它不会自动长出来。</b>
+</div>
+
+<p>再看第二层，这一层更隐蔽，也更牢固：<b>天梁双线。</b></p>
+
+<p class="formula">甲的身主 = <b>天梁</b>　＝　乙的命宫主星（辛亥 · 天梁陷）<br>
+而天梁同时也在甲的<b>交友宫</b>（壬申 · 天同旺 · 天梁陷 · 文昌得 · 台辅 · 截空 · 阴煞 · 天伤）</p>
+
+<p>「身主」在斗数里代表一个人<b>后半生的依靠、身体的归处、真正让他安心的那个东西</b>。甲的身主是天梁 —— 也就是说，甲这个人骨子里真正信的东西，是「道义、责任、我该扛的事、我不能对不起的人」。</p>
+
+<p>而天梁，正好是乙的<b>命宫主星</b>。乙的命宫是辛亥，天梁坐守（虽然是陷位，但主星就是主星）。</p>
+
+<p>这条线意味着什么？<b>意味着甲骨子里最信的那套东西，正好就是乙这个人的本质。</b>这不是「兴趣相投」，这是<b>价值底座的重合</b>。所以甲会觉得：跟她在一起，我不需要解释我为什么这么做，她懂。而乙会觉得：这个人身上有一种「老派的正」，让我踏实。</p>
+
+<p>但天梁还有第二个落点 —— 它在甲的<b>交友宫</b>。这一条要特别小心：<b>甲会把乙当成「自己人里的自己人」，但那个「自己人」的框，是「朋友、同伴、可以托付的战友」，不是「需要我小心呵护的恋人」。</b>天梁在交友宫的人，对朋友极好、极讲义气，但表达方式是「我替你做、我帮你扛」，而不是「我告诉你我想要你」。</p>
+
+<p>于是就有了这段关系最核心的一个错位：<b>乙要的是「被爱」，甲给的是「被照顾」。</b>这两件事在甲的世界里几乎是同一件事，但在乙的世界里差得很远 —— 被照顾是「你对我好」，被爱是「你想要我」。乙的夫妻宫是己酉（天机旺化科 · 巨门庙化忌 · 天钺 · 八座 · 台辅 · 天刑），巨门化忌坐夫妻宫的人，<b>最怕的就是「你对我好，但你不说」</b>。因为不说，她就要猜；一猜，就往坏处猜；一往坏处猜，巨门的「口」就要开。</p>
+
+<p class="padvice"><b>猫猫建议：</b>甲要练一句非常具体的话 —— 不是「我对你还不够好吗」，而是<b>「我今天特别想跟你待着」</b>。前者是账本，后者是心意。乙的巨门忌，怕的从来不是「你做得少」，怕的是「你不说」。</p>
+
+<h3 class="sect">二 · 关系骨架的三条结构线</h3>
+
+<p>把上面那些零散的互涉收拢，这段关系其实只有<b>三条骨架</b>。记住这三条，后面所有的摩擦都能对上号。</p>
+
+<h4>结构线一：命宫互落空宫 —— 互相是对方「待填写」的位置</h4>
+
+<p>这一条第一节已经讲透了，这里只补一个更狠的观察：<b>两个空宫，一个在官禄，一个在财帛，都是「社会面」的宫位，不是「感情面」的宫位。</b></p>
+
+<p>这句话的意思是：<b>你们对彼此的期待，从一开始就带着很强的「现实性」。</b>甲希望乙让他「更像样」，乙希望甲给她「实在的」。你们很少纯粹地谈「我今天心情不好」，你们更常谈「我们以后怎么办」。这不是坏事 —— 这说明这段关系是奔着「过日子」去的，不是玩票。但它也意味着：<b>当现实层面卡住的时候（工作、钱、住处、家里），你们的感情就会跟着一起卡。</b></p>
+
+<p>所以有一条很实用的提醒：<b>不要在最焦虑的时候谈感情。</b>你们的盘决定了，焦虑会直接污染感情，因为你们把感情放在了「现实」这个格子里。焦虑的时候先解决那件具体的事 —— 钱怎么算、工作怎么定、住哪儿 —— 事情一落地，感情自己就回来了。</p>
+
+<h4>结构线二：夫妻宫与「福德 / 迁移」的交叉错位</h4>
+
+<p class="formula">甲的夫妻宫（丁丑 · 紫微庙 · 破军旺化权 · 天魁 · 天喜 · 月德 · 地劫 · 陀罗）<br>
+　　＝ 乙的<b>福德宫</b>（癸丑 · 铃星得 · 蜚廉 · 空宫）<br><br>
+乙的夫妻宫（己酉 · 天机旺化科 · 巨门庙化忌 · 天钺 · 八座 · 台辅 · 天刑）<br>
+　　＝ 甲的<b>迁移宫</b>（癸酉 · 武曲利化科 · 七杀旺 · 天贵 · 天福 · 地空 · 天空 · 副截）</p>
+
+<p>这一条是整章里最值得反复看的一条。它的意思是：</p>
+
+<p><b>甲心里「伴侣」这个位置，装的是乙的「内心世界」。</b>甲夫妻宫是紫微破军化权 —— 他要的是一个「有主见、能扛事、气场压得住」的伴侣。而这块地方，在乙的盘上是福德宫，也就是乙的<b>精神世界、她的快乐、她一个人待着的时候是什么样</b>。乙的福德宫是癸丑，空宫，只有铃星和蜚廉。</p>
+
+<p>翻译一下：<b>甲以为他爱的是乙的「强」，其实他爱的是乙的「内里」—— 而乙的内里，是空的、是安静的、是有点闷的、是不太外露的。</b>所以甲常常会有一种困惑：「她在外面挺能说的，怎么一到我这儿就不说了？」因为乙的福德宫本来就是空的 —— 她的内心世界不需要观众，她也不需要把里面翻出来给人看。</p>
+
+<p><b>反过来，乙心里「伴侣」这个位置，装的是甲的「外面」。</b>乙夫妻宫是天机化科 + 巨门化忌 —— 她要的是一个「聪明、会讲、能沟通」的伴侣，但巨门忌又让她「怕说错、怕被误解」。而这块地方，在甲的盘上是迁移宫，也就是甲的<b>社会面、他在外面的样子、他走出去的姿态</b>。甲的迁移宫是癸酉，武曲七杀，还有地空、天空、副截。</p>
+
+<p>翻译一下：<b>乙爱的是甲「在外面那个样子」—— 利落、能打、有担当。但她同时也在怕那个样子，因为武曲七杀太硬了，硬到她不确定自己能不能被温柔对待。</b>而地空、天空、副截三颗空星都在这里，意味着：<b>甲在外面越是「撑得住」，回到关系里就越容易「空」—— 不是不爱，是没电了。</b></p>
+
+<div class="note-box2">
+<b>这条结构线最实用的一句总结：</b><br><br>
+甲要的「强」，其实在乙的<b>里面</b>；乙要的「暖」，其实在甲的<b>外面</b>。<br>
+两个人都在对方身上找一个「放错了位置」的东西 —— 所以才会一直觉得「差一点，就差一点」。<br><br>
+<b>解法不是「再努力一点」，而是「换个位置找」。</b>甲要学着去看乙安静下来的那一面（那才是她的真身）；乙要学着接受甲在外面耗完了、回家就是个空壳（那不是不爱你，那是他真的用完了）。
+</div>
+
+<h4>结构线三：天梁双线 —— 道义的黏性，也是隐性的账本</h4>
+
+<p>第一节讲过天梁的两条线（甲的身主 = 乙的命宫主星；天梁亦在甲的交友宫）。这里补上它的<b>代价</b>。</p>
+
+<p>天梁是「荫星」—— 主庇荫、主照顾、主「我替你担」。天梁重的人，<b>爱的方式就是「我为你做点什么」</b>。所以甲会不自觉地进入一个模式：我帮你解决、我替你安排、我扛下来。而乙的命宫主星就是天梁，<b>她天生就吃这一套，也天生就会「接受照顾之后觉得欠着」</b>。</p>
+
+<p>于是这段关系里会慢慢长出一本<b>看不见的账</b>：</p>
+
+<ul>
+<li>甲心里记的是：「我为你做了这么多。」</li>
+<li>乙心里记的是：「我欠他这么多。」</li>
+</ul>
+
+<p>两个人都不说，但两个人都在算。这本账最危险的地方在于 —— <b>它永远不会自己清零。</b>甲做得越多，乙欠得越多；乙欠得越多，越不敢开口要；越不敢开口要，甲越觉得自己在单方面付出。转一圈，回到原点，而且更沉。</p>
+
+<p class="padvice"><b>猫猫建议：</b>给这本账设一个「定期作废」的机制。具体做法：<b>每次甲为乙做了一件比较大的事，乙要当场把它「消费掉」—— 不是道谢，是明确地说一句「这件事到这儿就算完了，下次我不用还」。</b>听起来很怪，但对天梁双线的盘特别有效：天梁要的不是回报，是「我做的事有意义」。你只要告诉他「有意义，而且不用还」，他就松了。</p>
+
+<h3 class="sect">三 · 最真实的错位 —— 他把你放在「迁移」，你把他放在「福德」</h3>
+
+<p>前面三条结构线是骨架，这一节是<b>血肉</b> —— 因为这一条，是你们日常 90% 的别扭的真正来源。</p>
+
+<p class="formula">甲 → 乙 落在 <b>迁移宫</b>（癸酉 · 武曲七杀 · 地空 · 天空 · 副截）<br>
+　　　他要的是：<b>一起往外走、并肩、有共同的目标和战场</b><br><br>
+乙 → 甲 落在 <b>福德宫</b>（癸丑 · 铃星 · 蜚廉 · 空宫）<br>
+　　　她要的是：<b>心里有个安放的地方、能安静待着、不用表演</b></p>
+
+<p>这两个需求，<b>单看都对，放在一起就打架</b>。</p>
+
+<p>因为「往外走」和「安静待着」是两件相反的事。甲一焦虑就想动 —— 出去、做事、找点事推进；乙一焦虑就想静 —— 待着、别说话、让情绪自己沉下去。甲看到乙静，会以为「她不在乎」；乙看到甲动，会以为「他不想跟我待着」。</p>
+
+<p>下面给三个具体到「能对上号」的生活剧本。如果你读的时候觉得「这不就是我们吗」，那说明这条线抓对了。</p>
+
+<h4>剧本一：周末的下午</h4>
+
+<p><b>甲</b>（下午两点，已经在查路线）：「下午我们出去走走吧，那个新开的商场，或者去江边，都行。」</p>
+
+<p><b>乙</b>（其实只想在家躺着）：「……好啊。」（心里想的是：我有点累，但我不想扫兴。）</p>
+
+<p>然后出门了。甲一路很起劲，乙一路很配合。到了晚上，甲觉得「今天挺好的」，乙觉得「今天好累，而且他好像没发现我累」。</p>
+
+<p><b>问题出在哪？</b>出在乙的那句「好啊」。乙的福德宫是空宫 —— <b>空宫的人，最不会做的事就是「明确说出自己想要什么」</b>。因为里面本来就是空的，她自己都不确定自己想要什么，怎么说得出来？所以她只能用「配合」来代替「表达」。</p>
+
+<p>而甲的迁移宫是武曲七杀 —— <b>七杀的人，看到「好啊」就当成「同意」，不会去追问「你是不是真的想」</b>。他不是不体贴，他是真的以为你愿意。</p>
+
+<p><b>怎么破？</b>给乙一个「不用理由的拒绝权」，给甲一个「确认的习惯」。</p>
+
+<p class="padvice"><b>具体做法：</b>乙要学会说一句完整的话 —— <b>「我今天不想出门，但我想跟你待着。你要出去就出去，回来跟我说说。」</b>这句话同时满足了两个需求：她要的「安静待着」有了，他要的「一起」也有了（回来跟我说说）。<br><br>甲要学会问一句 —— <b>「你是想去，还是陪我去？」</b>就这一句，能省掉后面三年的委屈。</p>
+
+<h4>剧本二：他加班到很晚</h4>
+
+<p><b>甲</b>（晚上十一点，进门，一句话不说，直接坐下刷手机）</p>
+
+<p><b>乙</b>（等了一晚上）：「你今天怎么这么晚？」</p>
+
+<p><b>甲</b>：「忙。」</p>
+
+<p><b>乙</b>（心里咯噔一下）：「哦。」</p>
+
+<p>接下来两个小时，两个人一句话都没有。乙在心里演完了整部戏：他是不是不想回来、他是不是觉得我很烦、我们是不是要完了。甲在刷手机，脑子里还在想白天那件没解决的事。</p>
+
+<p><b>问题出在哪？</b>甲的迁移宫有<b>地空、天空、副截</b>三颗空星。这三颗星的意思很直接：<b>他在外面把力气用完了，回到家就是空的。</b>那个「忙」不是敷衍，那是真的没电了 —— 他连组织一句完整的话的力气都没有。</p>
+
+<p>而乙的夫妻宫是<b>巨门化忌</b>。巨门忌最典型的反应是：<b>把「没说」理解成「有事瞒着」</b>。她不是多疑，她是那个「口」被堵住了，堵住的东西会自己发酵。</p>
+
+<p><b>怎么破？</b>甲要给一句「预告」，乙要给一个「缓冲」。</p>
+
+<p class="padvice"><b>具体做法：</b>甲回家第一句话，不要是「忙」，要是 —— <b>「我今天被榨干了，让我缓半小时，半小时后我跟你说话。」</b>这句话的作用是：把「空」这件事说清楚，让乙知道那不是「不想理你」，是「暂时没电」。<br><br>乙要练的是 —— <b>那半小时里不要追问，也不要沉默惩罚。</b>去做自己的事。半小时后他如果没主动开口，你再问一句「缓过来了吗」。这一句比「你到底怎么了」有效十倍，因为巨门忌怕的是「被审」，不怕「被关心」。</p>
+
+<h4>剧本三：关于「以后」的对话</h4>
+
+<p><b>乙</b>：「你有没有想过，我们三年后会在哪儿？」</p>
+
+<p><b>甲</b>：「想那么多干嘛，先把眼前的事做好。」</p>
+
+<p><b>乙</b>（沉默）：「……哦。」</p>
+
+<p>这一晚，乙失眠了。甲睡得很香。</p>
+
+<p><b>问题出在哪？</b>乙的命宫是<b>天梁</b>，天梁的人天生想得远、想得重、想「这件事的结局是什么」。她问「三年后」，不是要一个计划书，<b>她要的是一句「我在」</b>。而甲的命宫是<b>天府</b> —— 天府是库房、是管家，天府的思维是「先把眼前这摊子管好」。他不是不想未来，他是觉得「未来是靠现在一天天堆出来的，不是靠说的」。</p>
+
+<p>两个人说的其实是一件事，但用的是两种语言。天梁要「确认」，天府要「落地」。</p>
+
+<p class="padvice"><b>具体做法：</b>甲不需要给一个三年计划，只需要给一句 —— <b>「三年后我在哪儿我不知道，但我知道那时候你还在。」</b>这句话对天梁的人来说，比任何计划都管用。因为天梁怕的从来不是「没有计划」，是「没有承诺」。<br><br>而乙要理解一件事：<b>天府的人不说，不代表不想。</b>他可能已经在心里盘算了一百遍，只是觉得「没算清楚之前说出来不负责」。给他时间算，但可以要一个「你在算吗」的确认。</p>
+
+<h3 class="sect">四 · 三个真实的吵架剧本 —— 谁说了什么、对方怎么听、怎么破</h3>
+
+<p>上一节讲的是「错位」，这一节讲的是<b>错位炸开的时候长什么样</b>。三个剧本，全部来自你们盘上真实存在的星，不是编的。</p>
+
+<h4>吵架剧本 A：关于「你到底在不在乎我」</h4>
+
+<p><b>场景：</b>乙说了三遍的一件事，甲还是忘了。</p>
+
+<p><b>乙说：</b>「我上次就跟你说了，你根本没在听。」</p>
+
+<p><b>甲听到的是：</b>「你在指责我不上心。」（甲的命宫天府 + 擎羊陷 —— 天府要面子，擎羊一被戳就硬起来）</p>
+
+<p><b>甲回：</b>「我最近事情那么多，你就不能体谅一下？」</p>
+
+<p><b>乙听到的是：</b>「我的事不重要，我的感受是负担。」（乙夫妻宫巨门化忌 —— 她最会把「解释」听成「推卸」）</p>
+
+<p><b>然后：</b>乙不说话了。甲以为事情过去了。其实乙在心里把这件事记了一笔，而且记的是「他每次都这样」。</p>
+
+<p><b>真正的结在哪？</b>不在「忘了」这件事，在<b>两个人都把「解释」当成了「反驳」</b>。甲解释是为了让乙别生气，乙听到解释觉得甲在推责任。两个人都在灭火，但一个用水一个用油。</p>
+
+<p class="padvice"><b>怎么破（三句话，按顺序说）：</b><br>
+① 甲先说：<b>「我忘了，这是我的问题。」</b>（先认，不要解释。天府的人最难受的就是认错，但这一步必须走。）<br>
+② 甲再说：<b>「你现在告诉我，我马上记下来。」</b>（把「补救」变成动作，而不是态度。）<br>
+③ 乙说：<b>「我不是要你道歉，我是怕我在你这儿不重要。」</b>（巨门忌的人，只要把「怕」说出来，那个「口」就通了。）<br><br>
+这三句话之所以有效，是因为它绕开了「谁对谁错」，直接处理了两个人真正的需求：甲要「我还是好人」，乙要「我还重要」。</p>
+
+<h4>吵架剧本 B：关于「你家里的事」</h4>
+
+<p><b>场景：</b>乙抱怨了一句甲家里的事（可能只是随口一说）。</p>
+
+<p><b>甲的反应：</b>立刻沉下来，一句话不说，或者直接顶回去：「你又不了解情况。」</p>
+
+<p><b>为什么这么敏感？</b>看甲的<b>父母宫</b>：戊辰，<b>太阴陷 + 火星陷 + 华盖 + 封诰 + 蜚廉</b>。太阴在父母宫落陷，加上火星 —— 这意味着甲跟家里的关系，<b>表面上是「我该孝顺」，底下压着一层说不出口的委屈和火气</b>。华盖是孤高，蜚廉是口舌是非。这个宫位的人，<b>最不能忍的就是「外人评价我家」</b> —— 因为他自己心里那本账还没算清，你一开口，等于替他把那层纸捅了。</p>
+
+<p><b>乙听到的是：</b>「我连说一句都不行，我永远是个外人。」（乙的父母宫是壬子，<b>七杀旺 + 火星陷 + 天空陷</b> —— 七杀火星，她的原生家庭里也有硬碰硬的东西，所以她特别怕「被排除在外」。）</p>
+
+<p><b>真正的结在哪？</b>两个人都在保护自己家里那块伤，但方式相反：<b>甲是「关起来」，乙是「要进来」。</b>甲越关，乙越觉得被推出去；乙越想进来，甲越觉得被侵犯。</p>
+
+<p class="padvice"><b>怎么破：</b>给这件事定一条明确的边界，而且要说得具体 ——<br><br>
+<b>甲说：</b>「我家的事，我可以跟你讲，但你得让我自己讲，别问我。你问我就想防御。」<br>
+<b>乙说：</b>「好，那我不问。但你得让我知道你在难受，别一个人扛。」<br><br>
+关键在最后半句：<b>乙要的不是「参与权」，是「知情权」。</b>她只要知道你在难受，就不觉得被排除。而甲要的是「主导权」—— 他讲的时候，是在讲自己的故事；你问的时候，他是在被审。这两个差别巨大。</p>
+
+<h4>吵架剧本 C：关于「钱」和「值不值」</h4>
+
+<p><b>场景：</b>乙买了一样东西，甲看了一眼价格，皱了下眉。</p>
+
+<p><b>甲说：</b>「这个……有必要吗？」</p>
+
+<p><b>乙听到的是：</b>「你花钱不值，你这个人也不值。」（乙财帛宫 <b>太阳得 + 太阴不化禄 + 文昌 + 文曲 + 恩光 + 天贵 + 华盖 + 擎羊庙 + 旬空 + 天哭</b> —— 日月同宫，她的自我价值感和「我配不配」是绑在一起的；擎羊庙在这里，一被质疑就炸。）</p>
+
+<p><b>乙回：</b>「我自己赚的钱，我买什么要你管？」</p>
+
+<p><b>甲听到的是：</b>「我们不是一体的。」（甲财帛宫是<b>乙亥空宫</b>，只有三台、恩光、天才、天巫、孤辰 —— 空宫的人，最怕的就是「我们」变成「你」和「我」。）</p>
+
+<p><b>真正的结在哪？</b>这一条特别值得说，因为它是<b>两个人盘上最镜像的一处</b>：<b>甲的财帛宫是空的，乙的财帛宫是满的（日月双星 + 禄 + 昌曲 + 擎羊）。</b></p>
+
+<p>空宫的人，对钱的态度是「不确定、要靠别人给个标准」；满宫的人，对钱的态度是「我自己有主张，而且我很在意值不值」。所以甲那句「有必要吗」，在他自己听来是「我们商量一下」，在乙听来是「你在否定我的判断」。</p>
+
+<p class="padvice"><b>怎么破：</b>这一条不要靠「沟通技巧」，要靠<b>制度</b>。具体见下一节「钱怎么管」。这里只给一句：<b>甲永远不要对乙的消费做「值不值」的评价，只做「够不够」的确认。</b>「这个月预算够吗」可以问，「这个有必要吗」不能问。前者是伙伴，后者是审判。</p>
+
+<h3 class="sect">五 · 钱怎么管 —— 一个空宫，一个满宫</h3>
+
+<p>这一节单独拎出来讲，因为钱是这段关系里<b>最容易变成「感情问题」的假问题</b>。</p>
+
+<p class="formula">甲 · 财帛宫 <b>乙亥</b>：<b>空宫</b>（三台 · 恩光 · 天才 · 天巫 · 孤辰）<br>
+乙 · 财帛宫 <b>丁未</b>：<b>太阳得 · 太阴不化禄 · 文昌利 · 文曲旺 · 恩光旺 · 天贵旺 · 华盖陷 · 擎羊庙 · 旬空陷 · 天哭平</b></p>
+
+<p>先看甲。财帛宫空宫，还带着<b>孤辰</b> —— 孤辰这颗星在财帛宫，意思是「钱这件事上，他习惯一个人扛，不太会主动跟人商量」。加上三台、恩光、天才、天巫，这四颗都是「体面、有格调、有点清高」的星 —— <b>甲对钱的态度是「我要赚得体面」，不是「我要赚得多」。</b>他不太会为了钱委屈自己，也不太会精打细算。空宫还意味着：<b>他对「多少钱算够」这件事，心里没有一条明确的线。</b></p>
+
+<p>再看乙。财帛宫是<b>日月同宫</b>（太阳得 + 太阴化禄），还带文昌文曲、恩光天贵 —— 这是相当漂亮的配置，<b>主「进财有来源、有贵人、有文采变现的能力」</b>。太阴化禄在财帛，是「细水长流、越攒越有」的意思。但同一宫还有<b>擎羊庙、旬空、天哭、华盖</b> —— 这四颗的意思是：<b>她花钱有脾气（擎羊）、有时候会突然空掉一笔（旬空）、对钱有隐隐的焦虑（天哭）、而且不太愿意跟人细说（华盖）。</b></p>
+
+<p>所以两个人的金钱性格是这样的：</p>
+
+<table class="mini">
+<tr><th></th><th>甲</th><th>乙</th></tr>
+<tr><td><b>核心态度</b></td><td>要体面，不要计较</td><td>要清楚，要值</td></tr>
+<tr><td><b>强项</b></td><td>敢投入、格局大、不为小钱纠结</td><td>会攒、有来源、账目清楚</td></tr>
+<tr><td><b>风险</b></td><td>没有「够」的线，容易大进大出</td><td>容易为「值不值」内耗，也容易突然空一笔</td></tr>
+<tr><td><b>最怕听到</b></td><td>「你怎么又乱花」</td><td>「这个有必要吗」</td></tr>
+</table>
+
+<p><b>分工建议（三条，可直接执行）：</b></p>
+
+<ol>
+<li><b>「日常账」归乙，「大额决策」归甲，但两边都要有「一票否决」。</b>乙的财帛宫有日月昌曲，日常的收支、记账、规划，她比甲清楚得多，交给她效率最高。甲的空宫不适合管细账，但适合拍大方向 —— 买房、换城市、大额投入这种，甲来定。关键是<b>双方都保留一票否决权</b>：乙可以否掉甲的大额决定（因为擎羊庙的人有直觉），甲可以否掉乙的某笔支出（但要给理由，不能只说「不值」）。</li>
+<li><b>设一个「不问理由」的额度。</b>乙的财帛宫有擎羊庙 —— 这颗星的人，<b>最受不了「每一笔都要报备」</b>。所以一定要有一条线：<b>每月 X 元以内，谁都不用解释。</b>这条线的存在本身，比金额多少重要得多。它解决的不是钱的问题，是「我在这个关系里还有没有自主权」的问题。</li>
+<li><b>甲要主动报「大进大出」，乙要主动报「焦虑」。</b>甲的空宫容易让钱无声无息地流走，所以他要养成一个习惯：<b>大额支出主动说一声</b>，不是请示，是告知。而乙的天哭在财帛，会有没来由的金钱焦虑 —— 她要说出来，而不是用「省钱」或者「突然沉默」来表达。甲要学的回应是：<b>「你担心什么，我们一起看数字。」</b>看数字，永远比讲道理有用。</li>
+</ol>
+
+<p class="padvice"><b>猫猫建议：</b>你们最该建立的一个习惯，是<b>每月一次「十五分钟的账本时间」</b>。不是审账，是并排坐着看一遍数字，然后各说一句「这个月我最想花的一笔是什么」。这件事对甲的意义是「有了一条够的线」，对乙的意义是「我的判断被看见了」。十五分钟，能省掉后面十五次吵架。</p>
+
+<h3 class="sect">六 · 双方父母与家庭 —— 两块都有硬伤，但硬的地方不一样</h3>
+
+<p>这一段要写得慢一点，因为父母宫在盘上是最不好谈的一宫 —— 它既是「我爸妈」，也是「我怎么被养大的」，还是「我以后怎么当爸妈」。</p>
+
+<p class="formula">甲 · 父母宫 <b>戊辰</b>：<b>太阴陷</b> · <b>火星陷</b> · 华盖庙 · 封诰 · 蜚廉<br>
+乙 · 父母宫 <b>壬子</b>：<b>七杀旺</b> · <b>火星陷</b> · <b>天空陷</b></p>
+
+<p>先看共同点：<b>两个人的父母宫里都有火星落陷。</b>这件事很重要 —— 它不是「父母脾气坏」这么简单的解读，而是：<b>两个人在原生家庭里，都经历过「突然炸起来」的时刻。</b>火星不是持续的火，是爆的火：平时看着没事，一触就到顶，说完就过了，但留下的印子会一直在。</p>
+
+<p>所以你们一定有一个共同的经验：<b>家里有一件事，大家都不提，但谁都知道它在那儿。</b>可能是一次很大的争吵，可能是一段长期的冷战，可能是一个人的偏心。这件事塑造了你们对「家」的基本感受 —— <b>家是能回去的，但回去要小心。</b></p>
+
+<p><b>甲的这一块，是「闷」。太阴陷在父母宫</b> —— 太阴主母、主内、主情绪。落陷的意思是：那个「温柔照顾」的部分没有到位，或者被压住了。<b>加上华盖</b>（孤高、喜静、有点疏离）<b>和蜚廉</b>（口舌是非），甲从小到大的感受大概是：<b>家里有爱，但爱里面掺着说不清的亏欠感和沉默。</b>他不是被亏待，他是「总觉得自己欠着谁」，而这个「谁」，他说不清是谁。</p>
+
+<p>所以甲在关系里会有一个很深的惯性：<b>「我得先把事做好，才有资格被爱。」</b>这是太阴陷 + 华盖的典型产物。他做得越多越安心，一旦什么都不做，他会慌。</p>
+
+<p><b>乙的这一块，是「硬」。七杀旺在父母宫</b> —— 七杀是斗数里最刚的一颗星，落在父母宫，意味着<b>家里的长辈是「有威严、说一不二」的那种</b>，或者干脆就是「你必须自己顶住」的氛围。<b>加火星陷</b>：那种威严里带着突然的爆发。<b>加天空陷</b>：有时候她会觉得「这个家跟我心里想的那个家，不在一个地方」—— 天空是「空掉、对不上」的意思。</p>
+
+<p>所以乙的惯性是：<b>「我不能示弱，示弱就会被压。」</b>她不是不会撒娇，她是<b>在自己家里撒娇不安全</b>，所以学会了不撒娇。这也解释了为什么她的夫妻宫会有<b>巨门化忌</b> —— 在原生家庭里，说话这件事曾经让她吃过亏，所以她对「说」这件事，既渴望又害怕。</p>
+
+<div class="note-box2">
+<b>这两块硬伤放在一起，会产生一个非常典型的循环：</b><br><br>
+甲习惯「做好了才配被爱」→ 他一直在做事、不太索取 → 乙看到「他好像不需要我」→ 乙的七杀本能被激活，想「那我也不示弱」→ 两个人都在硬撑 → 谁先撑不住（通常是甲的地空、天空把他掏空）→ 甲突然空了、垮了 → 乙慌了，因为她没见过他这样，她不知道怎么办。<br><br>
+<b>这个循环跑一次，两个人就靠近一点；跑三次，就会变成互相不敢靠近。</b>
+</div>
+
+<p class="padvice"><b>猫猫建议：</b>针对这一块，有两条非常具体的做法：<br><br>
+① <b>关于「各自的家」，先立一条铁律：谁的家人有问题，谁去说，另一个人永远不直接上阵。</b>这条对两个人都有保护作用。甲的父母宫太阴陷，他最怕「外人来替他说家里的话」；乙的父母宫七杀火星，她最怕「对方退缩不敢面对」。所以最好的分配是：甲负责跟自家沟通（哪怕慢），乙负责在场但不代言。<br><br>
+② <b>关于「你们自己的家」，要造一个和两边都不一样的规矩。</b>因为两个人都是从「有火星的家」里出来的，如果你们不主动定规矩，你们会自动复制那个模式 —— 平时忍着，突然爆发。所以定一条最简单也最有效的：<b>「生气的时候，先说一句『我现在很气，但我不想吵』，然后各自二十分钟。」</b>这一条能拆掉火星的引信，因为它把「突然爆发」变成了「有预告的暂停」。</p>
+
+<h3 class="sect">七 · 亲密、依赖与独处空间</h3>
+
+<p>这一节谈的是「靠得多近才舒服」。这件事在你们盘上写得很清楚，而且很清楚地在互相拉扯。</p>
+
+<p class="formula">乙 · 田宅宫 <b>壬寅</b>：<b>廉贞庙</b> · 天官 · <b>地劫</b> · <b>孤辰</b> · 阴煞 · 副截<br>
+甲 · 福德宫 <b>己巳</b>：<b>廉贞陷化禄</b> · <b>贪狼陷</b> · 天德旺</p>
+
+<p><b>乙的田宅宫</b>是「她的家、她的私人领域、她关起门来的那个世界」。这里有<b>廉贞</b>（主情、主界限、也主「要么很近要么很冷」）、<b>地劫</b>（会突然觉得空、突然想抽离）、<b>孤辰</b>（天生的一块孤独感）、<b>阴煞</b>（莫名的多疑或不安）、<b>副截</b>（被切断的感觉）。</p>
+
+<p>这一组的组合非常明确：<b>她需要一个「绝对属于自己」的空间，而且这个空间不能被随便进入。</b>不是她不爱，是她的「家」这个格子里天生有一块孤辰 —— 那块地方，她自己也进不去。</p>
+
+<p>翻译成人话：<b>她会在很亲的时候，突然想躲一下。</b>这个「躲」不是生气，不是冷战，是她需要回自己的壳里待一会儿。地劫 + 孤辰的人，抽离是生理性的，不是态度问题。</p>
+
+<p><b>甲的福德宫</b>是「他的精神享受、他的快乐、他放松下来是什么样」。这里有<b>廉贞化禄</b>（而且是生年禄）＋<b>贪狼陷</b> —— 这一组是典型的「要热闹、要有兴致、要有人一起玩」的配置。廉贞化禄在福德，意思是<b>他的快乐需要通过「跟人之间的情感连接」来实现</b>；贪狼主欲望、主好奇、主「想尝点新鲜的」。</p>
+
+<p>翻译成人话：<b>他放松的方式是「一起」，她放松的方式是「一个人」。</b></p>
+
+<p>这两件事都不需要改，但需要<b>一个协议</b>。</p>
+
+<p>因为如果不协议，就会出现这个场景：他想靠近，她觉得被侵入；她一躲，他觉得被拒绝；他觉得被拒绝，就更想靠近；她更觉得被侵入，躲得更远。这个螺旋一旦启动，就会从「今天谁都不太舒服」变成「我们是不是不合适」。</p>
+
+<div class="note-box">
+<b>这个协议只有两条，但非常关键：</b><br><br>
+① <b>「躲」要说出来，不要用行动说。</b>乙要练的一句话是：<b>「我现在想自己待一会儿，不是因为你，一个小时后我出来找你。」</b>注意这句话的三个要件：<b>说出时长</b>（一个小时）、<b>排除误解</b>（不是因为你）、<b>给出回来的承诺</b>（我出来找你）。<br><br>乙的地劫 + 孤辰最怕被追问「你到底怎么了」，最不怕「被允许」。而甲的地空 + 天空其实也有「需要独处」的一面 —— 只是他没意识到。所以他很容易理解这句话。<br><br>
+② <b>「一起」要小而频，不要大而稀。</b>甲的贪狼要「兴致」，但不需要每次都大场面。一条特别好用的做法：<b>每天有十五分钟是「不刷手机、只听对方说话」的时间。</b>这十五分钟对甲来说是「一起」的满足，对乙来说不是侵入 —— 因为时间是有边界的，她知道什么时候结束。有边界的亲密，才是乙能接受的亲密。
+</div>
+
+<p class="padvice"><b>猫猫建议：</b>还有一件小事，但效果很大 —— <b>给「家」这个空间留一个物理上的「各自角落」。</b>乙的田宅宫有孤辰，她需要一个真的「不用招呼任何人」的角落（一张桌子、一个椅子、一个阳台角都行）。甲的福德宫贪狼廉贞，他需要一块「可以放他的兴趣和玩心」的地方。这两个角落不需要大，但必须<b>明确是各自的</b>。很多情侣的空间问题，不是因为不够大，是因为「没有一块地方是真正属于我的」。</p>
+
+<h3 class="sect">八 · 孩子</h3>
+
+<p>这一节写得短一点，因为你们现在还在很前面的阶段，不需要现在就决定什么。但盘上的信息值得先知道，因为这会影响你们「想不想要」以及「怎么分工」。</p>
+
+<p class="formula">甲 · 子女宫 <b>丙子</b>：<b>天机庙</b> · 龙池旺 · <b>铃星陷</b> · <b>天刑平</b><br>
+乙 · 子女宫 <b>戊申</b>：<b>贪狼平</b> · 解神不 · 天德平 · <b>地空庙</b></p>
+
+<p><b>甲的子女宫是天机 + 铃星 + 天刑。</b>天机主「动、变、聪敏」；铃星是「闷着的急」，天刑是「规矩、纪律、自我要求」。这一组的意思是：<b>甲如果当爸爸，会是「讲道理、要求高、心里其实很急」的那种。</b>他不会大吼大叫（铃星不像火星那么外爆），但他会「念」—— 一遍一遍讲道理，因为他真的相信讲清楚了就好了。天刑让他对「规矩」有执念，所以他可能会在意外的地方特别严格。</p>
+
+<p>这里有一个要小心的点：<b>天机 + 铃星 + 天刑，容易变成「高期待 + 默默着急 + 讲规矩」三件套。</b>对孩子来说，这样的爸爸是可靠的，但会有压力。甲要记住一句话：<b>「讲清楚」和「讲一遍」是两回事。</b></p>
+
+<p><b>乙的子女宫是贪狼 + 地空 + 解神 + 天德。</b>贪狼主「活泼、好奇、有生命力」，地空是「空、跳脱、不按牌理」，解神是「化解、随缘」，天德是「福气、慈悲」。这一组的意思是：<b>乙如果当妈妈，会是「放得开、不较真、希望孩子开心」的那种。</b>她不会盯得很紧，甚至可能有点「随他去」。天德让她有一种天然的慈和，解神让她遇事容易化开。</p>
+
+<p>所以两个人的育儿风格，正好又是一个互补 + 冲突：</p>
+
+<table class="mini">
+<tr><th></th><th>甲（天机 · 铃星 · 天刑）</th><th>乙（贪狼 · 地空 · 解神 · 天德）</th></tr>
+<tr><td><b>关注点</b></td><td>有没有做好、有没有讲清楚、规矩有没有立</td><td>开不开心、有没有活力、是不是被压住了</td></tr>
+<tr><td><b>容易出问题的地方</b></td><td>讲太多、要求细、默默着急</td><td>放太松、标准不清、「算了吧」</td></tr>
+<tr><td><b>对对方的误解</b></td><td>「你太松，孩子会被惯坏」</td><td>「你太紧，孩子会怕你」</td></tr>
+</table>
+
+<p class="padvice"><b>猫猫建议：</b>这一块现在只需要记住一句 —— <b>你们的分歧，本质是「规矩」和「快乐」的分歧，而这两样孩子都需要。</b>所以将来如果真的遇到育儿分歧，不要争「谁对」，要分工：<b>规矩的事，甲定；氛围的事，乙管。</b>但有一条界线必须守住：<b>甲定规矩的时候，乙不能当场拆台；乙放宽容的时候，甲不能当场纠正。</b>孩子最需要的不是「爸妈都对」，是「爸妈是一伙的」。</p>
+
+<h3 class="sect">九 · 八限时间轴总表 —— 全书最核心的发现</h3>
+
+<p>接下来这一节，是这两张盘放在一起之后，<b>最值得单独拎出来讲的一件事</b>。它不是「你们很配」，而是一个几乎不会巧合出现的结构：</p>
+
+<p class="formula" style="font-size:1.12em;border-left-color:#c9743a"><b>两个人第 1 到第 8 限的大限命宫，落宫类别完全相同。</b><br>
+父母 → 福德 → 田宅 → 官禄 → 交友 → 迁移 → 疾厄 → 财帛</p>
+
+<p>把两张盘的大限命宫一格一格对上去，是这样的：</p>
+
+<table class="mini">
+<tr><th>限</th><th>甲（火六局 · 阳男）</th><th>乙（金四局 · 阴女）</th><th>同落类别</th></tr>
+<tr><td><b>1</b></td><td>16–25 岁　戊辰 · 太阴陷（火星）</td><td>14–23 岁　壬子 · 七杀旺（火星 · 天空）</td><td><b>父母宫</b></td></tr>
+<tr><td><b>2</b></td><td>26–35 岁　己巳 · 廉贞（贪狼）</td><td>24–33 岁　癸丑 · 铃星（蜚廉）</td><td><b>福德宫</b></td></tr>
+<tr><td><b>3</b></td><td>36–45 岁　庚午 · 巨门旺（文曲 · 旬空）</td><td>34–43 岁　壬寅 · 廉贞庙（地劫 · 孤辰）</td><td><b>田宅宫</b></td></tr>
+<tr><td><b>4</b></td><td>46–55 岁　辛未 · 天相（左辅 · 右弼 · 天钺 · 红鸾）</td><td>44–53 岁　癸卯 · 空宫（龙池 · 截空）</td><td><b>官禄宫</b></td></tr>
+<tr><td><b>5</b></td><td>56–65 岁　壬申 · 天同旺（天梁 · 文昌）</td><td>54–63 岁　甲辰 · 破军旺（左辅 · 红鸾 · 天寿）</td><td><b>交友宫</b></td></tr>
+<tr><td><b>6</b></td><td>66–75 岁　癸酉 · 武曲七杀（地空 · 天空）</td><td>64–73 岁　乙巳 · 天同庙（天马 · 陀罗）</td><td><b>迁移宫</b></td></tr>
+<tr><td><b>7</b></td><td>76–85 岁　甲戌 · 太阳不（解神 · 天哭）</td><td>74–83 岁　丙午 · 武曲天府（禄存）</td><td><b>疾厄宫</b></td></tr>
+<tr><td><b>8</b></td><td>86–95 岁　乙亥 · 空宫（三台 · 孤辰）</td><td>84–93 岁　丁未 · 太阳太阴（文昌 · 文曲 · 擎羊）</td><td><b>财帛宫</b></td></tr>
+</table>
+
+<p>你可能会说，这有什么稀奇的？两个人的岁数差三岁，起运岁数不同，同步一下不就容易重合吗？</p>
+
+<p><b>不一样的。</b>「同步」只能解释「同时进入新阶段」，解释不了「<b>进入的是同一类宫位</b>」。因为宫位顺序是由各人的阴阳男女和五行局决定的 —— 甲是阳男火六局，顺行；乙是阴女金四局，逆行。两条完全不同的路径，居然在八个点上全部对上类别。<b>这在合盘里，是极强的「同频」信号。</b></p>
+
+<p>更重要的是它的<b>推论</b>：因为大限命宫同类别，那么<b>大限夫妻宫也必然每限落在同一类别</b>。查表验证，果然如此：</p>
+
+<table class="mini">
+<tr><th>限</th><th>年份（甲 / 乙）</th><th>甲大限命宫</th><th>乙大限命宫</th><th>大限夫妻宫主题</th><th>关系关键词</th></tr>
+<tr><td><b>1</b></td><td>2019–2028 / 2020–2029</td><td>父母（戊辰）</td><td>父母（壬子）</td><td><b>兄弟宫</b>　甲：禄存 · 天马 · 天月<br>乙：紫微 · 天相 · 右弼 · 天喜</td><td>认识、靠近、像同伴多过像恋人</td></tr>
+<tr><td><b>2</b></td><td>2029–2038 / 2030–2039</td><td>福德（己巳）</td><td>福德（癸丑）</td><td><b>命宫</b>　甲：天府 · 擎羊 · 天寿<br>乙：天梁 · 天魁 · 天福</td><td>「他就是过日子的人」—— 关系变成生活本身</td></tr>
+<tr><td><b>3</b></td><td>2039–2048 / 2040–2049</td><td>田宅（庚午）</td><td>田宅（壬寅）</td><td><b>父母宫</b>　甲：太阴 +<b>大限化科</b><br>乙：七杀 · 火星 · 天空</td><td>名分、文书、成家 —— 最典型的窗口</td></tr>
+<tr><td><b>4</b></td><td>2049–2058 / 2050–2059</td><td>官禄（辛未）</td><td>官禄（癸卯）</td><td><b>福德宫</b>　甲：廉贞 · 贪狼<br>乙：铃星</td><td>各自忙起来，享受感与疏离感同时上升</td></tr>
+<tr><td><b>5</b></td><td>2059–2068 / 2060–2069</td><td>交友（壬申）</td><td>交友（甲辰）</td><td><b>田宅宫</b>　甲：巨门 · 文曲<br>乙：廉贞 +<b>大限化禄</b> · 地劫</td><td>家成什么样，看这一限；也是「收拾屋子」的十年</td></tr>
+<tr><td><b>6</b></td><td>2069–2078 / 2070–2079</td><td>迁移（癸酉）</td><td>迁移（乙巳）</td><td><b>官禄宫</b>　甲：天相 · 辅弼 · 天钺<br>乙：龙池 · 截空</td><td>一起往外走；「我们的身份」比「我们」更重要</td></tr>
+<tr><td><b>7</b></td><td>2079–2088 / 2080–2089</td><td>疾厄（甲戌）</td><td>疾厄（丙午）</td><td><b>交友宫</b>　甲：天同 · 天梁<br>乙：破军 · 左辅 · 红鸾</td><td>身边人变多，两个人的私密度要靠刻意维持</td></tr>
+<tr><td><b>8</b></td><td>2089–2098 / 2090–2099</td><td>财帛（乙亥）</td><td>财帛（丁未）</td><td><b>迁移宫</b>　甲：武曲 · 七杀 · 地空<br>乙：天同 · 天马</td><td>往回收，往外走，都行 —— 已经不看外面的评价了</td></tr>
+</table>
+
+<p class="lead">这张表里，最需要你记住的一行是<b>第 3 限</b>。</p>
+
+<p>第 3 限，甲 36–45 岁（2039–2048），乙 34–43 岁（2040–2049），重叠年份 <b>2040–2048</b>。这一限两个人的大限命宫都落<b>田宅宫</b> —— 家、房子、安顿下来的地方。而这一限的<b>大限夫妻宫，两个人的都落父母宫</b>。</p>
+
+<p>父母宫在斗数里除了「爸妈」，还管<b>文书、名分、契约、长辈、社会认可</b>。而甲的这块（戊辰）还接到了庚干的大限<b>太阴化科</b> —— 科主「名、文书、被看见、正式化」。</p>
+
+<p class="formula" style="font-size:1.08em;border-left-color:#c9743a">第 3 限（重叠年 2040–2048）：大限命宫同落田宅 · 大限夫妻宫同落父母 · 太阴化科到位<br>
+　→ <b>这是全表里「结婚 / 成家 / 名分确认」最典型的一个窗口期。</b></p>
+
+<p>这段话要说清楚，避免误读：<b>不是说一定要在这一限结婚，也不是说不在这限就不行。</b>它的意思是：如果你们走到那个时候，这一限的特点是「这件事很容易落地」—— 因为两个人那一限的主题都在「家」，而夫妻宫都指向「名分」。有些事在对的窗口里做，阻力小一半。<b>提前知道窗口在哪，是为了不错过，不是为了赶时间。</b></p>
+
+<p>另外一个必须说到的细节：<b>你们换限的年份永远差一岁。</b>甲 2029 年进第 2 限，乙要到 2030 年；甲 2039 年进第 3 限，乙要到 2040 年。每十年，都有那么一年，一个人已经在新阶段里，另一个人还在旧阶段。</p>
+
+<p>这件事在最初会觉得是「错位」，但看得久了，它其实是这段关系里最好的设计 ——</p>
+
+<p class="padvice"><b>猫猫建议：</b><b>总有一个人先进入新阶段</b>，意味着这十年里，永远有一个「先走一步」的人，能给另一个人当一下路标。乙在金四局、早两年起运，所以她常常是那个「先看到变化」的人；甲火六局、晚一步，他是那个「把变化坐实」的人。<br><br>
+所以当你们发现「他好像还没跟上」或者「她已经跑前面去了」，不要慌 —— 那不是裂缝，那是你们一贯的节奏。<b>先走的人回头说一句，后走的人跟上就行。</b></p>
+
+<h3 class="sect">十 · 限运同宫的阴影 —— 同步，意味着同时缺同一样东西</h3>
+
+<p>第九节是这一章最亮的一处，这一节是它<b>必然的代价</b>。</p>
+
+<p>八限全同步，好处是「一直同频」：你们会在同一个年纪，遇到同一类课题，所以你们彼此理解起来不费力。你们不需要向对方解释「我这个阶段在焦虑什么」，因为对方也正在焦虑同一件事。</p>
+
+<p>但坏处同样清楚，而且很少有人愿意讲：</p>
+
+<div class="note-box2">
+<b>当两个人落在同一类宫位时，也就意味着 —— 同一段时间里，你们缺的是同一样东西。</b><br><br>
+第 1 限，两个人都在父母宫：都缺「自己说了算」。<br>
+第 2 限，两个人都在福德宫：都缺「心里那个安放的地方」。<br>
+第 3 限，两个人都在田宅宫：都缺「一个确定的窝」。<br>
+第 4 限，两个人都在官禄宫：都缺「时间的余量」。<br><br>
+<b>而缺同一样东西的两个人，是互相给不了的。</b>
+</div>
+
+<p>这句话说得再直白一点：<b>你们会在同一时间，需要同一种东西；而正因为你们都需要，谁也富余不出来给对方。</b></p>
+
+<p>举一个最具体的例子。第 4 限（甲 46–55 / 乙 44–53），两个人都在官禄宫，都在「事业、身份、要做成一件事」这个主题上。那十年里，两个人都忙，都需要对方理解，都不太有余力去照顾对方。这不是谁自私，这是结构 —— <b>你们在同一时间，都饿了。</b></p>
+
+<p>而这种时候，最容易出现的误判是：<b>「他不爱我了。」</b>其实不是。是他也饿了。</p>
+
+<p>那怎么办？这一条必须给解法，不然就是吓人。</p>
+
+<p><b>解法一：把「互相满足」改成「轮流满足」。</b></p>
+
+<p>既然两个人会同时缺，那么「同时在给」是不现实的。可行的做法是<b>错峰</b>：这半年里，一个人做主，另一个人做支持；下一个半年，换过来。<b>关键是要把这件事说出来</b>——「这半年我需要你顶一下，明年换我顶你」。说了，这叫轮换；没说，这叫委屈。</p>
+
+<p><b>解法二：给对方「不需要力气的那种好」。</b></p>
+
+<p>当两个人都饿的时候，任何「需要对方回应」的好，都会变成负担。所以这时候的好，要是<b>不需要回应的</b>：留一盏灯、煮一碗面、把要办的事默默办了、说一句「你今天不用管我」。<b>低消耗的好，才是同频低谷期唯一能流通的东西。</b></p>
+
+<p><b>解法三：找「第三方」来补那块缺口。</b></p>
+
+<p>这一点很重要：<b>不要指望伴侣满足你所有的需求。</b>你们两个人同时缺「自己说了算」（第 1 限）、同时缺「窝」（第 3 限）、同时缺「余量」（第 4 限）—— 这些缺口，有些本来就不该由伴侣来补。第 1 限的「自己说了算」，该由自己去挣；第 3 限的「窝」，该由两个人一起攒；第 4 限的「余量」，该由各自去跟工作争。<b>把该自己解决的事交给伴侣，是所有同步型关系的头号杀手。</b></p>
+
+<p class="padvice"><b>猫猫建议：</b>给你们两个人各留一句话，在低谷期用：<br><br>
+对甲说：<b>「她不是不体谅你，她也正在过关。」</b><br>
+对乙说：<b>「他不是不想给你，他也没电了。」</b><br><br>
+这两句话，比任何技巧都管用。因为同步型关系最大的风险，从来不是「不爱」，而是<b>「误判对方是故意的」</b>。</p>
+
+<h3 class="sect">十一 · 2026–2032 逐年 —— 用真实的年干四化落宫</h3>
+
+<p>这一节全部来自年干四化实际落宫的核算，不是猜的。每一年给出两个人在那一年「最容易被触发的那件事」，以及一句最实用的建议。读的时候请注意：<b>四化不是「好事 / 坏事」的标签，它是「这一年的能量往哪儿去」。</b>化禄是「顺、来、给」，化权是「推、争、主导」，化科是「名、文书、被看见」，化忌是「卡、执、放不下」。</p>
+
+<h4>2026 丙午 · 她往前推，他往内收</h4>
+
+<p>丙干四化：<b>天同化禄 · 天机化权 · 文昌化科 · 廉贞化忌。</b></p>
+
+<p><b>甲（虚岁 23，在戊辰父母宫限）：</b>天同化禄 + 文昌化科 <b>双落壬申</b>（本命交友宫，同时是本限的大限官禄宫）—— 这一年的好，全在「人、圈子、被看见」上。廉贞化忌落 <b>己巳</b>（本命福德宫，本限大限父母宫）—— 而廉贞正是他的<b>生年化禄星</b>，禄忌同星不同宫，这叫「禄随忌走」：<b>他想享受的那个东西，这一年恰恰被卡住。</b></p>
+
+<p><b>乙（虚岁 20，在壬子父母宫限）：</b>天机 <b>生年化科 + 流年化权</b> 双会 <b>己酉</b>（本命夫妻宫）—— 科权同会夫妻宫，这一年她对这段关系的「想推动、想确认」会到顶点，而且她真的推得动。天同流年化禄落 <b>乙巳</b>（本命迁移宫 = 她的身宫）—— 出门、见面、走动皆有利。廉贞流年化忌落 <b>壬寅</b>（本命田宅宫）—— 家务、住所上的操心。</p>
+
+<p class="formula" style="font-size:1.06em;border-left-color:#c9743a">一句话：<b>她在往前推，他在往内收。</b></p>
+
+<p class="padvice"><b>这一年最该做的一件事：</b>由乙开口，但用「问」不用「逼」。她今年手上是真有权（天机化权），但她的夫妻宫有<b>巨门生年忌</b> —— 一用力就伤人。问「你最近在想什么」远胜「你到底想怎样」。而甲要主动交出一句「里面的话」——他的廉贞忌在福德，一定有事憋着，但他被认真问的时候会说。</p>
+
+<h4>2027 丁未 · 父母宫的动静最大的一年</h4>
+
+<p>丁干四化：<b>太阴化禄 · 天同化权 · 天机化科 · 巨门化忌。</b></p>
+
+<p><b>甲：</b>太阴化禄落 <b>戊辰</b>（本命父母宫 = 本限大限命宫）—— 这一年家里、长辈、或者「归属」这件事，会给他一个实实在在的好处或缓和。天同化权落 <b>壬申</b>（交友宫），天机化科落 <b>丙子</b>（子女宫）。<b>巨门化忌落 庚午（本命田宅宫）</b> —— 这一年住的地方容易有口舌、有变动、有说不清的烦。</p>
+
+<p><b>乙：</b>太阴化禄落 <b>丁未</b>（本命财帛宫，太阴本就是她的生年化禄星 —— 禄上加禄，这一年进财和「被给予」的感觉特别强）。天同化权落 <b>乙巳</b>（迁移 / 身宫），天机化科落 <b>己酉</b>（夫妻宫）。但<b>巨门化忌也落 己酉（夫妻宫）</b> —— 而她夫妻宫本来就有<b>巨门生年忌</b>，这是<b>忌上加忌</b>。</p>
+
+<p><b>这一年的关键：</b>乙的夫妻宫全年「科忌同宫」。科是「想被看见、想被认可」，忌是「说不出口、一开口就伤人」。这两股力量同时在夫妻宫，最容易出现的场景是：<b>她特别想说点什么，但说出来的话全带着刺。</b></p>
+
+<p class="padvice"><b>这一年最该做的一件事：</b>乙把「想说但说不出口」的那些话，先写下来，隔一天再说。写下来这个动作，能把巨门忌的「堵」变成「通」。而甲这一年的功课是：<b>田宅宫的巨门忌意味着住的地方会烦</b>，那就别在家务、房东、搬家这些事上跟她较劲 —— 那不是感情问题，那是流年问题，过了就过了。</p>
+
+<h4>2028 戊申 · 他开始想「我到底要什么」</h4>
+
+<p>戊干四化：<b>贪狼化禄 · 太阴化权 · 右弼化科 · 天机化忌。</b></p>
+
+<p><b>甲：</b>贪狼化禄落 <b>己巳</b>（本命福德宫）—— 而他的福德宫本来就有<b>廉贞生年化禄 + 贪狼</b>。这一年「禄」的力量在福德宫很旺：<b>他会特别想玩、想尝新的、想有点兴致。</b>太阴化权落 戊辰（父母宫），右弼化科落 辛未（官禄宫）。<b>天机化忌落 丙子（子女宫）</b> —— 天机是「动、变」，忌在子女宫，指向「小的计划、新的想法容易卡」。</p>
+
+<p><b>乙：</b>贪狼化禄落 <b>戊申</b>（本命子女宫），太阴化权落 丁未（财帛宫），右弼化科落 庚戌（兄弟宫）。<b>天机化忌落 己酉（夫妻宫）</b> —— 她夫妻宫的天机是<b>生年化科星</b>，今年变成忌。科变忌，意思是：<b>去年那个「想推动、想确认」的劲，今年变成了「想不通、绕不出来」。</b></p>
+
+<p><b>这一年的关键：</b>两个人都在「禄在福德 / 禄在子女」的位置上 —— 也就是说，这一年<b>两个人的「享受」需求都很高</b>。而乙的夫妻宫天机科变忌，说明她在关系上会有一个「原地打转」的阶段。</p>
+
+<p class="padvice"><b>这一年最该做的一件事：</b>给这段关系一个「新的东西」——一次旅行、一个新爱好、一起学点什么。理由很具体：甲的贪狼禄在福德、乙的贪狼禄在子女，两处都指向「新鲜感」。<b>这一年你们的关系需要的不是「谈清楚」，是「一起玩」。</b>而乙的天机忌最好用「行动」来化解，不要用「想」来化解。</p>
+
+<h4>2029 己酉 · 换限的一年，他的变化比她早一年</h4>
+
+<p>己干四化：<b>武曲化禄 · 贪狼化权 · 天梁化科 · 文曲化忌。</b></p>
+
+<p><b>这一年是很重要的一年</b>：甲<b>在 2029 年进入第 2 限</b>（己巳 · 福德宫，26–35 岁），而乙要到 2030 年才进第 2 限 —— 这是「换限差一岁」最明显的一次。</p>
+
+<p><b>甲：</b>武曲化禄落 <b>癸酉</b>（本命迁移宫）—— 往外走、跑动、走出去的事有利。贪狼化权落 <b>己巳</b>（福德宫，正好是他新一限的大限命宫）—— <b>新限开头就拿到「权」，这一年他会有很强的「我要做点什么」的冲动。</b>天梁化科落 <b>壬申</b>（交友宫，天梁还是他的身主 —— 身主化科，这是「道义被看见」的一年）。<b>文曲化忌落 庚午（本命田宅宫）</b>。</p>
+
+<p><b>乙：</b>武曲化禄落 <b>丙午</b>（本命疾厄宫），贪狼化权落 戊申（子女宫），<b>天梁化科落 辛亥（本命命宫）</b> —— 天梁是她的命宫主星，命宫主星化科，这一年的「被看见、被认可」是实打实的。<b>文曲化忌落 丁未（本命财帛宫）</b> —— 文书、合约、账目上要留个心。</p>
+
+<p class="padvice"><b>这一年最该做的一件事：</b>甲先动了，乙还在原地 —— 这是结构性的，不是感情变化。<b>甲要做的就是「别把自己的新节奏当成对她的失望」</b>；乙要做的就是「别把他的兴奋理解成「他要抛下我」」。<br><br>具体做法：甲在进入新阶段的时候，主动跟乙讲一次「我这一年想做什么」。不是为了征求意见，是为了让她知道「新的事情里，有你的位置」。</p>
+
+<h4>2030 庚戌 · 她进第 2 限，两个人的财帛宫一起亮</h4>
+
+<p>庚干四化：<b>太阳化禄 · 武曲化权 · 太阴化科 · 天同化忌。</b></p>
+
+<p><b>乙在这一年进入第 2 限</b>（癸丑 · 福德宫，24–33 岁）—— 上一限（父母宫）那些「我要自己说了算」的课题，到这里换成「我心里要有个安放的地方」。</p>
+
+<p><b>乙：</b><b>太阳化禄 + 太阴化科 双落 丁未（本命财帛宫）</b> —— 她财帛宫本来就是日月同宫 + 太阴生年禄，今年禄上加禄、再加科。<b>这是整条时间轴上，她财务面最亮的一年。</b>武曲化权落 丙午（疾厄宫）。<b>天同化忌落 乙巳（迁移宫 / 身宫）</b> —— 身宫化忌，意思是「身体 / 出行 / 走动」这件事上会有消耗。</p>
+
+<p><b>甲：</b>太阳化禄落 <b>甲戌</b>（本命疾厄宫 —— 而太阳在这里是<b>生年化忌星</b>，禄忌同星，叫「忌中带禄」，主「烦事里有转机」）。武曲化权落 癸酉（迁移宫）。太阴化科落 戊辰（父母宫）。<b>天同化忌落 壬申（交友宫）</b>。</p>
+
+<p><b>这一年的关键：</b>乙的财帛宫大亮，甲的交友宫天同化忌。这两个放在一起，很容易出现一个微妙的不平衡：<b>她这一年「进」得很顺，他这一年「人」上有些耗。</b>如果不小心，就会变成「你看你多好，我多累」的比较。</p>
+
+<p class="padvice"><b>这一年最该做的一件事：</b>把乙这一年财务上的顺，变成<b>两个人的</b>顺 —— 不是「你的钱」，是「我们多了一点余量」。而甲天同忌在交友宫，最容易出现的是「被朋友 / 圈子消耗」。这一年甲要学会一件事：<b>该拒的邀约，拒得干净一点。</b>这是纯保护性的建议，跟感情无关，但会直接影响你回家的状态。</p>
+
+<h4>2031 辛亥 · 巨门化禄进她的夫妻宫 —— 这一年的口，终于通了</h4>
+
+<p>辛干四化：<b>巨门化禄 · 太阳化权 · 文曲化科 · 文昌化忌。</b></p>
+
+<p><b>这一年，是这七年里最值得单独说的一年。</b>原因很简单：<b>巨门化禄，落进乙的夫妻宫（己酉）。</b></p>
+
+<p>乙的夫妻宫里住着<b>巨门生年化忌</b>。这个「忌」的典型表现就是「说不出口、一开口就伤人」。而这一年，<b>巨门化禄了</b> —— 同一个位置，从「堵」变成「通」。</p>
+
+<p class="formula" style="font-size:1.08em;border-left-color:#c9743a">2031 辛亥：巨门生年忌 <b>＋</b> 流年化禄，同宫<br>
+　→ <b>这一年，她终于能把心里的话好好说出来，而且听的人会觉得好听。</b></p>
+
+<p><b>乙：</b>巨门化禄落 己酉（夫妻宫），太阳化权 + 文曲化科 落 丁未（财帛宫），<b>文昌化忌落 丁未（财帛宫）</b> —— 她财帛宫这一年很热闹：权、科、忌全在。意思是「有主张、有认可，但文书 / 合约上要小心」。</p>
+
+<p><b>甲：</b>巨门化禄落 <b>庚午</b>（本命田宅宫），文曲化科也落 庚午（田宅宫）—— 天机是「田宅这边有好消息」。太阳化权落 甲戌（疾厄宫）。<b>文昌化忌落 壬申（交友宫）</b>。</p>
+
+<p><b>两个人这一年都得到了「田宅 / 夫妻」上的好消息</b>：她的夫妻宫通了口，他的田宅宫有了禄和科。这两件事放在一起，是很具体的：<b>这一年适合把关系往前推一步 —— 见家长、定下来、或者把住处的事理顺。</b></p>
+
+<p class="padvice"><b>这一年最该做的一件事：</b><b>把最重要的话，留到这一年说。</b>不是拖，是借势。她夫妻宫的巨门忌，一年一年都在堵，2031 是难得通的年份。<br><br>提醒：这一年的文昌化忌，两个人的落点都在「文书、合约、证件、沟通记录」上（她的财帛、他的交友）。所以这一年如果要办什么正式的事，<b>文件多看两遍，重要的话留个文字记录。</b>不是防谁，是防疏漏。</p>
+
+<h4>2032 壬子 · 紫微化权进他的夫妻宫</h4>
+
+<p>壬干四化：<b>天梁化禄 · 紫微化权 · 左辅化科 · 武曲化忌。</b></p>
+
+<p><b>甲：</b><b>紫微化权落 丁丑（本命夫妻宫）</b> —— 他夫妻宫本来是<b>紫微 + 破军生年化权</b>，今年再来一个化权。<b>这是「主导欲」被放到最大的一年。</b>天梁化禄落 壬申（交友宫，身主化禄）。左辅化科落 辛未（官禄宫）。<b>武曲化忌落 癸酉（迁移宫）</b> —— 武曲在这本来就是生年化科星，科变忌，「往外走、跑动、对外的事」这一年容易卡。</p>
+
+<p><b>乙：</b><b>天梁化禄落 辛亥（本命命宫）</b> —— 天梁是她的命宫主星，命宫主星化禄。这一年她自己会觉得很「顺、被托住」。紫微化权落 庚戌（兄弟宫），左辅化科落 甲辰（交友宫）。<b>武曲化忌落 丙午（疾厄宫）</b>。</p>
+
+<p><b>这一年的关键：</b>甲夫妻宫紫微双权（生年权 + 流年权），意味着这一年他<b>会非常想「定规矩、拿主意、说了算」</b>。而乙这一年天梁化禄在命宫，她状态很好、很稳、也很有底气 —— <b>一个有底气的人，不太会乖乖听话。</b></p>
+
+<p>所以这一年最容易出现的场景是：<b>他想拍板，她不想被拍板。</b>而且两个人都觉得自己有道理（因为两个人状态都不错）。</p>
+
+<p class="padvice"><b>这一年最该做的一件事：</b>甲要把「紫微双权的力量」用在<b>对外的、共同的事情</b>上 —— 比如推进一件你们共同要办的事、对付一个外面的麻烦。把它用在「对外」是领导力，用在「对内」就是压迫感。<br><br>具体一句话给甲：<b>「今年你特别容易想定规矩，那就先定一条关于你自己的规矩。」</b>比如「我说话之前先问一句」。这一条能救一整年。</p>
+
+<h3 class="sect">十二 · 十条可执行的相处守则</h3>
+
+<p>前面十一节是「为什么」，这一节是「怎么做」。十条，每条都对应盘上的一处真实结构，不说空话。</p>
+
+<ol>
+<li><b>他回不了话的时候，先给半小时。</b>（对应甲迁移宫 <b>地空 · 天空 · 副截</b>）—— 他回家沉默不是冷落，是电用完了。约定一句预告：「让我缓半小时。」乙这边，那半小时里不追问、也不沉默惩罚。</li>
+<li><b>她要躲的时候，说清楚「多久、不是因为你、我会回来」。</b>（对应乙田宅宫 <b>地劫 · 孤辰</b>）—— 她的抽离是生理性的，不是态度。但抽离必须带说明，否则会启动他的地空。</li>
+<li><b>永远不做「值不值」的评价，只做「够不够」的确认。</b>（对应乙财帛宫 <b>擎羊庙</b> ＋ 甲财帛宫 <b>空宫</b>）—— 问「这个月预算够吗」可以，问「这个有必要吗」不行。前者是伙伴，后者是审判。</li>
+<li><b>每月一次十五分钟的「账本时间」，并排看数字。</b>（对应甲财帛空宫「没有够的线」× 乙财帛日月昌曲「要清楚」）—— 不是审账，是各说一句「这个月我最想花的一笔」。</li>
+<li><b>生气的第一句话是：「我现在很气，但我不想吵。」然后各自二十分钟。</b>（对应双方父母宫都有 <b>火星陷</b>）—— 你们都是从「有火星的家」出来的，自动模式是「忍着 → 爆炸」。这一句是拆引信。</li>
+<li><b>各自的家，谁的事谁说。</b>（对应甲父母宫 <b>太阴陷 · 华盖 · 蜚廉</b> × 乙父母宫 <b>七杀 · 火星 · 天空</b>）—— 另一个人永远在场但不代言。甲怕「被外人替他说家里的话」，乙怕「对方退缩不敢面对」。</li>
+<li><b>把「我为你做了这么多」换成「这件事到这儿就算完了」。</b>（对应 <b>天梁双线</b>：甲身主天梁 = 乙命宫主星，且天梁在甲交友宫）—— 天梁要的不是回报，是「我做的事有意义，而且不用还」。</li>
+<li><b>每天十五分钟，不刷手机，只听对方说话。</b>（对应甲福德宫 <b>廉贞化禄 · 贪狼</b>「要一起」× 乙田宅宫 <b>孤辰</b>「要一个人」）—— 有边界的亲密，是乙能接受的亲密；十五分钟对甲来说也够「一起」了。</li>
+<li><b>低电期给「不需要力气的好」。</b>（对应 <b>八限同宫</b> —— 你们会同时缺同一样东西）—— 留一盏灯、煮一碗面、说一句「你今天不用管我」。需要回应的那种好，在低谷期会变成负担。</li>
+<li><b>每年一次，说清楚「我这一年想做什么」。</b>（对应「换限差一岁」）—— 一个人先进入新阶段的时候，主动告诉另一个人「新的这件事里，有你的位置」。这一句话，能抵消掉几乎所有的「他变了」的恐慌。</li>
+</ol>
+
+<h3 class="sect">十三 · 总断 —— 能不能走到底</h3>
+
+<p>到了最后一节，必须给一个明确的判断，不能含糊。但明确不等于宿命 —— 盘给的是<b>条件</b>，不是<b>判决</b>。</p>
+
+<p><b>先给结论：这两张盘，是一段「底色合、结构难得、但需要有人主动修」的关系。能不能走到底，取决于一件事 —— 有没有人愿意当那个「先说出口」的人。</b></p>
+
+<p>为什么这么说？把三个层面拆开看。</p>
+
+<p><b>第一层，底色是合的，而且合得很深。</b></p>
+
+<ul>
+<li><b>甲身主天梁 = 乙命宫主星。</b>这不是「性格像」，这是<b>价值底座重合</b>：甲骨子里信的那套「道义、责任、我该扛的事」，正好就是乙这个人的本质。这种重合，是长期关系里最难得的东西，因为它不会随情绪变化。</li>
+<li><b>甲的夫妻宫 = 乙的福德宫，乙的夫妻宫 = 甲的迁移宫。</b>伴侣位与对方的精神位 / 社会位咬合 —— 意味着「我想要的伴侣，恰好在你身上真的存在」，而不是「我把你当成另一个人」。</li>
+<li><b>八限限运同宫。</b>八个大限，八次同类别落宫。这是「一直在同一个频道」的结构性保证 —— 你们不需要向对方解释自己的阶段，因为对方也在同一个阶段。</li>
+</ul>
+
+<p><b>第二层，结构难得，但难得的代价必须付。</b></p>
+
+<p>「命宫互落空宫」给了你们极强的吸引力和极强的黏性（因为对方身上永远有一块「还没被填满」的地方，所以永远有吸引力）。但空宫是要人自己填的 —— <b>它不会自己长出来。</b>如果两个人都等着对方来填，那块地方就会一直是空的，然后变成「我们之间总差一点」的长期遗憾。</p>
+
+<p>「八限同宫」给了你们同频，但同频的代价是<b>同时缺同一样东西</b>。第 4 限（甲 46–55 / 乙 44–53）两个人都在官禄宫，那十年两个人都忙、都缺时间 —— 这是结构，不是谁自私。<b>提前知道，就能提前安排；不知道，就会互相埋怨。</b></p>
+
+<p><b>第三层，卡点在哪里 —— 全部在「表达」，不在「感情」。</b></p>
+
+<p>这一条要说得很清楚，因为它是整个判断的关键：<b>这两张盘上，没有任何一处显示「感情不够」。</b>相反，感情的料非常足：天梁双线、夫妻宫与福德/迁移咬合、八限同步、命宫互落。这些加起来，说明两个人是真的会往心里去的。</p>
+
+<p>卡的地方，全部在「说」这一件事上：</p>
+
+<p class="formula" style="border-left-color:#c9743a">
+① <b>甲夫妻宫紫微 + 破军生年化权</b> → 他要主导，所以他不问，他直接做<br>
+② <b>乙夫妻宫天机生年化科 + 巨门生年化忌</b> → 她要说，但怕说错，所以堵着<br>
+③ <b>甲迁移宫地空 · 天空 · 副截</b> → 他回家就空了，不回话<br>
+④ <b>乙田宅宫地劫 · 孤辰</b> → 她害怕时抽离，不解释<br>
+⑤ <b>甲财帛空宫 × 乙财帛擎羊庙</b> → 钱的事一碰就变成「你不认可我」</p>
+
+<p>这五条，没有一条是「不爱」。这五条全是「接不上」。</p>
+
+<p><b>所以最后的判断是这样的：</b></p>
+
+<div class="note-box">
+<p><b>这段关系不是「天生一对」，也不是「勉强凑合」。</b>它是第三种，也是最少见的一种：<b>结构给了极高的上限，也给了明确的作业。</b></p>
+<p>上限在哪里：<b>如果那五条「接不上」被修好了三条以上，这段关系的稳定度和深度，会超过绝大多数组合。</b>因为它底子里的东西（价值底座、伴侣位咬合、长期同频）是真的。</p>
+<p>作业在哪里：<b>必须有人先开口。</b>而盘上显示，第一个开口的人，大概率是她 —— 因为她的夫妻宫有天机化权（2026 年尤其明显），她想推的时候真的推得动。但她一推就容易伤（巨门忌），所以他必须学会「接」。<b>她开口，他接住，这个循环跑顺了，后面十年二十年都好走。</b></p>
+</div>
+
+<p><b>关于第 3 限那个「成家窗口」，再补一句。</b></p>
+
+<p>第 3 限（甲 36–45 / 乙 34–43，重叠年 2040–2048），两个人都在田宅宫，大限夫妻宫都落父母宫，甲那块还接到太阴化科。这个结构非常清楚：<b>「名分」这件事，在这一限最容易落地。</b></p>
+
+<p>但要说得公道：<b>这不是唯一的路，也不是必须的节点。</b>盘说的是「如果到了那个阶段，那一限的阻力最小」。它不负责告诉你「必须在几岁结婚」—— 那是人的选择，不是盘的选择。</p>
+
+<p><b>最后一句，写给两个人各自。</b></p>
+
+<p class="poneline"><b>写给甲：</b>你这个人最动人的地方，是你真的会替人扛事。但你最需要练的，不是「扛得更多」，而是<b>「说出来」</b>——「我今天特别想跟你待着」「这件事我其实很在意」「我这两年想做的是这个」。你的天府 + 天相 + 辅弼钺，已经足够让人放心了；你不缺「可靠」，你缺「可见」。</p>
+
+<p class="poneline"><b>写给乙：</b>你这个人最动人的地方，是你心软、有原则、也真的会为人担。但你最需要练的，不是「忍得更好」，而是<b>「说轻一点，但一定要说出来」</b>——你的巨门忌让你怕说错，可不说的代价更大。你的天梁 + 天魁 + 天福，已经足够让人信任了；你不缺「分量」，你缺「被听见」。</p>
+
+<p>两张盘放在一起，最动人的地方不是「合」，而是 <b>「错开的刚好」</b>：</p>
+
+<p>他强的时候（府相朝垣、辅弼钺齐会），她正在长自己的方向感（官禄空宫）；<br>
+她强的时候（命宫天梁天魁、财帛日月昌曲），他正在过关（迁移地空天空、太阳生年忌在疾厄）。</p>
+
+<p><b>这不是谁占便宜、谁吃亏，而是两个人恰好能在对方最需要的时候，是那个相对稳的人。</b></p>
+
+<p>八限同步是一种难得的缘分：<b>你们会在同一段时间里，遇到同一类难题。</b>这意味着没有人能当对方的「前辈」—— 但也意味着，<b>永远有人在旁边，正在经历同一件事。</b></p>
+
+<p class="lead">所以回到最初那个问题：能不能走到底？<br>
+<b>能。前提是你们愿意把「我懂你」变成「我说给你听」。</b></p>
+
+<p class="poneline">—— 业力合盘 · 完 ——</p>
+</div>
+
+
+<script>
+(function(){
+  var html = document.documentElement, body = document.body;
+  var FS_MIN = 86, FS_MAX = 130, FS_STEP = 6;
+
+  function get(k, d){ try { var v = localStorage.getItem(k); return v === null ? d : v; } catch(e){ return d; } }
+  function set(k, v){ try { localStorage.setItem(k, v); } catch(e){} }
+
+  /* ---- 视图 ---- */
+  var viewBtns = document.querySelectorAll('.toggle button[data-view]');
+  function applyView(v){
+    if (v !== 'a' && v !== 'b' && v !== 'both') v = 'both';
+    body.setAttribute('data-view', v);
+    for (var i = 0; i < viewBtns.length; i++){
+      viewBtns[i].classList.toggle('on', viewBtns[i].getAttribute('data-view') === v);
+    }
+    set('zw_view', v);
+  }
+  for (var i = 0; i < viewBtns.length; i++){
+    viewBtns[i].addEventListener('click', function(){
+      applyView(this.getAttribute('data-view'));
+    });
+  }
+
+  /* ---- 语言 ---- */
+  var plainBtns = document.querySelectorAll('.toggle button[data-plain]');
+  function applyPlain(p){
+    p = (p === '0') ? '0' : '1';
+    body.setAttribute('data-plain', p);
+    for (var j = 0; j < plainBtns.length; j++){
+      plainBtns[j].classList.toggle('on', plainBtns[j].getAttribute('data-plain') === p);
+    }
+    set('zw_plain', p);
+  }
+  for (var k = 0; k < plainBtns.length; k++){
+    plainBtns[k].addEventListener('click', function(){
+      applyPlain(this.getAttribute('data-plain'));
+    });
+  }
+
+  /* ---- 字号 ---- */
+  var fsv = document.getElementById('fsval');
+  function applyFs(f){
+    f = parseInt(f, 10);
+    if (isNaN(f)) f = 100;
+    if (f < FS_MIN) f = FS_MIN;
+    if (f > FS_MAX) f = FS_MAX;
+    html.style.setProperty('--fs', (f / 100).toString());
+    if (fsv) fsv.textContent = f + '%';
+    set('zw_fs', String(f));
+    return f;
+  }
+  var cur = parseInt(get('zw_fs', '100'), 10);
+  if (isNaN(cur)) cur = 100;
+  document.getElementById('fsdown').addEventListener('click', function(){ cur = applyFs(cur - FS_STEP); });
+  document.getElementById('fsup').addEventListener('click', function(){ cur = applyFs(cur + FS_STEP); });
+
+  /* ---- 面板收起 / 展开 ---- */
+  var tg = document.getElementById('toggle');
+  var fold = document.getElementById('tgfold');
+  function applyFold(f){
+    f = (f === '1') ? '1' : '0';
+    tg.classList.toggle('folded', f === '1');
+    set('zw_fold', f);
+  }
+  if (fold) fold.addEventListener('click', function(){
+    applyFold(tg.classList.contains('folded') ? '0' : '1');
+  });
+
+  /* ---- 初始化（localStorage 记忆） ---- */
+  applyView(get('zw_view', 'both'));
+  applyPlain(get('zw_plain', '1'));
+  cur = applyFs(get('zw_fs', '100'));
+  applyFold(get('zw_fold', '0'));
+})();
+</script>
+
+
+<div id="lb" style="display:none;position:fixed;inset:0;background:rgba(20,14,8,.93);
+     z-index:9999;cursor:zoom-out;padding:2vh;overflow:auto;text-align:center">
+<img id="lbi" style="max-width:100%;">
+</div>
+<script>
+document.querySelectorAll('.fig img').forEach(function(im){
+  im.addEventListener('click',function(){
+    document.getElementById('lbi').src=im.src;
+    document.getElementById('lb').style.display='block';
+  });
+});
+document.getElementById('lb').addEventListener('click',function(){
+  this.style.display='none';
+});
+</script>
+
+
+<script>
+(function () {
+  var bar = document.getElementById('mbar');
+  if (!bar) return;
+  var prog = document.getElementById('mprogi');
+  var chs = document.getElementById('mchs');
+  var btns = Array.prototype.slice.call(chs.querySelectorAll('button'));
+  var lab = document.getElementById('mlab');
+  var prev = document.getElementById('mprev');
+  var next = document.getElementById('mnext');
+  var fab = document.getElementById('mfab');
+  var gear = document.getElementById('mgear');
+  var toggle = document.getElementById('toggle');
+
+  // 章节锚点（按文档顺序）
+  var anchors = btns.map(function (b) { return document.getElementById(b.dataset.t); })
+                     .filter(Boolean);
+  var names = btns.map(function (b) { return b.textContent.trim(); });
+
+  var cur = -1;   // 初始 -1，让首次 setActive(0) 生效（高亮 + 按钮状态）
+
+  function setActive(i) {
+    if (i < 0 || i >= btns.length) return;
+    if (i === cur) return;
+    cur = i;
+    btns.forEach(function (b, k) { b.classList.toggle('on', k === i); });
+    lab.textContent = names[i];
+    prev.disabled = (i === 0);
+    next.disabled = (i === btns.length - 1);
+    // 让当前按钮滚入可视区
+    var b = btns[i];
+    var left = b.offsetLeft - chs.clientWidth / 2 + b.offsetWidth / 2;
+    chs.scrollTo({ left: left, behavior: 'smooth' });
+  }
+
+  function go(i) {
+    if (i < 0 || i >= anchors.length) return;
+    // 章节跳转用瞬时（长文档 smooth 滚动过慢），临时关掉全局 smooth
+    var de = document.documentElement;
+    var old = de.style.scrollBehavior;
+    de.style.scrollBehavior = 'auto';
+    anchors[i].scrollIntoView({ block: 'start' });
+    de.style.scrollBehavior = old;
+    setActive(i);
+  }
+
+  btns.forEach(function (b, i) {
+    b.addEventListener('click', function () { go(i); });
+  });
+  prev.addEventListener('click', function () { go(cur - 1); });
+  next.addEventListener('click', function () { go(cur + 1); });
+
+  // 滚动：进度条 + 当前章节 + 回到顶部
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () {
+      ticking = false;
+      var st = window.pageYOffset || document.documentElement.scrollTop;
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      prog.style.width = (h > 0 ? Math.min(100, st / h * 100) : 0) + '%';
+      fab.classList.toggle('show', st > 600);
+
+      // 找当前章节
+      var idx = 0;
+      for (var i = 0; i < anchors.length; i++) {
+        if (anchors[i].getBoundingClientRect().top <= 130) idx = i;
+        else break;
+      }
+      setActive(idx);
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // 回到顶部
+  fab.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // ⚙ 弹出原 Toggle 面板
+  if (toggle) {
+    gear.addEventListener('click', function (e) {
+      e.stopPropagation();
+      toggle.classList.toggle('mopen');
+    });
+    document.addEventListener('click', function (e) {
+      if (toggle.classList.contains('mopen') &&
+          !toggle.contains(e.target) && e.target !== gear) {
+        toggle.classList.remove('mopen');
+      }
+    });
+  }
+
+  // 目录点击跳转
+  document.querySelectorAll('.toc li').forEach(function (li, i) {
+    li.addEventListener('click', function () { go(i); });
+  });
+})();
+</script>
+
+</body></html>
